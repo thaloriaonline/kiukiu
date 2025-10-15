@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Devil Eye" nameDescription="a Devil Eye" race="venom" experience="2000" speed="240" manacost="0">
+	<health now="2000" max="2000"/>
+	<look type="463" corpse="8400"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="500"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="1500" min="0" max="-80"/>
+		<attack name="fire" interval="1600" chance="40" range="7" target="1" min="-50" max="-120">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="fire"/>
+		</attack>
+		<attack name="fire" interval="1300" chance="20" range="7" radius="3" target="1" min="-70" max="-150">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="10" target="1" range="7" radius="3" min="-50" max="-65">
+			<attribute key="areaEffect" value="teleport"/>
+			<attribute key="shootEffect" value="energyball"/>
+		</attack>
+		<attack name="firefield" interval="1600" chance="15" range="7" radius="3" target="1">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="fire" interval="1400" chance="15" length="8" spread="0" min="-90" max="-120">
+			<attribute key="areaEffect" value="fireattack"/>
+		</attack>
+		<attack name="physical" interval="1600" chance="5" radius="2" target="0" min="-60" max="-100">
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+	</attacks>
+	<defenses armor="20" defense="25">
+		<defense name="healing" interval="2000" chance="10" min="60" max="90">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="100"/>
+		<element icePercent="20"/>
+		<element firePercent="-10"/>
+	</elements>
+	<immunities>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Demon Skeleton" interval="2000" chance="12" max="1"/>
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Eye for eye!"/>
+		<voice sentence="Here's looking at you!"/>
+		<voice sentence="Let me take a look at you!"/>
+		<voice sentence="You've got the look!"/>
+	</voices>
+	<loot>
+		<item name="red tome" chance="300"/>
+		<item name="piggy bank" chance="1220"/>
+		<item name="gold coin" countmax="100" chance="56500"/>
+		<item name="gold coin" countmax="30" chance="40000"/>
+		<item name="energy ring" chance="1800"/>
+		<item name="skull staff" chance="1800"/>
+		<item name="blue robe" chance="1500"/>
+		<item name="ring of healing" chance="2000"/>
+		<item name="ring of the sky" chance="500"/>
+		<item name="stone skin amulet" chance="800"/>
+	</loot>
+</monster>

@@ -1,0 +1,70 @@
+2025-02-15 22:27:11 -  [Thread debugging using libthread_db enabled]
+2025-02-15 22:27:11 -  Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+2025-02-15 22:27:11 -  [New Thread 0x7ffff4795700 (LWP 19521)]
+2025-02-15 22:27:11 -  > WARNING: The Thaloria has been executed as super user! It is recommended to run as a normal user.
+2025-02-15 22:27:11 -  Continue? (y/N)
+2025-02-15 22:27:11 -  The Thaloria Version: (3.0.X.Y - 3) - Codename: (Thaloria)
+2025-02-15 22:27:11 -  Compiled with GNU C++ version 11.4.0 for arch 64 Bits at Feb 15 2025 20:31:41
+2025-02-15 22:27:11 -  
+2025-02-15 22:27:11 -  A server developed by: DWTEAM.
+2025-02-15 22:27:11 -  Visit for updates, support, and resources: https://tibia.online
+2025-02-15 22:27:11 -  
+2025-02-15 22:27:11 -  >> Loading config (config.lua)
+2025-02-15 22:27:11 -  >> Opening logs
+2025-02-15 22:27:11 -  >> Loading Password encryption:
+2025-02-15 22:27:11 -  >>> Using (SHA1) encryption ... (done).
+2025-02-15 22:27:11 -  >> Loading RSA key
+2025-02-15 22:27:11 -  >> Loading RSA key
+2025-02-15 22:27:11 -  >> Starting SQL connection
+2025-02-15 22:27:11 -  >> Running Database Manager
+2025-02-15 22:27:11 -  > WARNING: You cannot change the encryption to SHA1, change it back in config.lua.
+2025-02-15 22:27:11 -  > Optimizing table: player_storage... [success]
+2025-02-15 22:27:12 -  > Optimizing table: player_items... [success]
+2025-02-15 22:27:12 -  > Optimizing table: transactions... [success]
+2025-02-15 22:27:12 -  > Optimizing table: player_depotitems... [success]
+2025-02-15 22:27:12 -  > Optimizing table: tile_store... [success]
+2025-02-15 22:27:12 -  >> Checking for duplicated items
+2025-02-15 22:27:14 -  >> There wasn't duplicated items in the server.
+2025-02-15 22:27:14 -  >> Loading groups
+2025-02-15 22:27:14 -  >> Loading items (OTB)
+2025-02-15 22:27:14 -  >> Loading items (XML)
+2025-02-15 22:27:14 -  >> Loading outfits
+2025-02-15 22:27:14 -  >> Loading raids
+2025-02-15 22:27:14 -  >> Loading vocations
+2025-02-15 22:27:14 -  >> Loading chat channels
+2025-02-15 22:27:14 -  >> Loading experience stages
+2025-02-15 22:27:14 -  >> Loading mods:
+2025-02-15 22:27:15 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-15 22:27:15 -  >>> Loading task.xml ... (done).
+2025-02-15 22:27:15 -  >>> Loading mod_cast.xml ... (done).
+2025-02-15 22:27:15 -  >>> (0) mods were disabled.
+2025-02-15 22:27:15 -  >> Loading script systems:
+2025-02-15 22:27:15 -  >>> Loading weapons... (done).
+2025-02-15 22:27:15 -  >>> Preparing weapons... (done).
+2025-02-15 22:27:16 -  >>> Loading spells... (done).
+2025-02-15 22:27:29 -  >>> Loading actions... (done).
+2025-02-15 22:27:30 -  >>> Loading talkactions... (done).
+2025-02-15 22:27:33 -  >>> Loading movements... (done).
+2025-02-15 22:27:34 -  >>> Loading creaturescripts... (done).
+2025-02-15 22:27:34 -  >>> Loading globalscripts... (done).
+2025-02-15 22:27:34 -  >> Loading monsters
+2025-02-15 22:27:34 -  >> Loading npcs
+2025-02-15 22:27:34 -  >> Loading map and spawns:
+2025-02-15 22:27:37 -  >>> Map size: 35000x35000.
+2025-02-15 22:27:55 -  >>> Map descriptions: - "Saved with Remere's Map Editor 3.2" - ""
+2025-02-15 22:27:55 -  >>> Loading time: 20.749 seconds.
+2025-02-15 22:27:56 -  >>> Parsing time: 1.023 seconds.
+2025-02-15 22:27:57 -  >>> Synchronization time: 0.405 seconds.
+2025-02-15 22:27:57 -  >>> Unserialization time: 0.074 seconds.
+2025-02-15 22:27:57 -  >> Checking world type: Open PvP
+2025-02-15 22:27:57 -  >> Starting to dominate the world... done.
+2025-02-15 22:27:57 -  >> Initializing game state and binding services:
+2025-02-15 22:27:57 -  [New Thread 0x7ffff3f80700 (LWP 19522)]
+2025-02-15 22:27:57 -  >> Global IP address(es): 192.168.1.87
+2025-02-15 22:27:57 -  >>> Local IP address(es): 127.0.1.1	
+2025-02-15 22:27:57 -  > Bound ports: 7171	7172	
+2025-02-15 22:27:57 -  >> Everything smells good, server is starting up...
+2025-02-15 22:27:58 -  >> Thaloria server Online!
+2025-02-15 22:27:58 -  
+2025-02-15 22:28:49 -  Knight Test has logged in.
+2025-02-15 22:33:12 -  [DEV] Thalor has logged in.

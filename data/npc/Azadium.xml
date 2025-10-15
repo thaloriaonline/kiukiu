@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Azadium" script="azadium.lua" walkinterval="3500"  floorchange="0">
+<health now="100" max="100"/>
+<look type="63" head="78" body="62" legs="97" feet="76" addons="0"/>
+<parameters>
+		<parameter key="message_greet" value="Welcome, |PLAYERNAME|. Want to face a hellish dragon? I sell the {BOSS KEY} so you can access it. I also buy his reward items. Speak {OFFER} if you want to know more!!!" />
+		<parameter key="message_walkaway" value="May God show you the path, |PLAYERNAME|." />
+		<parameter key="message_farewell" value="Good Bye, |PLAYERNAME|."/>		
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="boss key,8519,25000;" />
+		<parameter key="shop_sellable" value="titans crossbow,5793,50000;bow of relic,5795,50000;basher hammer,8145,50000;claymore sword,5756,50000;skull chopper axe,8154,50000;" />
+	</parameters>
+</npc>

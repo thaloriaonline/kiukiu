@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<weapons>
+	<distance id="2545" script="paladin/poison arrow.lua"/>
+	<distance id="2546" script="paladin/explosive arrow.lua"/>	
+		<!-- Bows and Crossbows -->
+		<!-- Crossbow -->
+		<distance id="2455" event="function" value="default"/>
+		<!-- The Devieleye -->
+		<distance id="8716" event="function" value="default"/>
+		<!-- epirus bow -->
+		<distance id="8717" event="function" value="default"/>
+		<!-- Bow -->
+		<distance id="2456" event="function" value="default"/>
+		<distance id="5795" event="function" value="default"/>
+		<distance id="5796" event="function" value="default"/>
+		<distance id="5751" event="function" value="default"/>
+		<distance id="8753" event="function" value="default"/> 
+		<!-- Arbalest -->
+		<distance id="5519" event="function" value="default"/>
+		<distance id="5793" event="function" value="default"/>
+		<distance id="5794" event="function" value="default"/>
+		<distance id="8524" event="function" value="default"/>
+		<distance id="8756" event="function" value="default"/>
+		<distance id="8842" event="function" value="default"/>
+		<distance id="8883" event="function" value="default"/>
+		<distance id="8884" event="function" value="default"/>
+		<distance id="8885" event="function" value="default"/>
+		
+		<distance id="8849" event="function" value="default"/>
+		<distance id="8886" event="function" value="default"/>
+		<distance id="8887" event="function" value="default"/>
+		<distance id="8888" event="function" value="default"/>
+		
+		<distance id="8829" event="function" value="default"/>
+		<distance id="8901" event="function" value="default"/>
+		<distance id="8902" event="function" value="default"/>
+		<distance id="8903" event="function" value="default"/>
+		
+		<distance id="8836" event="function" value="default"/>
+		<distance id="8910" event="function" value="default"/>
+		<distance id="8911" event="function" value="default"/>
+		<distance id="8912" event="function" value="default"/>
+		
+	<!-- Ammunition -->
+		<!-- Small Stone -->
+		<distance id="1294" event="function" value="default"/>
+		<!-- Snow Ball -->
+		<distance id="2111" event="function" value="default"/>
+		<!-- Spear -->
+		<distance id="2389" event="function" value="default"/>
+		<!-- Throwing Star -->
+		<distance id="2399" event="function" value="default"/>
+		<!-- Throwing Knife -->
+		<distance id="2410" event="function" value="default"/>
+		<!-- Bolt -->
+		<distance id="2543" event="function" value="default"/>
+		<distance id="8170" event="function" value="default"/>
+		<!-- Arrow -->
+		<distance id="2544" event="function" value="default"/>
+		<!-- Power Bolt -->
+		<distance id="2547" event="function" value="default"/>
+</weapons>

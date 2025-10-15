@@ -1,0 +1,96 @@
+2025-02-15 21:06:28 -  [Thread debugging using libthread_db enabled]
+2025-02-15 21:06:28 -  Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+2025-02-15 21:06:28 -  [New Thread 0x7ffff4795700 (LWP 19192)]
+2025-02-15 21:06:28 -  > WARNING: The Thaloria has been executed as super user! It is recommended to run as a normal user.
+2025-02-15 21:06:28 -  Continue? (y/N)
+2025-02-15 21:06:28 -  The Thaloria Version: (3.0.X.Y - 3) - Codename: (Thaloria)
+2025-02-15 21:06:28 -  Compiled with GNU C++ version 11.4.0 for arch 64 Bits at Feb 15 2025 20:31:41
+2025-02-15 21:06:28 -  
+2025-02-15 21:06:28 -  A server developed by: DWTEAM.
+2025-02-15 21:06:28 -  Visit for updates, support, and resources: https://tibia.online
+2025-02-15 21:06:28 -  
+2025-02-15 21:06:28 -  >> Loading config (config.lua)
+2025-02-15 21:06:28 -  >> Opening logs
+2025-02-15 21:06:28 -  >> Loading Password encryption:
+2025-02-15 21:06:28 -  >>> Using (SHA1) encryption ... (done).
+2025-02-15 21:06:28 -  >> Loading RSA key
+2025-02-15 21:06:28 -  >> Loading RSA key
+2025-02-15 21:06:28 -  >> Starting SQL connection
+2025-02-15 21:06:28 -  >> Running Database Manager
+2025-02-15 21:06:28 -  > WARNING: You cannot change the encryption to SHA1, change it back in config.lua.
+2025-02-15 21:06:28 -  > Optimizing table: player_storage... [success]
+2025-02-15 21:06:29 -  > Optimizing table: player_items... [success]
+2025-02-15 21:06:29 -  > Optimizing table: transactions... [success]
+2025-02-15 21:06:29 -  > Optimizing table: player_depotitems... [success]
+2025-02-15 21:06:29 -  > Optimizing table: tile_store... [success]
+2025-02-15 21:06:29 -  >> Checking for duplicated items
+2025-02-15 21:06:31 -  >> There wasn't duplicated items in the server.
+2025-02-15 21:06:31 -  >> Loading groups
+2025-02-15 21:06:31 -  >> Loading items (OTB)
+2025-02-15 21:06:31 -  >> Loading items (XML)
+2025-02-15 21:06:31 -  >> Loading outfits
+2025-02-15 21:06:31 -  >> Loading raids
+2025-02-15 21:06:31 -  >> Loading vocations
+2025-02-15 21:06:31 -  >> Loading chat channels
+2025-02-15 21:06:31 -  >> Loading experience stages
+2025-02-15 21:06:31 -  >> Loading mods:
+2025-02-15 21:06:31 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-15 21:06:31 -  >>> Loading task.xml ... (done).
+2025-02-15 21:06:31 -  >>> Loading mod_cast.xml ... (done).
+2025-02-15 21:06:31 -  >>> (0) mods were disabled.
+2025-02-15 21:06:31 -  >> Loading script systems:
+2025-02-15 21:06:31 -  >>> Loading weapons... (done).
+2025-02-15 21:06:31 -  >>> Preparing weapons... (done).
+2025-02-15 21:06:32 -  >>> Loading spells... (done).
+2025-02-15 21:06:46 -  >>> Loading actions... (done).
+2025-02-15 21:06:47 -  >>> Loading talkactions... (done).
+2025-02-15 21:06:50 -  >>> Loading movements... (done).
+2025-02-15 21:06:50 -  >>> Loading creaturescripts... (done).
+2025-02-15 21:06:50 -  >>> Loading globalscripts... (done).
+2025-02-15 21:06:50 -  >> Loading monsters
+2025-02-15 21:06:51 -  >> Loading npcs
+2025-02-15 21:06:51 -  >> Loading map and spawns:
+2025-02-15 21:06:53 -  >>> Map size: 35000x35000.
+2025-02-15 21:07:10 -  >>> Map descriptions: - "Saved with Remere's Map Editor 3.2" - ""
+2025-02-15 21:07:10 -  >>> Loading time: 19.317 seconds.
+2025-02-15 21:07:11 -  >>> Parsing time: 0.823 seconds.
+2025-02-15 21:07:11 -  >>> Synchronization time: 0.418 seconds.
+2025-02-15 21:07:11 -  >>> Unserialization time: 0.059 seconds.
+2025-02-15 21:07:11 -  >> Checking world type: Open PvP
+2025-02-15 21:07:11 -  >> Starting to dominate the world... done.
+2025-02-15 21:07:11 -  >> Initializing game state and binding services:
+2025-02-15 21:07:11 -  [New Thread 0x7ffff3f80700 (LWP 19194)]
+2025-02-15 21:07:12 -  >> Global IP address(es): 192.168.1.87
+2025-02-15 21:07:12 -  >>> Local IP address(es): 127.0.1.1	
+2025-02-15 21:07:12 -  > Bound ports: 7171	7172	
+2025-02-15 21:07:12 -  >> Everything smells good, server is starting up...
+2025-02-15 21:07:13 -  >> Thaloria server Online!
+2025-02-15 21:07:13 -  
+2025-02-15 21:07:15 -  [DEV] Thalor has logged in.
+2025-02-15 21:13:49 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-15 21:13:49 -  >>> Loading task.xml ... (done).
+2025-02-15 21:13:49 -  >>> Loading mod_cast.xml ... (done).
+2025-02-15 21:13:49 -  >>> (0) mods were disabled.
+2025-02-15 21:15:08 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-15 21:15:08 -  >>> Loading task.xml ... (done).
+2025-02-15 21:15:08 -  >>> Loading mod_cast.xml ... (done).
+2025-02-15 21:15:08 -  >>> (0) mods were disabled.
+2025-02-15 21:16:27 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-15 21:16:27 -  >>> Loading task.xml ... (done).
+2025-02-15 21:16:27 -  >>> Loading mod_cast.xml ... (done).
+2025-02-15 21:16:27 -  >>> (0) mods were disabled.
+2025-02-15 21:17:24 -  Config lua key:e11d7358491bbd34973ecedf77701a2f
+2025-02-15 21:17:24 -  Teste: e11d7358491bbd34973ecedf77701a2f
+2025-02-15 21:17:24 -  Connection accept
+2025-02-15 21:17:29 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-15 21:17:29 -  >>> Loading task.xml ... (done).
+2025-02-15 21:17:29 -  >>> Loading mod_cast.xml ... (done).
+2025-02-15 21:17:29 -  >>> (0) mods were disabled.
+2025-02-15 21:17:29 -  Knight Test has logged in.
+2025-02-15 21:50:29 -  Knight Test has logged out.
+2025-02-15 21:55:00 -  Game::prepareGlobalSave in 5 minutes
+2025-02-15 21:55:00 -  > Broadcasted message: "Server is going down for a global save within 5 minutes. Please logout.".
+2025-02-15 21:57:00 -  Game::prepareGlobalSave in 3 minutes
+2025-02-15 21:57:00 -  > Broadcasted message: "Server is going down for a global save within 3 minutes. Please logout.".
+2025-02-15 21:59:00 -  Game::prepareGlobalSave in 1 minutes
+2025-02-15 21:59:00 -  > Broadcasted message: "Server is going down for a global save in one minute, please logout!".

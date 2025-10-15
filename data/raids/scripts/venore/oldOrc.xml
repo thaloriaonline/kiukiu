@@ -1,0 +1,9 @@
+<raid>
+<announce delay="1000" type="event" message="A stronger than average Orc was seen in Orc Fortress!" />
+<announce delay="60000" type="event" message="It's an Old Orc, very strong and wears a backpack!" />
+
+  <!--Area Spawns-->
+  <areaspawn delay="1000" fromx="32971" fromy="31767" fromz="7" tox="32979" toy="31777" toz="7">
+    <monster name="Old Orc" amount="1" />
+  </areaspawn>
+</raid>

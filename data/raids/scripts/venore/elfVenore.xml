@@ -1,0 +1,28 @@
+<raid>
+<announce delay="1000" type="event" message="Elven scouts from Shadowthorn have been spotted near Venore! Beware!" />
+<announce delay="60000" type="event" message="Venore is under attack!" />
+
+  <!--NorthWest-->
+  <areaspawn delay="60000" fromx="32845" fromy="32019" fromz="7" tox="32866" toy="32042" toz="7">
+    <monster name="Elf(raid)" amount="15" />
+    <monster name="Elf Scout(raid)" amount="10" />
+	<monster name="Elf Arcanist(raid)" amount="4" />
+  </areaspawn>
+  
+  <!--SouthWest-->
+  <areaspawn delay="60000" fromx="32831" fromy="32109" fromz="7" tox="32867" toy="32146" toz="7">
+    <monster name="Elf(raid)" amount="15" />
+    <monster name="Elf Scout(raid)" amount="10" />
+	<monster name="Elf Arcanist(raid)" amount="4" />
+  </areaspawn>
+  
+  <!--South-->
+  <areaspawn delay="60000" fromx="32901" fromy="32162" fromz="7" tox="32960" toy="32177" toz="7">
+    <monster name="Elf(raid)" amount="15" />
+    <monster name="Elf Scout(raid)" amount="10" />
+	<monster name="Elf Arcanist(raid)" amount="4" />
+  </areaspawn>
+ 
+
+
+</raid>

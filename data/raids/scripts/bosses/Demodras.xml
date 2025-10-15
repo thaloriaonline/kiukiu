@@ -1,0 +1,11 @@
+<raid>
+  <announce delay="1000" type="Event" message="There's a rumor that Demodras are in plains of havoc." />
+  <announce delay="60000" type="Event" message="The suspicions that Demodras is alive." />
+  <announce delay="180000" type="Event" message="It really is confirmed. Demodras is alive. Save your lives!" />
+  <!--Area Spawns-->
+  <areaspawn delay="300000" fromx="32769" fromy="32282" fromz="10" tox="32784" toy="32295" toz="10">
+    <monster name="Demodras(raid)" amount="1" />
+	<monster name="Dragon Lord(raid)" amount="5" />
+  </areaspawn>
+</raid>
+

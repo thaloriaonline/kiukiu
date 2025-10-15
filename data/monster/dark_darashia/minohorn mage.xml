@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Minohorn Mage" nameDescription="a minohorn mage" race="blood" experience="750" speed="220" manacost="0">
+  <health now="1200" max="1200"/>
+  <look type="664" head="0" body="0" legs="0" feet="0" corpse="8818"/>
+  <targetchange interval="2000" chance="3"/>
+  <strategy attack="100" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="1"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="0"/>
+    <flag targetdistance="3"/>
+    <flag runonhealth="350"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="18" attack="15"/>
+    <attack name="energy" interval="2000" chance="35" range="7" min="-50" max="-120">
+      <attribute key="shootEffect" value="energy"/>
+      <attribute key="areaEffect" value="energy"/>
+    </attack>
+    <attack name="fire" interval="2000" chance="15" range="7" radius="1" target="1" min="-60" max="-120">
+      <attribute key="shootEffect" value="fire"/>
+      <attribute key="areaEffect" value="firearea"/>
+    </attack>
+    <attack name="energyfield" interval="2000" chance="25" range="7" radius="1" target="1">
+      <attribute key="shootEffect" value="energy"/>
+    </attack>
+  </attacks>
+  <defenses armor="30" defense="55"/>
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="1"/>
+    <immunity fire="0"/>
+    <immunity poison="0"/>
+    <immunity lifedrain="0"/>
+    <immunity paralyze="0"/>
+    <immunity outfit="1"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="#W Learrn tha secrret uf deathhh!"/>
+    <voice sentence="Kaplar!"/>
+  </voices>
+	<loot>
+    <item id="1987" chance="100000"> -- bag
+        <inside>
+            <item id="2050" chance="4500" /> -- torch
+            <item id="2461" chance="4700" /> -- leather helmet :: Arm 1
+            <item id="8695" chance="550" /> -- focus cape
+        </inside>
+    </item>
+	<item id="8635" countmax="4" chance="2000" /> -- Soul Orb
+    <item id="2684" countmax="4" chance="8100" /> -- carrot
+    <item id="2647" chance="3175" /> -- plate legs :: Arm 1
+	<item id="2313" chance="2500" /> -- explosion rune
+	<item id="2671" countmax="3" chance="8500" /> -- ham
+	<item id="2148" countmax="45" chance="45550" /> -- gold coin
+	<item id="2148" countmax="60" chance="45550" /> -- gold coin
+</loot>
+</monster>

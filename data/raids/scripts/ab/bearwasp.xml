@@ -1,0 +1,12 @@
+<raid>
+<announce delay="1000" type="event" message="Forest animals spread out close to Ab'Dendriel! Bears and Wasps coming south from Ab'dendriel!!!" />
+
+  <!--Area Spawns-->
+  <areaspawn delay="1000" fromx="32575" fromy="31705" fromz="7" tox="32626" toy="31738" toz="7">
+    <monster name="Bear(raid)" amount="30" />
+    <monster name="Wasp(raid)" amount="50" />
+  </areaspawn>
+ 
+
+
+</raid>

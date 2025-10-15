@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Grimuth" nameDescription="a grimuth" race="blood" experience="0" speed="500" manacost="0">
+  <health now="20000" max="20000"/>
+  <look type="488" head="0" body="0" legs="0" feet="0" corpse="0"/>
+  <targetchange interval="2000" chance="5"/>
+  <strategy attack="70" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="110" attack="100"/>
+    <attack name="physical" interval="2000" chance="30" range="7" min="-180" max="-550">
+      <attribute key="shootEffect" value="largerock"/>
+    </attack>
+	<attack name="melee" interval="2000" chance="20" range="7" radius="4" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="yellownote"/>
+		</attack>
+		<attack name="fire" interval="1500" chance="20" length="5" spread="3" min="-130" max="-300">
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+		<attack name="death" interval="2250" chance="20" length="8" spread="0" min="-130" max="-300">
+			<attribute key="areaEffect" value="redspark"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="30" range="7" radius="7" target="1" min="-200" max="-400">
+      <attribute key="shootEffect" value="fire"/>
+      <attribute key="areaEffect" value="firearea"/>
+    </attack>
+  </attacks>
+  <defenses armor="40" defense="45">
+    <defense name="healing" interval="2000" chance="20" min="400" max="600">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+  </defenses>
+  <immunities>
+	<immunity energy="1"/>
+	<immunity fire="1"/>
+    <immunity poison="1"/>
+    <immunity lifedrain="0"/>
+    <immunity paralyze="1"/>
+    <immunity outfit="1"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Fresh meat!!"/>
+    <voice sentence="I'm going to eat your guts."/>
+  </voices>
+</monster>

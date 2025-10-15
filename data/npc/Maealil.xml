@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Maealil" script="Maealil.lua" walkinterval="3500"  floorchange="0">
+<health now="100" max="100"/>
+<look type="63" head="0" body="0" legs="0" feet="0" addons="0"/>
+<parameters>
+<parameter key="message_greet" value="Hello |PLAYERNAME|, I can heal you, and teach spells for knights and paladins." />
+
+<parameter key="module_keywords" value="1" />
+<parameter key="keywords" value="spells" />
+
+<parameter key="keyword_reply1" value="I can teach you light heal friend, antidote rune, chameleon rune, convince creature rune, destroy field rune, energy field rune, energy wall rune, explosion rune, fire field rune, fire wall rune, fireball rune, fire bomb rune, heavy magic missile rune, intense healing rune, great fireball rune, light magic missile rune, poison field rune, poison wall rune, ultimate healing rune, conjure food, cure poison, creature illusion, find person, great light, intense healing, invisibility, light, light healing, magic shield, summon creature e ultimate healing." />
+</parameters>
+</npc>

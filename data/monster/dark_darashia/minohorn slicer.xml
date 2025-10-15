@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="minohorn slicer" nameDescription="a minohorn slicer" race="blood" experience="600" speed="250" manacost="0">
+  <health now="1000" max="1000"/>
+  <look type="471" head="0" body="0" legs="0" feet="0" corpse="8422"/>
+  <targetchange interval="2000" chance="2"/>
+  <strategy attack="100" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="3"/>
+    <flag runonhealth="350"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="52" attack="48"/>
+    <attack name="physical" interval="2000" chance="40" range="7" min="-50" max="-180">
+      <attribute key="shootEffect" value="throwingknife"/>
+    </attack>
+  </attacks>
+  <defenses armor="25" defense="35"/>    
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="0"/>
+    <immunity fire="0"/>
+    <immunity poison="0"/>
+    <immunity lifedrain="0"/>
+    <immunity paralyze="0"/>
+    <immunity outfit="1"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Kirll Karrrl!"/>
+    <voice sentence="Kaplar!"/>
+  </voices>
+  <loot>
+    <item id="1987" chance="100000"> <!-- bag -->
+      <inside>
+        <item id="8696" chance="1350"/> <!-- belted cape -->
+        <item id="2476" chance="650"/> <!-- knight armor -->
+      </inside>
+    </item>
+    <item id="8635" countmax="4" chance="2000" /> -- Soul Orb
+	<item id="2410" countmax="5" chance="10250" /> -- throwing knife
+	<item id="2671" countmax="3" chance="8500" /> -- ham
+    <item id="2148" countmax="55" chance="62625"/> <!-- gold coin -->
+	<item id="2148" countmax="35" chance="62625"/> <!-- gold coin -->
+  </loot>
+</monster>

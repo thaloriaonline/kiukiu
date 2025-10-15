@@ -1,0 +1,69 @@
+2025-02-15 20:34:22 -  [Thread debugging using libthread_db enabled]
+2025-02-15 20:34:22 -  Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+2025-02-15 20:34:22 -  [New Thread 0x7ffff4795700 (LWP 19019)]
+2025-02-15 20:34:22 -  > WARNING: The Thaloria has been executed as super user! It is recommended to run as a normal user.
+2025-02-15 20:34:22 -  Continue? (y/N)
+2025-02-15 20:34:22 -  The Thaloria Version: (3.0.X.Y - 3) - Codename: (Thaloria)
+2025-02-15 20:34:22 -  Compiled with GNU C++ version 11.4.0 for arch 64 Bits at Feb 15 2025 20:31:41
+2025-02-15 20:34:22 -  
+2025-02-15 20:34:22 -  A server developed by: DWTEAM.
+2025-02-15 20:34:22 -  Visit for updates, support, and resources: https://tibia.online
+2025-02-15 20:34:22 -  
+2025-02-15 20:34:22 -  >> Loading config (config.lua)
+2025-02-15 20:34:22 -  >> Opening logs
+2025-02-15 20:34:22 -  >> Loading Password encryption:
+2025-02-15 20:34:22 -  >>> Using (SHA1) encryption ... (done).
+2025-02-15 20:34:22 -  >> Loading RSA key
+2025-02-15 20:34:22 -  >> Loading RSA key
+2025-02-15 20:34:22 -  >> Starting SQL connection
+2025-02-15 20:34:22 -  >> Running Database Manager
+2025-02-15 20:34:22 -  > WARNING: You cannot change the encryption to SHA1, change it back in config.lua.
+2025-02-15 20:34:23 -  > Optimizing table: player_storage... [success]
+2025-02-15 20:34:23 -  > Optimizing table: player_items... [success]
+2025-02-15 20:34:23 -  > Optimizing table: transactions... [success]
+2025-02-15 20:34:23 -  > Optimizing table: player_depotitems... [success]
+2025-02-15 20:34:23 -  > Optimizing table: tile_store... [success]
+2025-02-15 20:34:23 -  >> Checking for duplicated items
+2025-02-15 20:34:25 -  >> There wasn't duplicated items in the server.
+2025-02-15 20:34:25 -  >> Loading groups
+2025-02-15 20:34:25 -  >> Loading items (OTB)
+2025-02-15 20:34:25 -  >> Loading items (XML)
+2025-02-15 20:34:25 -  >> Loading outfits
+2025-02-15 20:34:25 -  >> Loading raids
+2025-02-15 20:34:25 -  >> Loading vocations
+2025-02-15 20:34:25 -  >> Loading chat channels
+2025-02-15 20:34:25 -  >> Loading experience stages
+2025-02-15 20:34:25 -  >> Loading mods:
+2025-02-15 20:34:26 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-15 20:34:26 -  >>> Loading task.xml ... (done).
+2025-02-15 20:34:26 -  >>> Loading mod_cast.xml ... (done).
+2025-02-15 20:34:26 -  >>> (0) mods were disabled.
+2025-02-15 20:34:26 -  >> Loading script systems:
+2025-02-15 20:34:26 -  >>> Loading weapons... (done).
+2025-02-15 20:34:26 -  >>> Preparing weapons... (done).
+2025-02-15 20:34:26 -  >>> Loading spells... (done).
+2025-02-15 20:34:40 -  >>> Loading actions... (done).
+2025-02-15 20:34:41 -  >>> Loading talkactions... (done).
+2025-02-15 20:34:44 -  >>> Loading movements... (done).
+2025-02-15 20:34:44 -  >>> Loading creaturescripts... (done).
+2025-02-15 20:34:44 -  >>> Loading globalscripts... (done).
+2025-02-15 20:34:44 -  >> Loading monsters
+2025-02-15 20:34:45 -  >> Loading npcs
+2025-02-15 20:34:45 -  >> Loading map and spawns:
+2025-02-15 20:34:48 -  >>> Map size: 35000x35000.
+2025-02-15 20:35:04 -  >>> Map descriptions: - "Saved with Remere's Map Editor 3.2" - ""
+2025-02-15 20:35:04 -  >>> Loading time: 19.449 seconds.
+2025-02-15 20:35:05 -  >>> Parsing time: 0.801 seconds.
+2025-02-15 20:35:05 -  >>> Synchronization time: 0.406 seconds.
+2025-02-15 20:35:05 -  >>> Unserialization time: 0.069 seconds.
+2025-02-15 20:35:05 -  >> Checking world type: Open PvP
+2025-02-15 20:35:05 -  >> Starting to dominate the world... done.
+2025-02-15 20:35:05 -  >> Initializing game state and binding services:
+2025-02-15 20:35:05 -  [New Thread 0x7ffff3f80700 (LWP 19021)]
+2025-02-15 20:35:06 -  >> Global IP address(es): 192.168.1.87
+2025-02-15 20:35:06 -  >>> Local IP address(es): 127.0.1.1	
+2025-02-15 20:35:06 -  > Bound ports: 7171	7172	
+2025-02-15 20:35:06 -  >> Everything smells good, server is starting up...
+2025-02-15 20:35:07 -  >> Thaloria server Online!
+2025-02-15 20:35:07 -  
+2025-02-15 20:35:13 -  [DEV] Thalor has logged in.

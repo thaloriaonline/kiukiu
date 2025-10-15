@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Ferri Ferrado" script="default.lua" walkinterval="3500"  access="3" floorchange="0">
+<health now="100" max="100"/>
+<look type="132" head="115" body="114" legs="114" feet="94" />
+<parameters>
+<parameter key="message_greet" value="Today I'm off. And don't bother me, or else I'll steal your loot!!!"/>
+<parameter key="message_farewell" value="I'm still going to get that idiot's loot!"/>
+
+</parameters>
+</npc>

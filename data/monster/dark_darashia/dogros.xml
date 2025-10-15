@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dogros" nameDescription="a dogros" race="blood" experience="1100" speed="330">
+  <health now="1300" max="1300"/>
+  <look type="483" head="0" body="0" legs="0" feet="0" corpse="8453"/>
+  <targetchange interval="2000" chance="3"/>
+  <strategy attack="100" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="80" attack="100"/>
+    <attack name="physical" interval="2000" chance="25" range="7" min="-120" max="-250">
+      <attribute key="shootEffect" value="death"/>
+    </attack>
+  </attacks>
+  <defenses armor="33" defense="60">
+    <defense name="speed" interval="2000" chance="30" speedchange="400" duration="6000">
+      <attribute key="areaEffect" value="redshimmer"/>
+    </defense>
+  </defenses>
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="0"/>
+    <immunity fire="1"/>
+    <immunity poison="0"/>
+    <immunity lifedrain="0"/>
+    <immunity paralyze="1"/>
+    <immunity outfit="1"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Grrrrrrr"/>
+    <voice sentence="Yoooohhuuuu!" yell="1"/>
+  </voices>
+  <loot>
+    <item id="1987" chance="100000"> -- bag
+        <inside>
+            <item id="2489" chance="8975" /> -- dark armor :: Arm 10
+            <item id="2377" chance="2100" /> -- two handed sword :: Def 25 :: Atk 30
+            <item id="2476" chance="1300" /> -- knight armor :: Arm 8
+            <item id="8600" chance="250" /> -- vile axe :: Arm 7
+            <item id="2490" chance="1500" /> -- dark helmet :: Arm 6
+            <item id="2200" chance="2525" /> -- protection amulet
+        </inside>
+    </item>
+	<item id="8635" countmax="4" chance="3000" /> -- Soul Orb
+	<item id="2148" countmax="80" chance="30925" /> -- gold coin
+	<item id="2148" countmax="80" chance="30925" /> -- gold coin
+	<item id="2152" countmax="3" chance="10000" /> -- platinum coin
+	<item id="2671" countmax="5" chance="30925" /> -- ham
+</loot>
+</monster>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Desert Spider" nameDescription="a desert spider" race="venom" experience="3000" speed="350">
+  <health now="2500" max="2500"/>
+  <look type="484" head="0" body="0" legs="0" feet="0" corpse="8456"/>
+  <targetchange interval="2000" chance="5"/>
+  <strategy attack="70" defense="20"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="75" attack="130" poison="300"/>
+    <attack name="poisonfield" interval="2000" chance="17" range="7" radius="1" target="1">
+      <attribute key="shootEffect" value="poison"/>
+    </attack>
+	<attack name="poisoncondition" interval="2000" chance="15" radius="5" target="0" min="-300" max="-450">
+		<attribute key="areaEffect" value="poison"/>
+	</attack>
+  </attacks>
+  <defenses armor="50" defense="60">
+    <defense name="speed" interval="2000" chance="6" speedchange="400" duration="20000">
+      <attribute key="areaEffect" value="redshimmer"/>
+    </defense>
+  </defenses>
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="1"/>
+    <immunity fire="0"/>
+    <immunity poison="1"/>
+    <immunity lifedrain="1"/>
+    <immunity paralyze="0"/>
+    <immunity outfit="1"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+	<loot>
+    <item id="1987" chance="100000"> -- bag
+        <inside>
+            <item id="8610" chance="1200" /> -- Assassin Dagger :: Arm 8
+            <item id="8684" chance="1200" /> -- bone breaker :: Arm 12
+            <item id="2645" chance="1200" /> -- steel boots :: Arm 2
+			<item id="2195" chance="1200" /> -- boots of haste :: Arm 2
+			<item id="2529" chance="3200" /> -- black shield :: Arm 2
+			<item id="2457" chance="7500" /> -- steel helmet :: Arm 2
+        </inside>
+    </item>
+	<item id="8635" countmax="4" chance="7000" /> -- Soul Orb
+    <item id="2169" chance="4500" /> -- time ring
+	<item id="2148" countmax="100" chance="77725" /> -- gold coin
+	<item id="2148" countmax="100" chance="37725" /> -- gold coin
+	<item id="2152" countmax="10" chance="5000" /> -- platinum coin
+</loot>
+</monster>

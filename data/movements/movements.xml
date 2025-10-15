@@ -1,0 +1,1607 @@
+<?xml version="1.0"?> 
+<movements>
+	<movevent type="StepIn" actionid="50682" event="script" value="nefertumHUB.lua"/>
+	<movevent type="StepIn" actionid="47938" event="script" value="bosshub_acess.lua"/>
+	<movevent type="StepIn" uniqueid="47937" event="script" value="boss_hub.lua"/>
+	<movevent type="StepIn" uniqueid="43960" event="script" value="partiner_exit.lua"/>
+	<movevent type="StepIn" uniqueid="43961" event="script" value="partiner_exit_rook.lua"/>
+	<!--Arena Quest -->
+    <movevent type="StepIn" actionid="42360" event="script" value="arenagoblet.lua"/>
+    <movevent type="StepIn" actionid="42370" event="script" value="arenagoblet.lua"/>
+    <movevent type="StepIn" actionid="42380" event="script" value="arenagoblet.lua"/>
+    <movevent type="StepOut" actionid="42360" event="script" value="arenagoblet.lua"/>
+    <movevent type="StepOut" actionid="42370" event="script" value="arenagoblet.lua"/>
+    <movevent type="StepOut" actionid="42380" event="script" value="arenagoblet.lua"/>
+    <movevent type="StepIn" fromaid="42300" toaid="42309" event="script" value="arenaroom.lua"/>
+    <movevent type="StepIn" actionid="42310" event="script" value="didarenalevel.lua"/>
+    <movevent type="StepIn" fromaid="42321" toaid="42330" event="script" value="leavearena.lua"/>
+	<movevent type="StepIn" actionid="43990" event="script" value="arenasvarnaoentra.lua"/>
+	
+	<movevent type="StepIn" actionid="17552" event="script" value="TeleportIda.lua"/>
+	<movevent type="StepIn" actionid="17553" event="script" value="TeleportTrainer.lua"/>
+	
+	<movevent type="StepIn" actionid="16552" event="script" value="TeleportCassino.lua"/>
+	<movevent type="StepIn" actionid="16553" event="script" value="TeleportCity.lua"/> 
+	
+	<movevent type="StepIn" actionid="43258" event="script" value="boss_skull.lua"/>
+	
+<movevent type="StepIn" uniqueid="44455" event="script" value="salavocdesertMS.lua"/>
+<movevent type="StepIn" uniqueid="44456" event="script" value="salavocdesertED.lua"/>	
+<movevent type="StepIn" uniqueid="44457" event="script" value="salavocdesertRP.lua"/>	
+<movevent type="StepIn" uniqueid="44458" event="script" value="salavocdesertEK.lua"/>	
+
+<movevent type="StepIn" actionid="44459" event="script" value="dropwalljakundaf.lua"/>
+<movevent type="StepOut" actionid="44459" event="script" value="dropwalljakundaf.lua"/>
+	
+	<movevent type="stepIn" actionid="10535" script="yalahar_waves.lua"/>
+	<movevent type="stepIn" actionid="10536" script="yalahar_waves.lua"/>
+	
+<movevent type="StepIn" actionid="52333" event="script" value="venorebaixodp.lua"/>
+<movevent type="StepIn" actionid="52334" event="script" value="pianoTP.lua"/>
+
+<movevent type="StepIn" actionid="53574" event="script" value="dark_darashia_Access.lua"/>
+
+<!-- POI -->
+<movevent type="StepIn" uniqueid="4652" event="script" value="PitsOfInferno/entrada.lua"/>
+<movevent type="StepIn" actionid="51923" event="script" value="PitsOfInferno/piso1.lua"/>
+<movevent type="StepOut" actionid="51923" event="script" value="PitsOfInferno/piso1.lua"/>
+<movevent type="StepIn" actionid="51924" event="script" value="PitsOfInferno/piso2.lua"/>
+<movevent type="StepIn" actionid="51925" event="script" value="PitsOfInferno/piso3.lua"/>
+<movevent type="StepIn" actionid="51926" event="script" value="PitsOfInferno/piso4.lua"/>
+<movevent type="StepIn" actionid="51927" event="script" value="PitsOfInferno/piso5.lua"/>
+<movevent type="StepIn" actionid="51928" event="script" value="PitsOfInferno/piso6.lua"/>
+<movevent type="StepIn" actionid="51929" event="script" value="PitsOfInferno/piso7.lua"/>
+<movevent type="StepIn" actionid="51930" event="script" value="PitsOfInferno/piso8.lua"/>
+<movevent type="StepIn" actionid="51942" event="script" value="PitsOfInferno/piso9.lua"/>
+<movevent type="StepIn" actionid="51945" event="script" value="PitsOfInferno/piso10.lua"/>
+<movevent type="StepIn" actionid="23425" event="script" value="PitsOfInferno/semquest.lua"/>
+<movevent type="StepIn" actionid="23426" event="script" value="Rook/anihinaoentra.lua"/>
+<movevent type="StepIn" actionid="23427" event="script" value="Rook/bossnaoentra.lua"/>
+<movevent type="StepIn" actionid="51931" event="script" value="PitsOfInferno/pisoerrado.lua"/>
+<movevent type="StepIn" actionid="51933" event="script" value="PitsOfInferno/trono.lua"/>
+<movevent type="StepIn" actionid="51934" event="script" value="PitsOfInferno/trono.lua"/>
+<movevent type="StepIn" actionid="51935" event="script" value="PitsOfInferno/trono.lua"/>
+<movevent type="StepIn" actionid="51936" event="script" value="PitsOfInferno/trono.lua"/>
+<movevent type="StepIn" actionid="51937" event="script" value="PitsOfInferno/trono.lua"/>
+<movevent type="StepIn" actionid="51938" event="script" value="PitsOfInferno/trono.lua"/>
+<movevent type="StepIn" actionid="51944" event="script" value="PitsOfInferno/trono.lua"/>
+<movevent type="StepIn" fromaid="51947" toaid="51952" event="script" value="PitsOfInferno/pisofinal.lua"/>
+<movevent type="StepIn" actionid="50087" event="script" value="PitsOfInferno/pumin.lua"/>
+<movevent type="StepIn" actionid="59923" event="script" value="PitsOfInferno/knightsfire.lua"/>
+<movevent type="StepIn" actionid="59924" event="script" value="PitsOfInferno/paladinfire.lua"/>
+<movevent type="StepIn" actionid="59925" event="script" value="PitsOfInferno/druidfire.lua"/>
+<movevent type="StepIn" actionid="59926" event="script" value="PitsOfInferno/sorcfire.lua"/>
+<!-- HOTA -->
+<movevent type="StepIn" actionid="50999" event="script" value="hota/portal1.lua"/>
+<movevent type="StepIn" actionid="12101" event="script" value="hota/portal2.lua"/>
+
+<movevent event="AddItem" actionid="60991" script="Parchment.lua"/>
+	
+<!-- postman quest -->
+<movevent type="StepIn" actionid="7841" event="script" value="postman quest/postmanQuestTravel1.lua"/>
+<movevent type="StepIn" actionid="7842" event="script" value="postman quest/postmanQuestTravel2.lua"/>
+<movevent type="StepIn" actionid="7843" event="script" value="postman quest/postmanQuestTravel3.lua"/>
+<movevent type="StepIn" actionid="7844" event="script" value="postman quest/postmanQuestTravel4.lua"/>
+
+<!-- hota quest -->
+<movevent type="StepIn" actionid="50991" event="script" value="hota/Omruc.lua"/>
+<movevent type="StepIn" actionid="50992" event="script" value="hota/Thalas.lua"/>
+<movevent type="StepIn" actionid="50993" event="script" value="hota/Dipthrah.lua"/>
+<movevent type="StepIn" actionid="50994" event="script" value="hota/Mahrdis.lua"/>
+<movevent type="StepIn" actionid="50995" event="script" value="hota/Vashresamun.lua"/>
+<movevent type="StepIn" actionid="50996" event="script" value="hota/Morguthis.lua"/>
+<movevent type="StepIn" actionid="50997" event="script" value="hota/Rahemos.lua"/>
+<movevent type="StepIn" actionid="50998" event="script" value="hota/Ashmunrah.lua"/>
+
+<movevent type="StepIn" actionid="9991" event="script" value="dhstone.lua"/>
+<movevent type="StepOut" actionid="9991" event="script" value="dhstone.lua"/>
+
+<movevent type="StepIn" actionid="9992" event="script" value="dhstone2.lua"/>
+<movevent type="StepOut" actionid="9992" event="script" value="dhstone2.lua"/>
+	
+<movevent event="StepIn" actionid="9009" script="sorceres.lua"/>
+<movevent event="StepIn" actionid="9010" script="druids.lua"/>
+
+<!-- banshee quest -->
+	<movevent event="StepIn" actionid="9014" script="banshee/seal_1.lua"/> 
+	<movevent event="StepIn" actionid="9015" script="banshee/seal_2.lua"/> 
+	<movevent event="StepIn" actionid="9016" script="banshee/seal_3.lua"/>
+	<movevent event="StepIn" actionid="9019" script="banshee/seal_4.lua"/> 
+	<movevent event="StepIn" actionid="9020" script="banshee/seal_5.lua"/>
+	<movevent event="StepIn" actionid="9017" script="banshee/seal_3.lua"/>
+	<movevent event="StepIn" actionid="9018" script="banshee/seal_3.lua"/>
+	<movevent event="StepIn" actionid="9021" script="banshee/white_black_pearl 1.lua"/>
+	<movevent event="StepIn" actionid="9022" script="banshee/white_black_pearl 2.lua"/>
+	<movevent event="StepIn" actionid="9023" script="banshee/white_black_flame.lua"/>
+	<movevent event="StepIn" actionid="9024" script="banshee/third_seal_levers.lua"/>
+	<movevent event="StepIn" actionid="9027" script="banshee/tpnorth.lua"/>
+	<movevent event="StepIn" actionid="9994" script="banshee/entrada3.lua"/>
+	<movevent event="StepIn" actionid="9995" script="banshee/entrada1.lua"/>
+	<movevent event="StepIn" actionid="9996" script="banshee/entrada2.lua"/>	
+<!-- Antibot Loot copper coins -->
+
+<movevent event="StepIn" actionid="7037" script="Rook_SpikeSword_LastDoor.lua"/> <!-- Rook Spikesword storage for web -->
+
+<movevent event="AddItem" tileitem="1" itemid="2342" script="Helmet_of_the_Ancients.lua"/>  
+
+<movevent type="StepIn" actionid="9993" event="script" value="premium.lua"/>
+<movevent event="StepIn" actionid="7000" script="Rookgaard_quests.lua"/>
+<movevent event="StepIn" actionid="8000" script="main_quests.lua"/>
+<movevent event="StepOut" actionid="8000" script="main_quests.lua"/>
+<movevent event="AddItem" tileitem="1" actionid="8001" script="Main_OnAddItems.lua"/>  
+
+	<!-- Tombs with Scarab Coin -->
+	<movevent event="AddItem" tileitem="1" actionid="5000" script="tools/tombs.lua"/>  
+	<movevent event="StepIn" actionid="5001" script="tools/tombs.lua"/>
+	<movevent event="StepIn" actionid="5011" script="tools/tombsexit.lua"/>
+	
+<!-- trap -->
+<movevent event="StepIn"  itemid="2579" script="tools/trap.lua" />
+<movevent event="StepIn"  itemid="4208" script="tools/Jungle Maw.lua" />
+
+  
+<!-- Snow -->
+	<movevent event="StepIn" itemid="4646" script="tileblock.lua" />
+	<movevent event="StepIn" itemid="4649" script="tileblock.lua" />
+	<movevent event="StepIn" itemid="4645" script="tileblock.lua" />
+	<movevent event="StepIn" itemid="4651" script="tileblock.lua" />
+	
+<movevent event="StepIn"  actionid="44481" script="pisoDarkShieldQuest.lua" />
+<movevent event="StepOut"  actionid="44481" script="pisoDarkShieldQuest.lua" />
+
+<!-- Not Used -->
+	<movevent event="Equip" itemid="2656" slot="armor" function="onEquipItem" /><!-- Blue robe -->
+	<movevent event="DeEquip" itemid="2656" slot="armor" function="onDeEquipItem" /><!-- Blue robe -->
+<!-- Not Used -->
+
+
+
+<movevent event="StepIn" itemid="1397" script="mystic flame.lua"/> <!-- Blue fire -->
+<movevent event="StepIn" actionid="301" script="temple checker.lua"/> <!-- Temple check tiles -->
+<movevent event="StepIn" actionid="302" script="temple checker.lua"/> <!-- Temple check tiles -->
+
+<movevent event="StepIn"  actionid="9000" script="main movements.lua" />
+<movevent event="StepOut"  actionid="9000" script="main movements.lua" />
+<movevent event="StepIn"  itemid="1387" script="teleport field.lua" />
+			
+    <!-- Doors  
+	<movevent event="StepOut" itemid="1214" script="keydoors.lua"/> 
+	<movevent event="StepOut" itemid="1211" script="keydoors.lua"/>-->
+	
+	<movevent event="StepOut" itemid="1224" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1226" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1242" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1244" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1228" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1230" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1246" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1248" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1256" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1258" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1260" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="1262" script="closingdoor.lua"/>
+	
+	<movevent event="StepOut" itemid="3541" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="3543" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="3550" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="3552" script="closingdoor.lua"/>
+	<!--<movevent event="StepOut"  actionid="42357" script="closingdoor.lua" />
+	<movevent event="StepOut"  actionid="42366" script="closingdoor.lua" />
+	<movevent event="StepOut"  actionid="42376" script="closingdoor.lua" />
+	<movevent event="StepOut"  actionid="42386" script="closingdoor.lua" /> -->
+	<movevent event="StepOut" itemid="5104" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5106" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5113" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5115" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5122" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5124" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5131" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5133" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5289" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5291" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5293" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5295" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5746" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="5749" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6199" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6201" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6203" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6205" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6207" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6209" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6260" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6262" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6264" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6266" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6897" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6899" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6906" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="6908" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="7039" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="7041" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="7048" script="closingdoor.lua"/>
+	<movevent event="StepOut" itemid="7050" script="closingdoor.lua"/>
+	
+    <!-- Adding Doors to the map -->
+	<movevent event="AddItem" itemid="1227" script="onadd_gateofexp.lua"/>
+	<movevent event="AddItem" itemid="1229" script="onadd_gateofexp.lua"/>
+	<movevent event="AddItem" itemid="1245" script="onadd_gateofexp.lua"/>
+	<movevent event="AddItem" itemid="1247" script="onadd_gateofexp.lua"/>
+	<movevent event="AddItem" itemid="1259" script="onadd_gateofexp.lua"/>
+	<movevent event="AddItem" itemid="1261" script="onadd_gateofexp.lua"/>
+	
+	<movevent event="AddItem" itemid="3541" script="onadd_gateofexp.lua"/>
+	<movevent event="AddItem" itemid="3543" script="onadd_gateofexp.lua"/>
+	<movevent event="AddItem" itemid="3550" script="onadd_gateofexp.lua"/>
+	<movevent event="AddItem" itemid="3552" script="onadd_gateofexp.lua"/>   
+	
+	<!-- Adding quest doors to the map -->
+	<movevent event="AddItem" itemid="1223" script="onadd_questdoor.lua"/>
+	<movevent event="AddItem" itemid="1225" script="onadd_questdoor.lua"/>
+	<movevent event="AddItem" itemid="1241" script="onadd_questdoor.lua"/>
+	<movevent event="AddItem" itemid="1243" script="onadd_questdoor.lua"/>
+	<movevent event="AddItem" itemid="1255" script="onadd_questdoor.lua"/>
+	<movevent event="AddItem" itemid="1257" script="onadd_questdoor.lua"/>
+
+    <!-- Adding locked doors to the map -->
+	<movevent event="AddItem" itemid="1209" script="onadd_lockeddoor.lua"/>
+	<movevent event="AddItem" itemid="1212" script="onadd_lockeddoor.lua"/>
+	<movevent event="AddItem" itemid="1231" script="onadd_lockeddoor.lua"/>
+	<movevent event="AddItem" itemid="1234" script="onadd_lockeddoor.lua"/>
+	<movevent event="AddItem" itemid="1249" script="onadd_lockeddoor.lua"/>
+	<movevent event="AddItem" itemid="1252" script="onadd_lockeddoor.lua"/>	
+	<movevent event="Equip" itemid="2357" slot="ring" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2357" slot="ring" function="onDeEquipItem" />
+	
+		<movevent event="Equip" itemid="2644" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2644" slot="feet" function="onDeEquipItem" />
+
+	
+	<movevent type="StepIn" itemid="293" event="script" value="decay.lua"/>
+	<movevent type="StepIn" itemid="461" event="script" value="decay.lua"/>
+	<movevent event="StepIn" itemid="416" script="depot tiles.lua"/>
+	<movevent event="StepOut" itemid="417" script="depot tiles.lua"/>
+	<movevent event="StepIn" itemid="426" script="depot tiles.lua"/>
+	<movevent event="StepOut" itemid="425" script="depot tiles.lua"/>
+	<movevent event="StepIn" itemid="446" script="depot tiles.lua"/>
+	<movevent event="StepOut" itemid="447" script="depot tiles.lua"/>
+	<movevent event="StepIn" itemid="3216" script="depot tiles.lua"/>
+	<movevent event="StepOut" itemid="3217" script="depot tiles.lua"/>
+
+	<movevent event="Equip" itemid="2467" slot="armor" function="onEquipItem" /> --leather armor
+	<movevent event="DeEquip" itemid="2467" slot="armor" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2649" slot="legs" function="onEquipItem" /> --leather legs
+	<movevent event="DeEquip" itemid="2649" slot="legs" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8873" slot="legs" function="onEquipItem" /> --rebound legs
+	<movevent event="DeEquip" itemid="8873" slot="legs" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8880" slot="legs" function="onEquipItem" /> --rebound legs +1
+	<movevent event="DeEquip" itemid="8880" slot="legs" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8881" slot="legs" function="onEquipItem" /> --rebound legs +2
+	<movevent event="DeEquip" itemid="8881" slot="legs" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8882" slot="legs" function="onEquipItem" /> --rebound legs +3
+	<movevent event="DeEquip" itemid="8882" slot="legs" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="2500" slot="armor" function="onEquipItem" />  --Amazon armor
+	<movevent event="DeEquip" itemid="2500" slot="armor" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8823" slot="armor" function="onEquipItem" />  --evasive mantle
+	<movevent event="DeEquip" itemid="8823" slot="armor" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8877" slot="armor" function="onEquipItem" />  --evasive mantle +1
+	<movevent event="DeEquip" itemid="8877" slot="armor" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8878" slot="armor" function="onEquipItem" />  --evasive mantle +2
+	<movevent event="DeEquip" itemid="8878" slot="armor" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8879" slot="armor" function="onEquipItem" />  --evasive mantle +3
+	<movevent event="DeEquip" itemid="8879" slot="armor" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="2494" slot="armor" function="onEquipItem" />  --Demon Armor
+	<movevent event="DeEquip" itemid="2494" slot="armor" function="onDeEquipItem" />		
+	<movevent event="Equip" itemid="2472" slot="armor" function="onEquipItem" />  --Magic plate armor
+	<movevent event="DeEquip" itemid="2472" slot="armor" function="onDeEquipItem" />	
+	
+	<movevent event="Equip" itemid="8872" slot="head" function="onEquipItem" />  -voidpiercer helmet
+	<movevent event="DeEquip" itemid="8872" slot="head" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8874" slot="head" function="onEquipItem" />  -voidpiercer helmet +1
+	<movevent event="DeEquip" itemid="8874" slot="head" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8875" slot="head" function="onEquipItem" />  -voidpiercer helmet +2
+	<movevent event="DeEquip" itemid="8875" slot="head" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8876" slot="head" function="onEquipItem" />  -voidpiercer helmet +3
+	<movevent event="DeEquip" itemid="8876" slot="head" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="2471" slot="head" function="onEquipItem" />  -golden helmet
+	<movevent event="DeEquip" itemid="2471" slot="head" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8332" slot="head" function="onEquipItem" />  -golden helmet old
+	<movevent event="DeEquip" itemid="8332" slot="head" function="onDeEquipItem" />		
+	
+	
+
+    <!-- Amulets -->
+	<movevent event="Equip" itemid="8725" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="8725" slot="necklace" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="2161" slot="necklace" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2161" slot="necklace" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2170" slot="necklace" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2170" slot="necklace" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2172" slot="necklace" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2172" slot="necklace" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2173" slot="necklace" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2173" slot="necklace" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2197" slot="necklace" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2197" slot="necklace" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2198" slot="necklace" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2198" slot="necklace" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2199" slot="necklace" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2199" slot="necklace" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2200" slot="necklace" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2200" slot="necklace" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2201" slot="necklace" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2201" slot="necklace" function="onDeEquipItem" />
+
+	<!-- Hota -->
+	<movevent event="Equip" itemid="8671" slot="head" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2343" slot="head" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2343" slot="head" function="onDeEquipItem" />
+
+    <!-- Boots -->
+	<movevent event="Equip" itemid="2640" slot="feet" function="onEquipItem"/>
+	<movevent event="Equip" itemid="8474" slot="feet" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="8474" slot="feet" function="onDeEquipItem" />	
+	
+	<movevent event="Equip" itemid="5772" slot="ring" function="onEquipItem">
+	</movevent>
+	<movevent event="DeEquip" itemid="8100" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8100" slot="ring" function="onEquipItem"/>
+	
+	<movevent event="Equip" itemid="5771" slot="ring" function="onEquipItem">
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	<vocation id="3" showInDescription="1"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="Equip" itemid="8101" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="8101" slot="ring" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="2195" slot="feet" function="onEquipItem" />
+	<movevent event="DeEquip" itemid="2195" slot="feet" function="onDeEquipItem" />
+	
+<!--boots knight-->
+	<movevent event="Equip" itemid="8097" slot="feet" function="onEquipItem" >
+	<vocation id="4" showInDescription="1"/>
+	<vocation id="8" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8097" slot="feet" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8112" slot="feet" function="onEquipItem" >
+	<vocation id="4" showInDescription="1"/>
+	<vocation id="8" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8112" slot="feet" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8106" slot="feet" function="onEquipItem" >
+	<vocation id="4" showInDescription="1"/>
+	<vocation id="8" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8106" slot="feet" function="onDeEquipItem" />
+
+<!--boots sorcerer-->
+	<movevent event="Equip" itemid="5777" slot="feet" function="onEquipItem" >
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="5" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5777" slot="feet" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8128" slot="feet" function="onEquipItem" >
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="5" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8128" slot="feet" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8076" slot="feet" function="onEquipItem" >
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="5" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8076" slot="feet" function="onDeEquipItem" />
+<!-- boots druid-->
+	<movevent event="Equip" itemid="8124" slot="feet" function="onEquipItem" >
+	<vocation id="2" showInDescription="1"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8124" slot="feet" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8099" slot="feet" function="onEquipItem" >
+	<vocation id="2" showInDescription="1"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8099" slot="feet" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8144" slot="feet" function="onEquipItem" >
+	<vocation id="2" showInDescription="1"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8144" slot="feet" function="onDeEquipItem" />
+	
+	
+<!-- boots pally-->
+	<movevent event="Equip" itemid="8093" slot="feet" function="onEquipItem" >
+	<vocation id="3" showInDescription="1"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8093" slot="feet" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8095" slot="feet" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="8095" slot="feet" function="onDeEquipItem" />
+	
+	<!-- Ancestros Necklace -->
+	<movevent event="Equip" itemid="8120" slot="necklace" function="onEquipItem" > 
+	</movevent>
+	<movevent event="DeEquip" itemid="8120" slot="necklace" function="onDeEquipItem" />	
+	
+	
+	<!-- winged helmet-->
+	<movevent event="Equip" itemid="2474" slot="head" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2474" slot="head" function="onDeEquipItem" />
+	
+	<!-- dragon scale legs-->
+	<movevent event="Equip" itemid="2469" slot="legs" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2469" slot="legs" function="onDeEquipItem" />
+	
+
+	
+	<movevent event="Equip" itemid="8098" slot="feet" function="onEquipItem" >
+	<vocation id="3" showInDescription="1"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8098" slot="feet" function="onDeEquipItem" />
+	
+	<!-- SETS KINA-->
+	<movevent event="Equip" itemid="8137" slot="head" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8137" slot="head" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8138" slot="armor" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8138" slot="armor" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8139" slot="legs" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8139" slot="legs" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8140" slot="hand" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8140" slot="hand" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8111" slot="armor" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8111" slot="armor" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8113" slot="head" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8113" slot="head" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8114" slot="legs" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8114" slot="legs" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8115" slot="hand" function="onEquipItem" >
+	<vocation id="4"/>
+	<vocation id="3"/>
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="8" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8115" slot="hand" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8102" slot="armor" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8102" slot="armor" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8103" slot="legs" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8103" slot="legs" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8104" slot="hand" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8104" slot="hand" function="onDeEquipItem" />
+		
+	<movevent event="Equip" itemid="8105" slot="head" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8105" slot="head" function="onDeEquipItem" />
+	
+		<!-- SETS PALLY-->
+	<movevent event="Equip" itemid="8078" slot="head" function="onEquipItem" >
+	<vocation id="3"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8078" slot="head" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8070" slot="armor" function="onEquipItem" >
+	<vocation id="3"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8070" slot="armor" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8084" slot="legs" function="onEquipItem" >
+	<vocation id="3"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8084" slot="legs" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="5813" slot="head" function="onEquipItem" >
+	<vocation id="3"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5813" slot="head" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="5814" slot="legs" function="onEquipItem" >
+	<vocation id="3"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5814" slot="legs" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="5815" slot="armor" function="onEquipItem" >
+	<vocation id="3"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5815" slot="armor" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="5780" slot="head" function="onEquipItem" >
+	<vocation id="3"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5780" slot="head" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="5779" slot="armor" function="onEquipItem" >
+	<vocation id="4"/>
+	<vocation id="8" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5779" slot="armor" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="5778" slot="legs" function="onEquipItem" >
+	<vocation id="3"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5778" slot="legs" function="onDeEquipItem" />
+	
+	<!-- SET DRUID-->
+	<movevent event="Equip" itemid="8141" slot="head" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8141" slot="head" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8142" slot="armor" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8142" slot="armor" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8143" slot="legs" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8143" slot="legs" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8129" slot="head" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8129" slot="head" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8130" slot="armor" function="onEquipItem" >
+	<vocation id="1"/>
+	<vocation id="2"/>
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8130" slot="armor" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8131" slot="legs" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8131" slot="legs" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8121" slot="head" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8121" slot="head" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8122" slot="legs" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8122" slot="legs" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="8123" slot="armor" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8123" slot="armor" function="onDeEquipItem" />
+
+	<!-- Sorcerer -->
+	<movevent event="Equip" itemid="8126" slot="head" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8126" slot="head" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8125" slot="armor" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8125" slot="armor" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8127" slot="legs" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8127" slot="legs" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8074" slot="head" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8074" slot="head" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8075" slot="armor" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8075" slot="armor" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="8077" slot="legs" function="onEquipItem" >
+	<vocation id="2"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8077" slot="legs" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="5809" slot="head" function="onEquipItem" >
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5809" slot="head" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="5811" slot="armor" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5811" slot="armor" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="5810" slot="legs" function="onEquipItem" >
+	<vocation id="3" showInDescription="1"/>
+	<vocation id="7" showInDescription="0"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5810" slot="legs" function="onDeEquipItem" />
+
+
+	<!-- Campfires -->
+	<movevent event="StepIn" itemid="1423" function="onStepInField" />
+	<movevent event="AddItem" itemid="1423" function="onAddField" />
+
+	<movevent event="StepIn" itemid="1424" function="onStepInField" />
+	<movevent event="AddItem" itemid="1424" function="onAddField" />
+
+	<movevent event="StepIn" itemid="1425" function="onStepInField" />
+	<movevent event="AddItem" itemid="1425" function="onAddField" />
+
+    <!-- Fields -->
+	<movevent type="StepIn" itemid="1487" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1487" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1488" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1488" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1489" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1489" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1490" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1490" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1491" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1491" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1492" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1492" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1493" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1493" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1494" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1494" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1495" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1495" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1496" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1496" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1497" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1497" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1498" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1498" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1499" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1499" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1500" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1500" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1501" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1501" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1502" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1502" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1503" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1503" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1504" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1504" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1505" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1505" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1506" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1506" event="function" value="onAddField"/>
+	<movevent type="StepIn" itemid="1507" event="function" value="onStepInField"/>
+	<movevent type="AddItem" itemid="1507" event="function" value="onAddField"/>
+
+    <!-- Rings -->
+	<movevent event="Equip" itemid="2208" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2211" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2211" slot="ring" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2209" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2212" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2212" slot="ring" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2207" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2210" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2210" slot="ring" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2166" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2203" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2203" slot="ring" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2213" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2215" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2215" slot="ring" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2168" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2205" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2205" slot="ring" function="onDeEquipItem" />	
+	
+
+	<movevent event="Equip" itemid="2214" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2216" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2216" slot="ring" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="2167" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2204" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2204" slot="ring" function="onDeEquipItem" />
+
+	
+	<movevent event="Equip" itemid="2164" slot="ring" function="onEquipItem"/>
+    <movevent event="DeEquip" itemid="2164" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2165" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2202" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2202" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="2169" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="2206" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="2206" slot="ring" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="6300" slot="ring" function="onEquipItem"/>
+	<movevent event="Equip" itemid="6301" slot="ring" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="6301" slot="ring" function="onDeEquipItem" />
+	<movevent event="StepIn"  itemid="1510" script="trap.lua" />
+	<movevent event="StepOut" itemid="1511" script="trap.lua" />
+	<movevent event="StepIn"  itemid="1512" script="trap.lua" />
+	<movevent event="StepOut" itemid="1513" script="trap.lua" />	
+	<movevent event="Equip" itemid="2662" slot="head" function="onEquipItem" />  -magician hat
+	<movevent event="DeEquip" itemid="2662" slot="head" function="onDeEquipItem" />		
+
+<!-- New armors -->
+	<movevent event="Equip" itemid="5803" slot="hand" function="onEquipItem" /> --Arbalast
+	<movevent event="DeEquip" itemid="5803" slot="hand" function="onDeEquipItem" />
+
+	<movevent event="Equip" itemid="7590" slot="hand" function="onEquipItem" /> --Dark master's spellbook
+	<movevent event="DeEquip" itemid="7590" slot="hand" function="onDeEquipItem" />
+	
+	<movevent event="Equip" itemid="7536" slot="armor" function="onEquipItem" /> --archer's armor
+	<movevent event="DeEquip" itemid="7536" slot="armor" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="7537" slot="armor" function="onEquipItem" /> --electro armor
+	<movevent event="DeEquip" itemid="7537" slot="armor" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="7538" slot="armor" function="onEquipItem" /> --hellfire armor
+	<movevent event="DeEquip" itemid="7538" slot="armor" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="7539" slot="armor" function="onEquipItem" /> --magician's armor
+	<movevent event="DeEquip" itemid="7539" slot="armor" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="7540" slot="armor" function="onEquipItem" /> --elite armor
+	<movevent event="DeEquip" itemid="7540" slot="armor" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="7541" slot="armor" function="onEquipItem" /> --plague armor
+	<movevent event="DeEquip" itemid="7541" slot="armor" function="onDeEquipItem" />
+	
+	<movevent event="StepIn" actionid="3010" script="rook_lvl2.lua"/>
+	<!-- <movevent event="StepIn" actionid="3011" script="rook_premiumPont.lua"/> -->
+	
+	<!-- ITENS DE BOSS -->
+	<!-- BOSS LVL 50 -->
+	
+	<!-- Titans Crossbow -->
+	<movevent event="Equip" itemid="5793" slot="hand" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5793" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Bow of Relic -->
+	<movevent event="Equip" itemid="5795" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5795" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Skull Chopper Axe -->
+	<movevent event="Equip" itemid="8154" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8154" slot="hand" function="onDeEquipItem" />
+	
+	<!-- basher hammer -->
+	<movevent event="Equip" itemid="8145" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8145" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Claymore Sword -->
+	<movevent event="Equip" itemid="5756" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5756" slot="hand" function="onDeEquipItem" />
+		
+	<!-- Divine Plate -->
+	<movevent event="Equip" itemid="8623" slot="armor" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8623" slot="armor" function="onDeEquipItem" />
+	
+	<!-- Skullcracker Armor -->
+	<movevent event="Equip" itemid="8624" slot="armor" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8624" slot="armor" function="onDeEquipItem" />
+	
+	<!-- Spellbook of Ancient Arcana -->
+	<movevent event="Equip" itemid="5812" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5812" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Vorgas Spellbook -->
+	<movevent event="Equip" itemid="5805" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5805" slot="hand" function="onDeEquipItem" />
+	
+	
+	<!-- skullmancer spellbook -->
+	<movevent event="Equip" itemid="8856" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8856" slot="hand" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8916" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8916" slot="hand" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8917" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8917" slot="hand" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8918" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8918" slot="hand" function="onDeEquipItem" />
+	
+	
+	
+	<!-- Spirit Cloak -->
+	<movevent event="Equip" itemid="8622" slot="armor" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8622" slot="armor" function="onDeEquipItem" />
+	
+	<!-- Hat of mad -->
+	<movevent event="Equip" itemid="2323" slot="head" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="2323" slot="head" function="onDeEquipItem" />
+	
+	<!-- Focus Cape -->
+	<movevent event="Equip" itemid="8695" slot="armor" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8695" slot="armor" function="onDeEquipItem" />
+	
+	<!-- Batwing Hat -->
+	<movevent event="Equip" itemid="8701" slot="head" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8701" slot="head" function="onDeEquipItem" />
+	
+	<!-- Spellbook of Enlightenment -->
+	<movevent event="Equip" itemid="8699" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8699" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Spellbook of Mind Control -->
+	<movevent event="Equip" itemid="8700" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8700" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Paladin Armor -->
+	<movevent event="Equip" itemid="8698" slot="armor" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8698" slot="armor" function="onDeEquipItem" />
+	
+	<!-- Vorgas Leather Armor -->
+	<movevent event="Equip" itemid="5783" slot="armor" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5783" slot="armor" function="onDeEquipItem" />
+	
+	<!-- The Devileye -->
+	<movevent event="Equip" itemid="8716" slot="hand" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8716" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Epirus Bow -->
+	<movevent event="Equip" itemid="8717" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8717" slot="hand" function="onDeEquipItem" />
+	
+	<!-- horned helmet-->
+	<movevent event="Equip" itemid="2496" slot="head" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2496" slot="head" function="onDeEquipItem" />
+	
+	<!-- GOlden Boots -->
+	<movevent event="Equip" itemid="2646" slot="feet" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2646" slot="feet" function="onDeEquipItem" />
+ <!-- Thorn Spitter -->
+	<movevent event="Equip" itemid="8524" slot="hand" function="onEquipItem" >
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8524" slot="hand" function="onDeEquipItem" />
+	
+	<!-- demon legs-->
+	<movevent event="Equip" itemid="2495" slot="legs" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2495" slot="legs" function="onDeEquipItem" />
+	
+	<!-- Rainbow Shield -->
+	<movevent event="Equip" itemid="8169" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="8169" slot="hand" function="onDeEquipItem" />
+	
+	<!-- fiery rainbow shield -->
+	<movevent event="Equip" itemid="8721" slot="hand" function="onEquipItem"/>
+	<movevent event="Equip" itemid="8710" slot="hand" function="onEquipItem"/>	
+	<movevent event="DeEquip" itemid="8710" slot="hand" function="onDeEquipItem" />	
+	
+	<!-- icy rainbow shield -->
+	<movevent event="Equip" itemid="8722" slot="hand" function="onEquipItem"/>
+	<movevent event="Equip" itemid="8709" slot="hand" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="8709" slot="hand" function="onDeEquipItem" />	
+
+	<!-- sparking rainbow shield -->
+	<movevent event="Equip" itemid="8720" slot="hand" function="onEquipItem"/>
+	<movevent event="Equip" itemid="8711" slot="hand" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="8711" slot="hand" function="onDeEquipItem" />	
+
+	<!-- terran rainbow shield -->
+	<movevent event="Equip" itemid="8719" slot="hand" function="onEquipItem"/>
+	<movevent event="Equip" itemid="8712" slot="hand" function="onEquipItem"/>
+	<movevent event="DeEquip" itemid="8712" slot="hand" function="onDeEquipItem" />	
+	
+	<!-- elvish bow -->
+	<movevent event="Equip" itemid="5751" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5751" slot="hand" function="onDeEquipItem" />
+	
+	<!-- baldors helmet -->
+	<movevent event="Equip" itemid="5776" slot="head" function="onEquipItem" >
+	<vocation id="0" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5776" slot="head" function="onDeEquipItem" />
+	
+	<!-- baldors armor -->
+	<movevent event="Equip" itemid="5775" slot="armor" function="onEquipItem" >
+	<vocation id="0" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5775" slot="armor" function="onDeEquipItem" />
+	
+	<!-- baldors shield -->
+	<movevent event="Equip" itemid="5773" slot="hand" function="onEquipItem" >
+	<vocation id="0" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5773" slot="hand" function="onDeEquipItem" />
+	
+	<!-- baldors legs -->
+	<movevent event="Equip" itemid="5774" slot="legs" function="onEquipItem" >
+	<vocation id="0" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5774" slot="legs" function="onDeEquipItem" />
+	
+	<!-- baldors boots -->
+	<movevent event="Equip" itemid="5770" slot="legs" function="onEquipItem" >
+	<vocation id="0" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="5770" slot="legs" function="onDeEquipItem" />
+	
+	<!-- blacksteel sword -->
+	<movevent event="Equip" itemid="5421" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5421" slot="hand" function="onDeEquipItem" />
+	
+	<!-- headchopper -->
+	<movevent event="Equip" itemid="5416" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5416" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Orcish Maul -->
+	<movevent event="Equip" itemid="5420" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5420" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Mystic Blade -->
+	<movevent event="Equip" itemid="5417" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5417" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Heroic Axe -->
+	<movevent event="Equip" itemid="5418" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5418" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Cranial Basher -->
+	<movevent event="Equip" itemid="5422" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5422" slot="hand" function="onDeEquipItem" />
+	
+	<!-- The Justice Seeker -->
+	<movevent event="Equip" itemid="5419" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5419" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Royal Axe -->
+	<movevent event="Equip" itemid="5424" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5424" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Blessed Sceptre -->
+	<movevent event="Equip" itemid="5423" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="5423" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Azrak Waraxe -->
+	<movevent event="Equip" itemid="8752" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8752" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Azrak Precision Bow -->
+	<movevent event="Equip" itemid="8753" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8753" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Azrak Furyblade -->
+	<movevent event="Equip" itemid="8754" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8754" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Azrak Wrathful Smasher -->
+	<movevent event="Equip" itemid="8755" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8755" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Azrakpiercer -->
+	<movevent event="Equip" itemid="8756" slot="hand" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8756" slot="hand" function="onDeEquipItem" />
+	
+	
+	<!-- Doompiercer -->
+	<movevent event="Equip" itemid="8842" slot="hand" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8842" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8883" slot="hand" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8883" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8884" slot="hand" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8884" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8885" slot="hand" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8885" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Doomstriker -->
+	<movevent event="Equip" itemid="8849" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8849" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8886" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8886" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8887" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8887" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8888" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8888" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Doomcleaver -->
+	<movevent event="Equip" itemid="8821" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8821" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8889" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8889" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8890" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8890" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8891" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8891" slot="hand" function="onDeEquipItem" />
+	
+	<!-- Doomblade -->
+	<movevent event="Equip" itemid="8834" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8834" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8892" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8892" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8893" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8893" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8894" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8894" slot="hand" function="onDeEquipItem" />
+	
+	<!-- doomcrusher -->
+	<movevent event="Equip" itemid="8820" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8820" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8895" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8895" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8896" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8896" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8897" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8897" slot="hand" function="onDeEquipItem" />
+	
+	<!-- darkslash axe -->
+	<movevent event="Equip" itemid="8852" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8852" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8898" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8898" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8899" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8899" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8900" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8900" slot="hand" function="onDeEquipItem" />
+	
+	<!-- windstrike bow -->
+	<movevent event="Equip" itemid="8829" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8829" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8901" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8901" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8902" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8902" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8903" slot="hand" function="onEquipItem" >
+	<vocation id="5" showInDescription="0"/>
+	<vocation id="6" showInDescription="0"/>
+	<vocation id="1" showInDescription="1"/>
+	<vocation id="2" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8903" slot="hand" function="onDeEquipItem" />
+	
+	<!-- ashblade sword -->
+	<movevent event="Equip" itemid="8828" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8828" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8904" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8904" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8905" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8905" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8906" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8906" slot="hand" function="onDeEquipItem" />
+	
+	<!-- ashblade sword -->
+	<movevent event="Equip" itemid="8851" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8851" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8907" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8907" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8908" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8908" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8909" slot="hand" function="onEquipItem" >
+	<vocation id="8" showInDescription="0"/>
+	<vocation id="4" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8909" slot="hand" function="onDeEquipItem" />
+	
+	<!-- hellbolt crossbow -->
+	<movevent event="Equip" itemid="8836" slot="hand" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8836" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8910" slot="hand" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8910" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8911" slot="hand" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8911" slot="hand" function="onDeEquipItem" />	
+	<movevent event="Equip" itemid="8912" slot="hand" function="onEquipItem" >
+	<vocation id="7" showInDescription="0"/>
+	<vocation id="3" showInDescription="1"/>
+	</movevent>
+	<movevent event="DeEquip" itemid="8912" slot="hand" function="onDeEquipItem" />
+	
+	
+	<!-- Drakeshield -->
+	<movevent event="Equip" itemid="8853" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="8853" slot="hand" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8913" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="8913" slot="hand" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8914" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="8914" slot="hand" function="onDeEquipItem" />
+	<movevent event="Equip" itemid="8915" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="8915" slot="hand" function="onDeEquipItem" />
+	
+	
+	
+	<!-- SHIELDS -->
+	<!-- Blessed Shield -->
+	<movevent event="Equip" itemid="2523" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2523" slot="hand" function="onDeEquipItem" />
+	<!-- Great Shield -->
+	<movevent event="Equip" itemid="2522" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2522" slot="hand" function="onDeEquipItem" />	
+	<!-- Mastermind Shield -->
+	<movevent event="Equip" itemid="2514" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2514" slot="hand" function="onDeEquipItem" />	
+	<!-- Tempest Shield -->
+	<movevent event="Equip" itemid="2542" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2542" slot="hand" function="onDeEquipItem" />	
+	<!-- Demon Shield -->
+	<movevent event="Equip" itemid="2520" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2520" slot="hand" function="onDeEquipItem" />	
+	<!-- Vampire Shield -->
+	<movevent event="Equip" itemid="2534" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2534" slot="hand" function="onDeEquipItem" />	
+	<!-- Phoenix Shield -->
+	<movevent event="Equip" itemid="2539" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2539" slot="hand" function="onDeEquipItem" />	
+	<!-- Shield of Honor -->
+	<movevent event="Equip" itemid="2517" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2517" slot="hand" function="onDeEquipItem" />	
+	<!-- Medusa Shield -->
+	<movevent event="Equip" itemid="2536" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2536" slot="hand" function="onDeEquipItem" />	
+	<!-- Tower Shield -->
+	<movevent event="Equip" itemid="2528" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2528" slot="hand" function="onDeEquipItem" />	
+	<!-- Eagle Shield -->
+	<movevent event="Equip" itemid="2538" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2538" slot="hand" function="onDeEquipItem" />	
+	<!-- Crown Shield -->
+	<movevent event="Equip" itemid="2519" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2519" slot="hand" function="onDeEquipItem" />	
+	<!-- Amazon Shield -->
+	<movevent event="Equip" itemid="2537" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2537" slot="hand" function="onDeEquipItem" />	
+	<!-- Dragon Shield -->
+	<movevent event="Equip" itemid="2516" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2516" slot="hand" function="onDeEquipItem" />	
+	<!-- Guardian Shield -->
+	<movevent event="Equip" itemid="2515" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2515" slot="hand" function="onDeEquipItem" />	
+	<!-- Griffin Shield -->
+	<movevent event="Equip" itemid="2533" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2533" slot="hand" function="onDeEquipItem" />	
+	<!-- Norse Shield -->
+	<movevent event="Equip" itemid="8673" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="8673" slot="hand" function="onDeEquipItem" />	
+	<!-- Castle Shield -->
+	<movevent event="Equip" itemid="2535" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2535" slot="hand" function="onDeEquipItem" />	
+	<!-- Bonelord Shield -->
+	<movevent event="Equip" itemid="2518" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2518" slot="hand" function="onDeEquipItem" />	
+	<!-- Tusk Shield -->
+	<movevent event="Equip" itemid="3973" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="3973" slot="hand" function="onDeEquipItem" />	
+	<!-- Rose Shield -->
+	<movevent event="Equip" itemid="2527" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2527" slot="hand" function="onDeEquipItem" />	
+	<!-- Ancient Shield -->
+	<movevent event="Equip" itemid="2532" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2532" slot="hand" function="onDeEquipItem" />	
+	<!-- Tortoise Shield -->
+	<movevent event="Equip" itemid="8678" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="8678" slot="hand" function="onDeEquipItem" />	
+	<!-- Salamander Shield -->
+	<movevent event="Equip" itemid="3975" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="3975" slot="hand" function="onDeEquipItem" />	
+	<!-- Dwarven Shield -->
+	<movevent event="Equip" itemid="2525" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2525" slot="hand" function="onDeEquipItem" />	
+	<!-- Scarab Shield -->
+	<movevent event="Equip" itemid="2540" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2540" slot="hand" function="onDeEquipItem" />	
+	<!-- Dark Shield -->
+	<movevent event="Equip" itemid="2521" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2521" slot="hand" function="onDeEquipItem" />	
+	<!-- Battle Shield -->
+	<movevent event="Equip" itemid="2513" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2513" slot="hand" function="onDeEquipItem" />	
+	<!-- Viking Shield -->
+	<movevent event="Equip" itemid="2531" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2531" slot="hand" function="onDeEquipItem" />	
+	<!-- Sentinel Shield -->
+	<movevent event="Equip" itemid="3974" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="3974" slot="hand" function="onDeEquipItem" />	
+	<!-- Ornamented Shield -->
+	<movevent event="Equip" itemid="2524" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2524" slot="hand" function="onDeEquipItem" />	
+	<!-- Steel Shield -->
+	<movevent event="Equip" itemid="2509" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2509" slot="hand" function="onDeEquipItem" />	
+	<!-- Bone Shield -->
+	<movevent event="Equip" itemid="2541" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2541" slot="hand" function="onDeEquipItem" />
+	<!-- Copper Shield -->
+	<movevent event="Equip" itemid="2530" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2530" slot="hand" function="onDeEquipItem" />
+	<!-- Black Shield -->
+	<movevent event="Equip" itemid="2529" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2529" slot="hand" function="onDeEquipItem" />
+	<!-- Plate Shield -->
+	<movevent event="Equip" itemid="2510" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2510" slot="hand" function="onDeEquipItem" />
+	<!-- Brass Shield -->
+	<movevent event="Equip" itemid="2511" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2511" slot="hand" function="onDeEquipItem" />
+	<!-- Studded Shield -->
+	<movevent event="Equip" itemid="2526" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2526" slot="hand" function="onDeEquipItem" />
+	<!-- Wooden Shield -->
+	<movevent event="Equip" itemid="2512" slot="hand" function="onEquipItem" >
+	</movevent>
+	<movevent event="DeEquip" itemid="2512" slot="hand" function="onDeEquipItem" />
+</movements>

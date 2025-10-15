@@ -1,0 +1,30 @@
+<raid>
+<announce delay="1000" type="event" message="Sightings of undead, west of Darashia! Imminent invasion is suspected!" />
+<announce delay="60000" type="event" message="Hordes of undead invade from the west of Darashia!" />
+<announce delay="60000" type="event" message="The undead are attacking Darashia!" />
+
+  <!--Area Spawns-->
+  <areaspawn delay="1000" fromx="33130" fromy="32415" fromz="7" tox="33167" toy="32461" toz="7">
+    <monster name="Skeletondara(raid)" amount="30" />
+    <monster name="Ghouldara(raid)" amount="30" />
+	<monster name="Crypt Shambler(raid)" amount="15" />
+	<monster name="Stalker(raid)" amount="15" />
+  </areaspawn>
+  
+  <areaspawn delay="60000" fromx="33130" fromy="32415" fromz="7" tox="33167" toy="32461" toz="7">
+	<monster name="Stalker(raid)" amount="10" />
+    <monster name="Demon Skeleton(raid)" amount="14" />
+    <monster name="Mummy(raid)" amount="20" />
+	<monster name="Beholder(raid)" amount="8" />
+	<monster name="Vampire(raid)" amount="5" />
+  </areaspawn>
+ 
+  <areaspawn delay="60000" fromx="33130" fromy="32415" fromz="7" tox="33167" toy="32461" toz="7">
+	<monster name="Stalker(raid)" amount="5" />
+    <monster name="BoneBeast(raid)" amount="8" />
+    <monster name="Necromancer(raid)" amount="10" />
+	<monster name="Lich(raid)" amount="10" />
+	<monster name="Vampire(raid)" amount="5" />
+  </areaspawn>
+
+</raid>

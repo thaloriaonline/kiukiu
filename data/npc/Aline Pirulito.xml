@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Aline Lollipop" script="default.lua" walkinterval="3500"  access="3" floorchange="0">
+<health now="100" max="100"/>
+<look type="138" head="79" body="94" legs="94" feet="0" />
+<parameters>
+<parameter key="message_greet" value="I am only available for my great love Ferri Ferrado."/>
+<parameter key="message_farewell" value="Bye Bye."/>
+
+</parameters>
+</npc>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Templarius" nameDescription="a templarius" race="blood" experience="2000" speed="390" manacost="0">
+  <health now="2200" max="2200"/>
+  <look type="452" head="95" body="95" legs="95" feet="95" corpse="8373"/>
+  <targetchange interval="2000" chance="3"/>
+  <strategy attack="80" defense="10"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+		<attack name="melee" interval="2000" skill="60" attack="130"/>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-120" max="-250">
+			<attribute key="shootEffect" value="throwingknife"/>
+		</attack>
+		<attack name="melee" interval="2000" chance="20" range="7" radius="3" target="0" min="-150" max="-300">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+	</attacks>
+  <defenses armor="40" defense="55">
+		<defense name="healing" interval="2000" chance="18" min="180" max="290">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="1"/>
+    <immunity fire="1"/>
+    <immunity poison="1"/>
+    <immunity lifedrain="0"/>
+    <immunity paralyze="1"/>
+    <immunity outfit="1"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="FOR HONOR!" yell="1"/>
+    <voice sentence="GOD BLESS YOU!" yell="1"/>
+  </voices>
+	<loot>
+    <item id="1988" chance="100000"> -- bag
+        <inside>
+            <item id="2488" chance="750" /> -- crown legs :: Arm 5
+            <item id="2487" chance="750" /> -- crown armor
+            <item id="2533" chance="2000" /> -- griffin shield :: Arm 10
+            <item id="2391" chance="2500" /> -- war hammer :: Def 16 :: Atk 47
+            <item id="8603" chance="500" /> -- mercenary sword :: Arm 8
+            <item id="2514" chance="400" /> -- mastermind shield :: Arm 12
+            <item id="2489" chance="8500" /> -- dark armor
+			<item id="2490" chance="8500" /> -- dark helmet
+        </inside>
+    </item>
+    <item id="2389" countmax="3" chance="20650" /> -- spear :: Atk 25
+    <item id="2457" chance="12675" /> -- steel helmet :: Arm 6
+    <item id="2417" chance="6825" /> -- battle hammer :: Def 14 :: Atk 24
+	<item id="8635" countmax="4" chance="7000" /> -- Soul Orb
+    <item id="2148" countmax="99" chance="37175" /> -- gold coin
+    <item id="2148" countmax="58" chance="37175" /> -- gold coin
+	<item id="2152" countmax="4" chance="10175" /> -- platinum coin	
+</loot>
+</monster>

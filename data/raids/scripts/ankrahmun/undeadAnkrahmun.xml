@@ -1,0 +1,18 @@
+<raid>
+<announce delay="1000" type="event" message="Some skeletons are assembling north of Ankrahmun!" />
+<announce delay="60000" type="event" message="Ghosts and Goblins are invading Ankrahmun from the north!" />
+<announce delay="60000" type="event" message="Ghouls and Ghosts are invading Ankrahmun from the north!" />
+
+  <!--Area Spawns-->
+  <areaspawn delay="1000" fromx="33221" fromy="32728" fromz="7" tox="33253" toy="32748" toz="7">
+    <monster name="Skeleton(raid)" amount="40" />
+  </areaspawn>
+   <areaspawn delay="1000" fromx="33221" fromy="32728" fromz="7" tox="33253" toy="32748" toz="7">
+    <monster name="Ghost(raid)" amount="20" />
+	<monster name="Goblin(raid)" amount="40" />
+  </areaspawn>
+  <areaspawn delay="1000" fromx="33221" fromy="32728" fromz="7" tox="33253" toy="32748" toz="7">
+    <monster name="Ghost(raid)" amount="20" />
+	<monster name="Ghoul(raid)" amount="30" />
+  </areaspawn>
+</raid>

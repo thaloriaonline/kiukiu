@@ -1,0 +1,6 @@
+<raid>
+  <!--Area Spawns-->
+   <areaspawn delay="1000" fromx="32023" fromy="32185" fromz="7" tox="32109" toy="32214" toz="7">
+    <monster name="Snake(raid)" amount="50" />
+  </areaspawn>
+</raid>

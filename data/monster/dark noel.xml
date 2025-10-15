@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dark Noel" nameDescription="a dark noel" race="blood" experience="0" speed="550" manacost="0">
+  <health now="10000" max="10000"/>
+  <look type="160" head="0" body="114" legs="114" feet="114" corpse="0"/>
+  <targetchange interval="2000" chance="2"/>
+  <strategy attack="70" defense="10"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="70" attack="40"/>
+	<attack name="manadrain" interval="2000" chance="13" range="7" min="-15" max="-40"/>
+    <attack name="fire" interval="2000" chance="34" range="7" radius="7" target="1" min="-50" max="-100">
+      <attribute key="shootEffect" value="fire"/>
+      <attribute key="areaEffect" value="firearea"/>
+    </attack>
+    <attack name="fire" interval="2000" chance="16" length="8" spread="3" min="-60" max="-100">
+      <attribute key="areaEffect" value="firearea"/>
+    </attack>
+	<attack name="energy" interval="2000" chance="14" length="8" spread="0" min="-100" max="-150">
+      <attribute key="areaEffect" value="energy"/>
+    </attack>
+	<attack name="skills" interval="2000" chance="15" radius="3" target="0" shielding="-100" axe="-100" club="-100" sword="-100" fist="-100" distance="-100">
+		<attribute key="areaEffect" value="icearea"/>
+	</attack>
+  </attacks>
+  <defenses armor="35" defense="50">
+    <defense name="healing" interval="2000" chance="10" min="250" max="500">
+      <attribute key="areaEffect" value="blueshimmer"/>
+    </defense>
+  </defenses>
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="0"/>
+    <immunity fire="0"/>
+    <immunity poison="1"/>
+    <immunity lifedrain="1"/>
+    <immunity paralyze="1"/>
+    <immunity outfit="1"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <summons maxSummons="7">
+    <summon name="Dark Santa Assistant" interval="2000" chance="20" max="2"/>
+	<summon name="dark santa elf" interval="2000" chance="50" max="5"/>
+  </summons>
+  <voices interval="5000" chance="30">
+    <voice sentence="Ho Ho Ho... Come get your gift. hwo hwo hwo" yell="1"/>
+    <voice sentence="You were a bad kid this year... hwo hwo hwo" yell="1"/>
+  </voices>	
+</monster>

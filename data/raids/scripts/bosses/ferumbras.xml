@@ -1,0 +1,12 @@
+<raid>
+  <announce delay="1000" type="Event" message="The world trembles with the enormous power emanating from Goroma!" />
+  <announce delay="300000" type="Event" message="There are rumors that this is the power of Ferumbras. Save your lives, apparently he is returning to our world!" />
+  <announce delay="600000" type="Event" message="It's confirmed!!! Ferumbras has returned to our world!!! We are all lost..." />
+  <announce delay="905000" type="Event" message="Ferumbras is on his throne, in his tower on Goroma! Noble heroes, gather together to try to defeat this threat!!!" />
+  
+  <!--Area Spawns-->
+  <areaspawn delay="900000" fromx="31738" fromy="32617" fromz="4" tox="31743" toy="32619" toz="4">
+    <monster name="Ferumbras" amount="1" />
+  </areaspawn>
+</raid>
+

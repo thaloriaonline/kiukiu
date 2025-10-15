@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Mutated Bat" nameDescription="a mutated bat" race="blood" experience="615" speed="186">
+	<health now="900" max="900"/>
+	<look type="368" corpse="5831"/>
+	<targetchange interval="4000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="300"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="60" attack="50" poison="300"/>
+		<attack name="earth" interval="2000" chance="18" range="7" min="90" max="-180">
+			<attribute key="shootEffect" value="poison"/>
+		</attack>
+		<attack name="drown" interval="2000" chance="8" target="0" radius="6" min="-40" max="-100">
+			<attribute key="areaEffect" value="whitenote"/>
+		</attack>
+		<attack name="drunk" interval="2000" chance="8" target="0" radius="6" duration="15000">
+			<attribute key="areaeffect" value="yellownote"/>
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="30"/>
+	<immunities>
+		<immunity death="1"/>
+		<immunity earth="1"/>
+		<immunity drown="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Shriiiiiek"/>
+	</voices>
+	<loot>
+		<item name="black pearl" countmax="3" chance="720"/>
+		<item name="gold coin" countmax="30" chance="35000"/>
+		<item name="gold coin" countmax="100" chance="25000"/>
+		<item name="small amethyst" countmax="2" chance="800"/>
+		<item name="black pearl" countmax="2" chance="900"/>
+		<item name="energy ring" chance="990"/>
+		<item name="Obsidian Lance" chance="990"/>
+		<item name="battle shield" chance="7760"/>
+		<item name="black shield" chance="800"/>
+		<item id="8701" chance="500"/>
+		<item name="Battle Shield" chance="6070"/>
+		<item id="8603" chance="450" /><!-- Mercenary Sword -->
+	</loot>
+</monster>

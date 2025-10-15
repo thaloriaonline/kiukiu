@@ -1,0 +1,509 @@
+<?xml version="1.0"?>
+<outfits>
+	<!-- OUTFITS COMUNS SEM BONUS -->
+	<outfit id="1">
+		<list gender="0" lookType="136" name="Citizen"/>
+		<list gender="1" lookType="128" name="Citizen"/>
+	</outfit>
+
+	<outfit id="2">
+		<list gender="0" lookType="137" name="Hunter"/>
+		<list gender="1" lookType="129" name="Hunter"/>
+	</outfit>
+
+	<outfit id="3">
+		<list gender="0" lookType="138" name="Mage"/>
+		<list gender="1" lookType="130" name="Mage"/>
+	</outfit>
+
+	<outfit id="4">
+		<list gender="0" lookType="139" name="Knight"/>
+		<list gender="1" lookType="131" name="Knight"/>
+	</outfit>
+	
+	<outfit id="5" premium="yes">
+		<list gender="0" lookType="140" name="Noblewoman"/>
+		<list gender="1" lookType="132" name="Nobleman"/>
+	</outfit>
+
+	<outfit id="6" premium="yes">
+		<list gender="0" lookType="141" name="Summoner"/>
+		<list gender="1" lookType="133" name="Summoner"/>
+	</outfit>
+
+	<outfit id="7" premium="yes">
+		<list gender="0" lookType="142" name="Warrior"/>
+		<list gender="1" lookType="134" name="Warrior"/>
+	</outfit>
+	
+	<!-- OUTFITS GRUPO 1 -->
+	<outfit id="8" premium="yes" quest="9939">
+		<list gender="0" lookType="539" name="Golden">
+		<stats maxHealth="100"/>
+		<skills sword="5"/>
+		<skills club="5"/>
+		<skills axe="5"/>
+		<skills shielding="5"/>
+		</list>
+		<list gender="1" lookType="540" name="Golden">
+		<stats maxHealth="100"/>
+		<skills sword="5"/>
+		<skills club="5"/>
+		<skills axe="5"/>
+		<skills shielding="5"/>
+		</list>
+	</outfit>
+	
+	<outfit id="9" premium="yes" quest="9902">
+		<list gender="0" lookType="495" name="New Mage" speed="30">
+		<stats magLevel="2"/>
+		<stats maxHealth="50"/>
+		<stats maxMana="50"/>
+		<absorb percentAll="5"/>
+		</list>
+		<list gender="1" lookType="496" name="New Mage" speed="30">
+		<stats magLevel="2"/>
+		<stats maxHealth="50"/>
+		<stats maxMana="50"/>
+		<absorb percentAll="5"/>
+		</list>
+	</outfit>
+	
+	<outfit id="10" premium="yes" quest="9905">
+		<list gender="0" lookType="501" name="New Summoner" speed="30">
+		<stats magLevel="2"/>
+		<stats maxHealth="50"/>
+		<stats maxMana="50"/>
+		<absorb percentAll="5"/>
+		</list>
+		<list gender="1" lookType="502" name="New Summoner" speed="30">
+		<stats magLevel="2"/>
+		<stats maxHealth="50"/>
+		<stats maxMana="50"/>
+		<absorb percentAll="5"/>
+		</list>
+	</outfit>
+	
+	<!-- OUTFITS GRUPO 2 -->	
+	<outfit id="11" premium="yes" quest="9900">
+		<list gender="0" lookType="492" name="New Citizen">
+		<skills fist="5"/>
+		</list>
+		<list gender="1" lookType="491" name="New Citizen">
+		<skills fist="5"/>
+		</list>
+	</outfit>	
+	
+	<outfit id="12" premium="yes" quest="9901">
+		<list gender="0" lookType="493" name="New Hunter">
+		<skills distance="2"/>
+		</list>
+		<list gender="1" lookType="494" name="New Hunter">
+		<skills distance="2"/>
+		</list>
+	</outfit>		
+	
+	<outfit id="13" premium="yes" quest="9903">
+		<list gender="0" lookType="497" name="New Knight">
+		<skills sword="2"/>
+		</list>
+		<list gender="1" lookType="498" name="New Knight">
+		<skills sword="2"/>
+		</list>
+	</outfit>
+	
+	<outfit id="14" premium="yes" quest="9904">
+		<list gender="0" lookType="499" name="New Nobleman">
+		<stats maxMana="25"/>
+		</list>
+		<list gender="1" lookType="500" name="New Nobleman">
+		<stats maxMana="25"/>
+		</list>
+	</outfit>	
+	
+	<outfit id="15" premium="yes" quest="9906">
+		<list gender="0" lookType="503" name="New Warrior">
+		<skills sword="3"/>
+		</list>
+		<list gender="1" lookType="504" name="New Warrior">
+		<skills sword="3"/>
+		</list>
+	</outfit>
+	
+	<outfit id="16" premium="yes" quest="9908">
+		<list gender="0" lookType="507" name="Druid">
+		<absorb percentAll="2"/>
+		</list>
+		<list gender="1" lookType="508" name="Druid">
+		<absorb percentAll="2"/>
+		</list>
+	</outfit>
+	
+	<outfit id="17" premium="yes" quest="9909">
+		<list gender="0" lookType="509" name="Oriental" speed="10"/>
+		<list gender="1" lookType="510" name="Oriental" speed="10"/>
+	</outfit>
+	
+	<outfit id="18" premium="yes" quest="9910">
+		<list gender="0" lookType="511" name="Wizard">
+		<stats magLevel="1"/>
+		</list>
+		<list gender="1" lookType="512" name="Wizard">
+		<stats magLevel="1"/>
+		</list>
+	</outfit>
+	
+	<!-- OUTFITS GRUPO 3 -->	
+	<outfit id="19" premium="yes" quest="9923">
+		<list gender="0" lookType="542" name="Afflicted" speed="15">
+		<stats maxMana="50"/>
+		</list>
+		<list gender="1" lookType="541" name="Afflicted" speed="15">
+		<stats maxMana="50"/>
+		</list>
+	</outfit>
+	
+	<outfit id="20" premium="yes" quest="9911">
+		<list gender="0" lookType="513" name="Assassin" speed="15">
+		<skills distance="3"/>
+		</list>
+		<list gender="1" lookType="514" name="Assassin" speed="15">
+		<skills distance="3"/>
+		</list>
+	</outfit>
+	
+	<outfit id="21" premium="yes" quest="9907">
+	<list gender="0" lookType="505" name="Barbarian">
+        <skills axe="4"/>
+		<stats maxHealth="50"/>
+    </list>
+    <list gender="1" lookType="506" name="Barbarian">
+		<skills axe="4"/>
+		<stats maxHealth="50"/>
+    </list>
+	</outfit>
+	
+	<outfit id="22" premium="yes" quest="9912">
+		<list gender="0" lookType="515" name="Beggar">
+		<stats maxMana="50"/>
+		<absorb percentAll="1"/>
+		</list>
+		<list gender="1" lookType="516" name="Beggar">
+		<stats maxMana="50"/>
+		<absorb percentAll="1"/>
+		</list>
+	</outfit>
+	
+	<outfit id="23" premium="yes" quest="9913">
+		<list gender="0" lookType="517" name="Brotherhood" speed="15">
+		<stats magLevel="1"/>
+		</list>
+		<list gender="1" lookType="518" name="Brotherhood" speed="15">
+		<stats magLevel="1"/>
+		</list>
+	</outfit>
+	
+	<outfit id="24" premium="yes" quest="9914">
+		<list gender="0" lookType="519" name="Demon Hunter" speed="15">
+		<absorb percentAll="3"/>
+		</list>
+		<list gender="1" lookType="520" name="Demon Hunter" speed="15">
+		<absorb percentAll="3"/>
+		</list>
+	</outfit>
+	
+	<outfit id="25" premium="yes" quest="9915">
+		<list gender="0" lookType="523" name="Jester">
+		<stats maxHealth="50"/>
+		<stats maxMana="50"/>
+		</list>
+		<list gender="1" lookType="524" name="Jester">
+		<stats maxHealth="50"/>
+		<stats maxMana="50"/>
+		</list>
+	</outfit>
+	
+	<outfit id="26" premium="yes" quest="9918">
+		<list gender="0" lookType="529" name="Pirate" speed="15">
+		<skills club="3"/>
+		</list>
+		<list gender="1" lookType="530" name="Pirate" speed="15">
+		<skills club="3"/>
+		</list>
+	</outfit>
+	
+	<outfit id="27" premium="yes" quest="9919">
+		<list gender="0" lookType="531" name="Shaman">
+		<stats magLevel="1"/>
+		<absorb percentAll="2"/>
+		</list>
+		<list gender="1" lookType="532" name="Shaman">
+		<stats magLevel="1"/>
+		<absorb percentAll="2"/>
+		</list>
+	</outfit>
+	
+	<!-- GRUPO 4 -->
+	<outfit id="28" premium="yes" quest="9928">
+		<list gender="0" lookType="571" name="Elementalist">
+		<stats magLevel="1"/>
+		<stats maxHealth="50"/>
+		<absorb percentAll="3"/>
+		</list>
+		<list gender="1" lookType="572" name="Elementalist">
+		<stats magLevel="1"/>
+		<stats maxHealth="50"/>
+		<absorb percentAll="3"/>
+		</list>
+	</outfit>
+	
+	<outfit id="29" premium="yes" quest="9929">
+		<list gender="0" lookType="573" name="Entrepreneur" speed="20">
+		<skills distance="3"/>
+		<stats maxHealth="50"/>
+		</list>
+		<list gender="1" lookType="574" name="Entrepreneur" speed="20">
+		<skills distance="3"/>
+		<stats maxHealth="50"/>
+		</list>
+	</outfit>
+	
+	<outfit id="30" premium="yes" quest="9930">
+		<list gender="0" lookType="577" name="Festive" speed="20">
+		<stats maxMana="50"/>
+		<absorb percentAll="3"/>
+		</list>
+		<list gender="1" lookType="578" name="Festive" speed="20">
+		<stats maxMana="50"/>
+		<absorb percentAll="3"/>
+		</list>
+	</outfit>
+	
+	<outfit id="31" premium="yes" quest="9933">
+		<list gender="0" lookType="591" name="Insectoid">
+		<skills club="4"/>
+		<skills shielding="3"/>
+		<stats maxHealth="50"/>
+		</list>
+		<list gender="1" lookType="592" name="Insectoid">
+		<skills club="4"/>
+		<skills shielding="3"/>
+		<stats maxHealth="50"/>
+		</list>
+	</outfit>
+	
+	<outfit id="32" premium="yes" quest="9938">
+		<list gender="0" lookType="521" name="Newly Wed"/>
+		<list gender="1" lookType="522" name="Newly Wed"/>
+	</outfit>
+	
+	<outfit id="33" premium="yes" quest="9916">
+		<list gender="0" lookType="525" name="Nightmare">
+		<skills shielding="3"/>
+		<skills axe="3"/>
+		<stats maxHealth="50"/>
+		</list>
+		<list gender="1" lookType="526" name="Nightmare">
+		<skills shielding="3"/>
+		<skills axe="3"/>
+		<stats maxHealth="50"/>
+		</list>
+	</outfit>
+	
+	<outfit id="34" premium="yes" quest="9917">
+		<list gender="0" lookType="527" name="Norseman">
+		<absorb percentAll="3"/>
+		<stats maxHealth="50"/>
+		<stats magLevel="1"/>
+		</list>
+		<list gender="1" lookType="528" name="Norseman">
+		<absorb percentAll="3"/>
+		<stats maxHealth="50"/>
+		<stats magLevel="1"/>
+		</list>
+	</outfit>
+	
+	<outfit id="35" premium="yes" quest="9920">
+		<list gender="0" lookType="533" name="Warmaster" speed="20">
+		<stats maxHealth="50"/>
+		<skills sword="3"/>
+		</list>
+		<list gender="1" lookType="534" name="Warmaster" speed="20">
+		<stats maxHealth="50"/>
+		<skills sword="3"/>
+		</list>
+	</outfit>
+	
+	<outfit id="36" premium="yes" quest="9921">
+		<list gender="0" lookType="535" name="Wayfarer">
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<skills shielding="3"/>
+		</list>
+		<list gender="1" lookType="536" name="Wayfarer">
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<skills shielding="3"/>
+		</list>
+	</outfit>
+	
+	<outfit id="37" premium="yes" quest="9922">
+		<list gender="0" lookType="537" name="Yalaharian" speed="20">
+		<stats magLevel="1"/>
+		<stats maxMana="50"/>
+		</list>
+		<list gender="1" lookType="538" name="Yalaharian" speed="20">
+		<stats magLevel="1"/>
+		<stats maxMana="50"/>
+		</list>
+	</outfit>
+	
+	
+	<!-- OUTFIT GRUPO 5 -->
+	<outfit id="38" premium="yes" quest="9924">
+		<list gender="0" lookType="551" name="Champion">
+		<skills sword="4"/>
+		<skills club="4"/>
+		<skills axe="4"/>
+		<skills shielding="4"/>
+		</list>
+		<list gender="1" lookType="552" name="Champion">
+		<skills sword="4"/>
+		<skills club="4"/>
+		<skills axe="4"/>
+		<skills shielding="4"/>
+		</list>
+	</outfit>
+	
+	<outfit id="39" premium="yes" quest="9925">
+		<list gender="0" lookType="553" name="Chaos Acolyte" speed="25">
+		<stats magLevel="1"/>
+		<stats maxMana="50"/>
+		<absorb percentAll="4"/>
+		</list>
+		<list gender="1" lookType="554" name="Chaos Acolyte" speed="25">
+		<stats magLevel="1"/>
+		<stats maxMana="50"/>
+		<absorb percentAll="4"/>
+		</list>
+	</outfit>
+	
+	<outfit id="40" premium="yes" quest="9926">
+		<list gender="0" lookType="557" name="Crystal Warlord">
+		<stats maxHealth="50"/>
+		<skills sword="4"/>
+		<skills club="4"/>
+		<skills axe="4"/>
+		</list>
+		<list gender="1" lookType="558" name="Crystal Warlord">
+		<stats maxHealth="50"/>
+		<skills sword="4"/>
+		<skills club="4"/>
+		<skills axe="4"/>
+		</list>
+	</outfit>
+	
+	<outfit id="41" premium="yes" quest="9927">
+		<list gender="0" lookType="559" name="Death Herald">
+		<stats magLevel="1"/>
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<skills shielding="4"/>
+		</list>
+		<list gender="1" lookType="560" name="Death Herald">
+		<stats magLevel="1"/>
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<skills shielding="4"/>
+		</list>
+	</outfit>
+	
+	<outfit id="42" premium="yes" quest="9931">
+		<list gender="0" lookType="579" name="Grove Keeper" speed="25">
+		<stats maxMana="50"/>
+		<absorb percentAll="4"/>
+		<stats maxHealth="50"/>
+		</list>
+		<list gender="1" lookType="580" name="Grove Keeper" speed="25">
+		<stats maxMana="50"/>
+		<absorb percentAll="4"/>
+		<stats maxHealth="50"/>
+		</list>
+	</outfit>
+	
+	<outfit id="43" premium="yes" quest="9932">
+		<list gender="0" lookType="587" name="Herbalist" speed="25">
+		<absorb percentAll="4"/>
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		</list>
+		<list gender="1" lookType="588" name="Herbalist" speed="25">
+		<absorb percentAll="4"/>
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		</list>
+	</outfit>
+	
+	<outfit id="44" premium="yes" quest="9934">
+		<list gender="0" lookType="597" name="Lupine Warden" speed="25">
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<skills axe="4"/>
+		</list>
+		<list gender="1" lookType="598" name="Lupine Warden" speed="25">
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<skills axe="4"/>
+		</list>
+	</outfit>
+	
+	<outfit id="45" premium="yes" quest="9935">
+		<list gender="0" lookType="599" name="Makeshift Warrior">
+		<skills club="4"/>
+		<skills sword="4"/>
+		<absorb percentAll="4"/>
+		<stats maxHealth="50"/>
+		</list>
+		<list gender="1" lookType="600" name="Makeshift Warrior">
+		<skills club="4"/>
+		<skills sword="4"/>
+		<absorb percentAll="4"/>
+		<stats maxHealth="50"/>
+		</list>
+	</outfit>
+	
+	<outfit id="46" premium="yes" quest="9936">
+		<list gender="0" lookType="631" name="Soil Guardian">
+		<skills shielding="4"/>
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<absorb percentAll="4"/>
+		</list>
+		<list gender="1" lookType="632" name="Soil Guardian">
+		<skills shielding="4"/>
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<absorb percentAll="4"/>
+		</list>
+	</outfit>
+	
+	<outfit id="47" premium="yes" quest="9937">
+		<list gender="0" lookType="633" name="Spirit Caller">
+		<stats magLevel="1"/>
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<absorb percentAll="4"/>
+		</list>
+		<list gender="1" lookType="634" name="Spirit Caller">
+		<stats magLevel="1"/>
+		<stats maxMana="50"/>
+		<stats maxHealth="50"/>
+		<absorb percentAll="4"/>
+		</list>
+	</outfit>
+	
+	
+	
+	
+	
+</outfits>

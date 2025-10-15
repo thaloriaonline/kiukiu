@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Razor" script="razor.lua" walkinterval="3500"  floorchange="0">
+<health now="100" max="100"/>
+<look type="572" head="0" body="114" legs="132" feet="132" addons="2"/>
+<parameters>
+		<parameter key="message_greet" value="Welcome, |PLAYERNAME|. I followed Ferumbras to this place. Bring me the stones of each element so I can create the item that will grant you access to Dark Darashia. Once you have the stones of all four elements, talk to me about {Elemental Stone}, and I will craft it for you." />
+		<parameter key="message_walkaway" value="May God show you the path, |PLAYERNAME|." />
+		<parameter key="message_farewell" value="Good Bye, |PLAYERNAME|."/>
+	</parameters>
+</npc>

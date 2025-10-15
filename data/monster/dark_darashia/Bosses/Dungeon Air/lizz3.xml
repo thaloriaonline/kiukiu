@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Lizz(Hard)" nameDescription="a lizz" race="blood" experience="7500" speed="350">
+	<health now="2500" max="2500"/>
+	<look type="464" head="95" body="95" legs="95" feet="95" corpse="8403"/>
+	<targetchange interval="5000" chance="8"/>
+	<strategy attack="100" defense="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag staticattack="90"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="650"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="60" attack="65"/>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-100" max="-150">
+		<attribute key="shootEffect" value="largerock"/>
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="60">
+		<defense name="speed" interval="2000" chance="20" speedchange="210">
+			<attribute key="areaEffect" value="greenshimmer"/>
+		</defense>
+		<defense name="healing" interval="2000" chance="15" min="400" max="600">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="-10"/>
+		<element energyPercent="-25"/>
+	</elements>
+	<immunities>
+		<immunity lifedrain="1"/>
+		<immunity invisible="1"/>
+		<immunity drown="1"/>
+		<immunity fire="1"/>
+		<immunity ice="1"/>
+	</immunities>
+	<voices interval="5000" chance="9">
+		<voice sentence="Rrrah!"/>
+		<voice sentence="Rraaar!"/>
+	</voices>
+	<loot>
+    <item id="2152" countmax="15" chance="100000" /> <!-- platinum coin -->
+	<item id="2152" countmax="30" chance="10000" />   <!-- platinum coin -->
+	<item id="2152" countmax="45" chance="2000" />    <!-- platinum coin -->    
+    </loot>
+</monster>

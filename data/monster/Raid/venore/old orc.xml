@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="The Old Orc" nameDescription="an orc" race="blood" experience="5000" speed="350">
+  <health now="3500" max="3500"/>
+  <look type="5" head="0" body="0" legs="0" feet="0" corpse="2820"/>
+  <targetchange interval="2000" chance="0"/>
+  <strategy attack="100" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="1"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="82" attack="75"/>
+    <attack name="physical" interval="2000" chance="25" range="7" min="-150" max="-400">
+      <attribute key="shootEffect" value="throwingstar"/>
+    </attack>
+  </attacks>
+  <defenses armor="38" defense="65">
+  </defenses>
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="1"/>
+    <immunity fire="1"/>
+    <immunity poison="1"/>
+    <immunity lifedrain="1"/>
+    <immunity paralyze="1"/>
+    <immunity outfit="1"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Grak brrretz!"/>
+    <voice sentence="Grow truk grrrrr."/>
+    <voice sentence="Prek tars, dekklep zurk."/>
+  </voices>
+	<loot>
+    <item id="1987" chance="100000"> -- bag
+        <inside>
+            <item id="2482" chance="4450" /> -- studded helmet :: Arm 2
+            <item id="2386" chance="4950" /> -- axe :: Def 6 :: Atk 12
+        </inside>
+    </item>
+    <item id="2484" chance="7425" /> -- studded armor :: Arm 5
+    <item id="2526" chance="8750" /> -- studded shield :: Def 15
+    <item id="2385" chance="5775" /> -- sabre :: Def 10 :: Atk 12
+    <item id="2666" chance="12050" /> -- meat
+	<item id="2148" countmax="14" chance="55475" /> -- gold coin
+	<item id="3960" chance="100000" /> -- old and used backpack
+	<item id="8757" countmax="3" chance="100000"/> -- silver raid token
+	<item id="8552" countmax="5" chance="20000"/> -- old coin
+	<item id="8537" countmax="3" chance="20000"/> -- casino coin
+	<item id="8670" chance="20000"/> -- red skull remover
+	<item id="8554" chance="20000"/> -- 50% exp scroll	
+</loot>
+</monster>

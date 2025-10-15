@@ -1,0 +1,44 @@
+2025-02-15 22:26:57 -  [Thread debugging using libthread_db enabled]
+2025-02-15 22:26:57 -  Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+2025-02-15 22:26:58 -  [New Thread 0x7ffff4795700 (LWP 19504)]
+2025-02-15 22:26:58 -  > WARNING: The Thaloria has been executed as super user! It is recommended to run as a normal user.
+2025-02-15 22:26:58 -  Continue? (y/N)
+2025-02-15 22:26:58 -  The Thaloria Version: (3.0.X.Y - 3) - Codename: (Thaloria)
+2025-02-15 22:26:58 -  Compiled with GNU C++ version 11.4.0 for arch 64 Bits at Feb 15 2025 20:31:41
+2025-02-15 22:26:58 -  
+2025-02-15 22:26:58 -  A server developed by: DWTEAM.
+2025-02-15 22:26:58 -  Visit for updates, support, and resources: https://tibia.online
+2025-02-15 22:26:58 -  
+2025-02-15 22:26:58 -  >> Loading config (config.lua)
+2025-02-15 22:26:58 -  >> Opening logs
+2025-02-15 22:26:58 -  >> Loading Password encryption:
+2025-02-15 22:26:58 -  >>> Using (SHA1) encryption ... (done).
+2025-02-15 22:26:58 -  >> Loading RSA key
+2025-02-15 22:26:58 -  >> Loading RSA key
+2025-02-15 22:26:58 -  >> Starting SQL connection
+2025-02-15 22:26:58 -  >> Running Database Manager
+2025-02-15 22:26:58 -  > WARNING: You cannot change the encryption to SHA1, change it back in config.lua.
+2025-02-15 22:26:58 -  > Optimizing table: player_storage... [success]
+2025-02-15 22:26:58 -  > Optimizing table: player_items... [success]
+2025-02-15 22:26:58 -  > Optimizing table: transactions... [success]
+2025-02-15 22:26:58 -  > Optimizing table: player_depotitems... [success]
+2025-02-15 22:26:58 -  > Optimizing table: tile_store... [success]
+2025-02-15 22:26:58 -  >> Checking for duplicated items
+2025-02-15 22:27:00 -  >> There wasn't duplicated items in the server.
+2025-02-15 22:27:00 -  >> Loading groups
+2025-02-15 22:27:00 -  >> Loading items (OTB)
+2025-02-15 22:27:00 -  >> Loading items (XML)
+2025-02-15 22:27:01 -  >> Loading outfits
+2025-02-15 22:27:01 -  >> Loading raids
+2025-02-15 22:27:01 -  >> Loading vocations
+2025-02-15 22:27:01 -  >> Loading chat channels
+2025-02-15 22:27:01 -  >> Loading experience stages
+2025-02-15 22:27:01 -  >> Loading mods:
+2025-02-15 22:27:01 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-15 22:27:01 -  >>> Loading task.xml ... (done).
+2025-02-15 22:27:01 -  >>> Loading mod_cast.xml ... (done).
+2025-02-15 22:27:01 -  >>> (0) mods were disabled.
+2025-02-15 22:27:01 -  >> Loading script systems:
+2025-02-15 22:27:01 -  >>> Loading weapons... (done).
+2025-02-15 22:27:01 -  >>> Preparing weapons... (done).
+2025-02-15 22:27:02 -  >>> Loading spells... (done).

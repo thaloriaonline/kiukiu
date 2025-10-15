@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Mia Khalifa" script="default.lua" walkinterval="3500"  access="3" floorchange="0">
+<health now="100" max="100"/>
+<look type="136" head="94" body="0" legs="0" feet="114" />
+<parameters>
+<parameter key="message_greet" value="Now I'm just an digital infuckencer, and I don't have time for you.."/>
+<parameter key="message_farewell" value="Bye!"/>
+
+</parameters>
+</npc>

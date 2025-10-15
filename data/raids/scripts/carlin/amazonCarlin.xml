@@ -1,0 +1,13 @@
+<raid>
+<!--Announcements-->
+  <announce delay="1000" type="Event" message="Amazons are converging north of Carlin." />
+  <announce delay="60000" type="Event" message="Amazon attack north of Carlin!" />
+
+  <!--Area Spawns-->
+  <areaspawn delay="1000" fromx="32399" fromy="31589" fromz="7" tox="32431" toy="31608" toz="7">
+    <monster name="Amazon(raid)" amount="20" />
+  </areaspawn>
+  <areaspawn delay="60000" fromx="32399" fromy="31589" fromz="7" tox="32431" toy="31608" toz="7">
+    <monster name="Amazon(raid)" amount="30" />
+  </areaspawn>
+</raid>

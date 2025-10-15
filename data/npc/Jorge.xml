@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Jorge" script="jorge.lua" walkinterval="3500"  floorchange="0">
+<health now="100" max="100"/>
+<look type="144" head="0" body="77" legs="79" feet="93" addons="0"/>	
+	<parameters>
+		<parameter key="message_greet" value="Hello,|PLAYERNAME|. I manage the exchanges and sales of {Boss Token} and {Silver Raid Token}." />
+		<parameter key="message_walkaway" value="May God show you the path, |PLAYERNAME|." />
+		<parameter key="message_farewell" value="Good Bye, |PLAYERNAME|."/>
+
+		<parameter key="module_keywords" value="1" />
+        <parameter key="keywords" value="boss;silver;" />
+		
+        <parameter key="keyword_reply1" value="Boss Tokens are obtained by defeating bosses. I buy Boss Tokens for 2,000 gold each, or you can exchange 10 Boss Tokens for 1 {Falkor Chest}, 20 Boss Tokens for 1 {Devil Vorga Chest}, 30 Boss Tokens for 1 {Azrak Kormok Chest} or 50 Boss Tokens for 1 {Nefertum Chest}." />
+        <parameter key="keyword_reply2" value="Silver Raid Tokens are obtained from monsters during invasions. I buy Silver Raid Tokens for 2,000 gold each, or you can exchange 10 Silver Raid Tokens for 1 {Thaloria Coin} or 50 Silver Raid Tokens for 1 {Casino Coin}." />
+		
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_sellable" value="santa key,8525,5000;candy cane,2688,200;boss token,8538,2000;silver raid token,8757,2000;" />
+	</parameters>
+
+</npc>
+
+

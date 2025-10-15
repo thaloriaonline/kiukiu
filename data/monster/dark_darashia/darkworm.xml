@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Darkworm" nameDescription="a darkworm" race="blood" experience="1100" speed="310">
+  <health now="1550" max="1550"/>
+  <look type="668" head="0" body="0" legs="0" feet="0" corpse="8848"/>
+  <targetchange interval="2000" chance="2"/>
+  <strategy attack="100" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="80" attack="105"/>
+    <attack name="physical" interval="2000" chance="20" range="7" min="-40" max="-220">
+      <attribute key="shootEffect" value="largerock"/>
+    </attack>
+  </attacks>
+  <defenses armor="50" defense="50"/>
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="0"/>
+    <immunity fire="0"/>
+    <immunity poison="0"/>
+    <immunity lifedrain="0"/>
+    <immunity paralyze="0"/>
+    <immunity outfit="0"/>
+    <immunity drunk="0"/>
+    <immunity invisible="0"/>
+  </immunities>
+	<loot>
+    <item id="1987" chance="100000"> -- bag
+        <inside>
+            <item id="2377" chance="4625" /> -- two handed sword :: Def 12 :: Atk 14
+            <item id="2423" chance="4775" /> -- clerical mace :: Def 11 :: Atk 16
+			<item id="2490" chance="5500" /> -- dark helmet
+			<item id="8611" chance="500" /> -- Haunted Blade
+        </inside>
+    </item>
+	<item id="8635" countmax="4" chance="700" /> -- Soul Orb
+    <item id="2666" countmax="5" chance="20750" /> -- meat
+    <item id="2671" countmax="5" chance="19875" /> -- ham
+	<item id="2152" countmax="3" chance="5000" /> -- platinum coin
+	<item id="2148" countmax="90" chance="34050" /> -- gold coin
+	<item id="2148" countmax="60" chance="70050" /> -- gold coin
+</loot>
+</monster>

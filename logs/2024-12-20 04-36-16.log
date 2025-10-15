@@ -1,0 +1,44 @@
+2024-12-20 04:36:19 -  [Thread debugging using libthread_db enabled]
+2024-12-20 04:36:19 -  Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+2024-12-20 04:36:20 -  [New Thread 0x7ffff482b700 (LWP 1874)]
+2024-12-20 04:36:20 -  > WARNING: The Tibao has been executed as super user! It is recommended to run as a normal user.
+2024-12-20 04:36:20 -  Continue? (y/N)
+2024-12-20 04:36:20 -  The Tibao Version: (3.0.X.Y - 3) - Codename: (Tibao)
+2024-12-20 04:36:20 -  Compiled with GNU C++ version 9.4.0 for arch 64 Bits at Dec 12 2024 01:39:40
+2024-12-20 04:36:20 -  
+2024-12-20 04:36:20 -  A server developed by: ZSGROUP.
+2024-12-20 04:36:20 -  Visit for updates, support, and resources: https://tibia.online
+2024-12-20 04:36:20 -  
+2024-12-20 04:36:20 -  >> Loading config (config.lua)
+2024-12-20 04:36:20 -  >> Opening logs
+2024-12-20 04:36:20 -  >> Loading Password encryption:
+2024-12-20 04:36:20 -  >>> Using (SHA1) encryption ... (done).
+2024-12-20 04:36:20 -  >> Loading RSA key
+2024-12-20 04:36:20 -  >> Loading RSA key
+2024-12-20 04:36:20 -  >> Starting SQL connection
+2024-12-20 04:36:20 -  >> Running Database Manager
+2024-12-20 04:36:20 -  > WARNING: You cannot change the encryption to SHA1, change it back in config.lua.
+2024-12-20 04:36:20 -  > Optimizing table: player_storage... [success]
+2024-12-20 04:36:21 -  > Optimizing table: player_items... [success]
+2024-12-20 04:36:21 -  > Optimizing table: transactions... [success]
+2024-12-20 04:36:21 -  > Optimizing table: player_depotitems... [success]
+2024-12-20 04:36:21 -  > Optimizing table: tile_store... [success]
+2024-12-20 04:36:21 -  >> Checking for duplicated items
+2024-12-20 04:36:24 -  >> There wasn't duplicated items in the server.
+2024-12-20 04:36:24 -  >> Loading groups
+2024-12-20 04:36:24 -  >> Loading items (OTB)
+2024-12-20 04:36:24 -  >> Loading items (XML)
+2024-12-20 04:36:25 -  >> Loading outfits
+2024-12-20 04:36:25 -  >> Loading raids
+2024-12-20 04:36:25 -  >> Loading vocations
+2024-12-20 04:36:25 -  >> Loading chat channels
+2024-12-20 04:36:25 -  >> Loading experience stages
+2024-12-20 04:36:25 -  >> Loading mods:
+2024-12-20 04:36:25 -  >>> Loading exp_scrolls.xml ... (done).
+2024-12-20 04:36:25 -  >>> Loading task.xml ... (done).
+2024-12-20 04:36:25 -  >>> Loading mod_cast.xml ... (done).
+2024-12-20 04:36:25 -  >>> (0) mods were disabled.
+2024-12-20 04:36:25 -  >> Loading script systems:
+2024-12-20 04:36:25 -  >>> Loading weapons... (done).
+2024-12-20 04:36:25 -  >>> Preparing weapons... (done).
+2024-12-20 04:36:26 -  >>> Loading spells... (done).

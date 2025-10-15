@@ -1,0 +1,9 @@
+<raid>
+<announce delay="1000" type="event" message="Horned Fox has been seen in his Lair!" />
+  <!--Area Spawns-->
+  <areaspawn delay="1000" fromx="32458" fromy="31952" fromz="7" tox="32464" toy="31957" toz="7">
+    <monster name="The Horned Fox" amount="1" />
+    <monster name="Minotaur Guard(raid)" amount="6" />
+	<monster name="Minotaur Mage(raid)" amount="6" />
+  </areaspawn>
+</raid>

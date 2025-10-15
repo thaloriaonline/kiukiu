@@ -1,0 +1,78 @@
+2025-06-21 01:06:25 -  [Thread debugging using libthread_db enabled]
+2025-06-21 01:06:25 -  Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+2025-06-21 01:06:26 -  [New Thread 0x7ffff4795700 (LWP 1836)]
+2025-06-21 01:06:26 -  > WARNING: The Thaloria has been executed as super user! It is recommended to run as a normal user.
+2025-06-21 01:06:26 -  Continue? (y/N)
+2025-06-21 01:06:26 -  The Thaloria Version: (3.0.X.Y - 3) - Codename: (Thaloria)
+2025-06-21 01:06:26 -  Compiled with GNU C++ version 11.4.0 for arch 64 Bits at Mar 22 2025 22:10:39
+2025-06-21 01:06:26 -  
+2025-06-21 01:06:26 -  A server developed by: DWTEAM.
+2025-06-21 01:06:26 -  Visit for updates, support, and resources: https://tibia.online
+2025-06-21 01:06:26 -  
+2025-06-21 01:06:26 -  >> Loading config (config.lua)
+2025-06-21 01:06:26 -  >> Opening logs
+2025-06-21 01:06:26 -  >> Loading Password encryption:
+2025-06-21 01:06:26 -  >>> Using (SHA1) encryption ... (done).
+2025-06-21 01:06:26 -  >> Loading RSA key
+2025-06-21 01:06:26 -  >> Loading RSA key
+2025-06-21 01:06:26 -  >> Starting SQL connection
+2025-06-21 01:06:26 -  >> Running Database Manager
+2025-06-21 01:06:26 -  > WARNING: You cannot change the encryption to SHA1, change it back in config.lua.
+2025-06-21 01:06:26 -  > Optimizing table: player_storage... [success]
+2025-06-21 01:06:27 -  > Optimizing table: player_items... [success]
+2025-06-21 01:06:27 -  > Optimizing table: transactions... [success]
+2025-06-21 01:06:28 -  > Optimizing table: player_depotitems... [success]
+2025-06-21 01:06:28 -  > Optimizing table: tile_store... [success]
+2025-06-21 01:06:28 -  >> Checking for duplicated items
+2025-06-21 01:06:30 -  >> There wasn't duplicated items in the server.
+2025-06-21 01:06:30 -  >> Loading groups
+2025-06-21 01:06:30 -  >> Loading items (OTB)
+2025-06-21 01:06:30 -  >> Loading items (XML)
+2025-06-21 01:06:31 -  >> Loading outfits
+2025-06-21 01:06:31 -  >> Loading raids
+2025-06-21 01:06:31 -  >> Loading vocations
+2025-06-21 01:06:31 -  >> Loading chat channels
+2025-06-21 01:06:31 -  >> Loading experience stages
+2025-06-21 01:06:31 -  >> Loading mods:
+2025-06-21 01:06:31 -  >>> Loading exp_scrolls.xml ... (done).
+2025-06-21 01:06:31 -  >>> Loading task.xml ... (done).
+2025-06-21 01:06:31 -  >>> Loading mod_cast.xml ... (done).
+2025-06-21 01:06:31 -  >>> (0) mods were disabled.
+2025-06-21 01:06:31 -  >> Loading script systems:
+2025-06-21 01:06:31 -  >>> Loading weapons... (done).
+2025-06-21 01:06:31 -  >>> Preparing weapons... (done).
+2025-06-21 01:06:32 -  >>> Loading spells... (done).
+2025-06-21 01:06:49 -  >>> Loading actions... (done).
+2025-06-21 01:06:49 -  >>> Loading talkactions... (done).
+2025-06-21 01:06:53 -  >>> Loading movements... (done).
+2025-06-21 01:06:53 -  >>> Loading creaturescripts... (done).
+2025-06-21 01:06:54 -  >>> Loading globalscripts... (done).
+2025-06-21 01:06:54 -  >> Loading monsters
+2025-06-21 01:06:54 -  >> Loading npcs
+2025-06-21 01:06:54 -  >> Loading map and spawns:
+2025-06-21 01:07:04 -  >>> Map size: 35000x35000.
+2025-06-21 01:07:44 -  >>> Map descriptions: - "Saved with Remere's Map Editor 3.2" - ""
+2025-06-21 01:07:44 -  >>> Loading time: 49.254 seconds.
+2025-06-21 01:07:45 -  >>> Parsing time: 1.345 seconds.
+2025-06-21 01:07:45 -  >>> Synchronization time: 0.446 seconds.
+2025-06-21 01:07:45 -  >>> Unserialization time: 0.072 seconds.
+2025-06-21 01:07:45 -  >> Checking world type: Open PvP
+2025-06-21 01:07:45 -  >> Starting to dominate the world... done.
+2025-06-21 01:07:45 -  >> Initializing game state and binding services:
+2025-06-21 01:07:45 -  [New Thread 0x7ffff3f80700 (LWP 1840)]
+2025-06-21 01:07:46 -  >> Global IP address(es): 192.168.1.87
+2025-06-21 01:07:46 -  >>> Local IP address(es): 127.0.1.1	
+2025-06-21 01:07:46 -  > Bound ports: 7171	7172	
+2025-06-21 01:07:46 -  >> Everything smells good, server is starting up...
+2025-06-21 01:07:47 -  >> Thaloria server Online!
+2025-06-21 01:07:47 -  
+2025-06-21 01:08:25 -  Config lua key:e11d7358491bbd34973ecedf77701a2f
+2025-06-21 01:08:25 -  Teste: e11d7358491bbd34973ecedf77701a2f
+2025-06-21 01:08:25 -  Connection accept
+2025-06-21 01:08:29 -  Kriuz has logged in.
+2025-06-21 01:12:15 -  Config lua key:e11d7358491bbd34973ecedf77701a2f
+2025-06-21 01:12:15 -  Teste: e11d7358491bbd34973ecedf77701a2f
+2025-06-21 01:12:15 -  Connection accept
+2025-06-21 01:12:16 -  [DEV] Thalor has logged in.
+2025-06-21 01:14:24 -  1001
+2025-06-21 01:32:47 -  Kriuz has logged out.

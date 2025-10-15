@@ -1,0 +1,77 @@
+local keywordHandler = KeywordHandler:new()
+local npcHandler = NpcHandler:new(keywordHandler)
+NpcSystem.parseParameters(npcHandler)
+
+ 
+function onCreatureAppear(cid)				npcHandler:onCreatureAppear(cid) end
+function onCreatureDisappear(cid) 			npcHandler:onCreatureDisappear(cid) end
+function onCreatureSay(cid, type, msg) 	npcHandler:onCreatureSay(cid, type, msg) end
+function onThink() 						npcHandler:onThink() end
+
+function greetCallback(cid)
+	guards = {
+		"minotaur guard",
+		"minotaur archer",
+		"minotaur mage"
+	}
+	if(getPlayerStorageValue(cid, 258) < 1) then
+		npcHandler:setMessage(MESSAGE_GREET, "Intruder! Guards, take him down!")
+		setPlayerStorageValue(cid, 258, 1)
+		npcHandler:releaseFocus(cid)
+		for x = -1, 1 do
+			for y = -1, 1 do
+				doSummonCreature(guards[math.random(1, 3)], {x = 32418 + x, y = 32147 + y, z = 15})
+				doSendMagicEffect({x = 32418 + x, y = 32147 + y, z = 15}, CONST_ME_TELEPORT)
+			end
+		end
+	elseif(getPlayerStorageValue(cid, 258) == 1) then	
+		npcHandler:setMessage(MESSAGE_GREET, "Well ... you defeated my guards! Now everything is over! I guess I will have to answer your questions now. ")
+		setPlayerStorageValue(cid, 258, 2)
+	elseif(getPlayerStorageValue(cid, 258) == 2) then	
+		npcHandler:setMessage(MESSAGE_GREET, "Oh its you again. What du you want, hornless messenger?")
+	end
+	return true
+end
+
+function creatureSayCallback(cid, type, msg)
+	if(not npcHandler:isFocused(cid)) then
+		return false
+	end
+	
+	
+	if msgcontains(msg:lower(), "letter") then
+		if(getPlayerStorageValue(cid, 250) == 42) then
+			npcHandler:say("A letter from my Moohmy?? Do you have a letter from my Moohmy to me? ", cid)
+			npcHandlerfocus = 1
+		end
+	elseif msgcontains(msg:lower(), "yes") then
+		if(npcHandlerfocus == 1) then
+			npcHandler:say("Uhm, well thank you, hornless being. ", cid)
+			setPlayerStorageValue(cid, 250, 43)
+			npcHandlerfocus = 0
+		end
+	elseif msgcontains(msg:lower(), "bye") then
+		npcHandler:say("Hm ... good bye. ", cid)
+		condition = createConditionObject(CONDITION_FIRE)
+		setConditionParam(condition, CONDITION_PARAM_TICKS, 30 * 1000)
+		setConditionParam(condition, CONDITION_PARAM_MINVALUE, 30)
+		setConditionParam(condition, CONDITION_PARAM_TICKINTERVAL, 4000)
+		doAddCondition(cid, condition)
+		npcHandler:releaseFocus(cid)
+		
+	elseif (getPlayerStorageValue(cid, 95959) ~= 1) and msgcontains(msg:lower(), "mintwallin") then
+	npcHandler:say("The former glorious city lies in the dirt. It is my home. I founded it about 180 years ago, when we found this lovely place.", cid)
+	elseif (getPlayerStorageValue(cid, 95959) ~= 1) and msgcontains(msg:lower(), "place") then
+	npcHandler:say("The best protection for our city is secrecy and the labyrinth.", cid)
+	elseif (getPlayerStorageValue(cid, 95959) ~= 1) and msgcontains(msg:lower(), "labyrinth") then
+	npcHandler:say("It protected us for a long time. There are lots of traps in it. And many long tunnels. There haven't been many foes that found their way through it. Only that prisoner once arrived.", cid)
+	elseif (getPlayerStorageValue(cid, 95959) ~= 1) and msgcontains(msg:lower(), "prisoner") then
+	npcHandler:say("He is totally mad. I don't know how he could find the way through the labyrinth. I arrested him in the prison.", cid)
+	setPlayerStorageValue(cid, 95959, 1)	
+	end
+	return true
+end
+
+npcHandler:setCallback(CALLBACK_GREET, greetCallback)
+npcHandler:setCallback(CALLBACK_MESSAGE_DEFAULT, creatureSayCallback)
+npcHandler:addModule(FocusModule:new())

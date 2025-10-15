@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Santa Claus" script="Santa.lua" walkinterval="3500" speed="100" walkradius="2" floorchange="0">
+	<health max="100" now="100"/>
+	<look type="160" head="0" body="113" legs="94" feet="132" addons="0" mount="0"/>
+	<parameters>
+		<!--MESSAGES-->
+		<parameter key="message_greet" value="HO-HO-HO... |PLAYERNAME|, Merry Christmas!!! Do you want to receive your {present}?"/>
+		<parameter key="message_farewell" value="HO-HO-HO... Have a happy Christmas, |PLAYERNAME|."/>
+		
+		<parameter key="module_shop" value="1"/>
+        <parameter key="shop_buyable" value="" />
+        <parameter key="shop_sellable" value="santa doll,8532,40000;cry doll,8523,30000;snowman doll,8527,10000;santa teddy,8528,15000;santa fox,8530,25000;teddy bear,2112,7500;santa leech,8529,7500;santa ahau,8531,7500;" />
+	</parameters>
+</npc>

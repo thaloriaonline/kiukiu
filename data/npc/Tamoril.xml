@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Tamoril" script="spellMSPA.lua" walkinterval="3500"  floorchange="0">
+<health now="100" max="100"/>
+<look type="39" />
+<parameters>
+<parameter key="message_greet" value="Hello |PLAYERNAME|, I can teach spells and spell runes for sorcerers." />
+
+<parameter key="module_keywords" value="1" />
+<parameter key="keywords" value="spells;spell runes" />
+
+<parameter key="keyword_reply1" value="I can teach you, cure poison, create illusion, great light, find person, intense healing, light, light healing, magic shield, summon creature and ultimate healing." />
+<parameter key="keyword_reply2" value="I can teach you, animate dead, create antidote, explosion, heavy magic missile, desintegrate, destroy field, energy field, fire field, fireball, great fireball, light magic missile, poison field and sudden Death." />
+
+<parameter key="module_shop" value="1"/>
+        <parameter key="shop_buyable" value="" />
+        <parameter key="shop_sellable" value="golden mug,2033,250;violet gem,2153,10000;blue gem,2158,5000;red gem,2156,1000;green gem,2155,5000;yellow gem,2154,1000;" />
+</parameters>
+</npc>

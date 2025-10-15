@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Orclops" nameDescription="an orclops" race="blood" experience="1500" speed="284" manacost="0">
+  <health now="2500" max="2500"/>
+  <look type="477" head="0" body="0" legs="0" feet="0" corpse="8437"/>
+  <targetchange interval="2000" chance="0"/>
+  <strategy attack="75" defense="20"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="83" attack="75"/>
+	<attack name="physical" interval="3000" chance="17" range="7" min="-1" max="-170">
+      <attribute key="shootEffect" value="largerock"/>
+    </attack>
+  </attacks>
+  <defenses armor="42" defense="60"/>
+  <elements>
+		<element firePercent="0"/>
+		<element icePercent="0"/>
+		<element holyPercent="0"/>
+		<element deathPercent="0"/>
+		<element energyPercent="0"/>
+		<element earthPercent="100"/>
+		<element physicalPercent="-10"/>
+	</elements>  
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="0"/>
+    <immunity fire="0"/>
+    <immunity poison="1"/>
+    <immunity lifedrain="1"/>
+    <immunity paralyze="1"/>
+    <immunity outfit="1"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Gruntz!"/>
+    <voice sentence="Hmmm, humans."/>
+    <voice sentence="Hmmm, fresh meat."/>
+  </voices>
+	<loot>
+    <item id="1987" chance="100000"> -- bag
+        <inside>
+            <item id="2476" chance="1200" /> -- knight armor :: Arm 1
+            <item id="2475" chance="1200" /> -- warrior helmet :: Arm 1
+            <item id="2430" chance="1500" /> -- knight axe
+			<item id="2171" chance="1400" /> -- platinum amulet			
+			<item id="2125" chance="2000" /> -- crystal necklace
+			<item id="2489" chance="2475" /> -- dark armor :: Arm 10
+			<item id="2478" chance="4075" /> -- brass legs :: Arm 5
+        </inside>
+    </item>
+    <item id="2671" chance="15000" /> -- ham :: Atk 25
+    <item id="2381" chance="5000" /> -- Halberd
+    <item id="2377" chance="5000" /> -- Two Handed Sword
+    <item id="2150" countmax="2" chance="2500" /> -- small amethist
+	<item id="1294" countmax="8" chance="12650" /> -- small stone
+	<item id="2148" countmax="100" chance="76425" /> -- gold coin
+	<item id="2148" countmax="100" chance="76425" /> -- gold coin
+</loot>
+</monster>
+
+

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Rashid" script="rashid.lua" walkinterval="3500" access="3" lookdir="2">
+<look type="414" head="116" body="102" legs="121" feet="115" lookaddons="2"/>
+	<mana now="800" max="800"/>
+	<health now="200" max="200"/>
+	
+<parameters>
+	<parameter key="message_greet" value="Hello |PLAYERNAME|, I buy many items, you are abble to choise between armors, weapons, helmets, shields, boots, amulets and dolls, What do you offer me?" />
+	<parameter key="message_farewell" value="Good bye |PLAYERNAME|!" /> 
+	<parameter key="module_shop" value="1" />
+<parameter key="shop_sellable" value="
+ancient amulet, 2142, 200;
+beastslayer axe, 3962, 1500;
+bone shield, 2541, 80;
+bonelord helmet, 3972, 7500;
+castle shield, 2535, 5000;
+crocodile boots, 3982, 1000;
+crystal mace, 2445, 12000;
+crystal necklace, 2125, 400;
+crystal ring, 2124, 250;
+daramanian mace, 2439, 110;
+daramanian waraxe, 2440, 1000;
+dark shield, 2521, 400;
+demon shield, 2520, 30000;
+demonbone amulet, 2136, 32000;
+devil helmet, 2462, 1000;
+djinn blade, 2451, 15000;
+doll, 2110, 200;
+dragon scale mail, 2492, 40000;
+dwarven armor, 2503, 25000;
+emerald bangle, 2127, 800;
+epee, 2438, 8000;
+gold ring, 2179, 8000;
+golden armor, 2466, 20000;
+golden legs, 2470, 30000;
+guardian halberd, 2427, 11000;
+hammer of wrath, 2444, 30000;
+heavy mace, 2452, 50000;
+heavy machete, 2442, 90;
+leopard armor, 3968, 1000;
+mastermind shield, 2514, 50000;
+medusa shield, 2536, 9000;
+naginata, 2426, 2000;
+patched boots, 2641, 2000;
+pharaoh sword, 2446, 23000;
+platinum amulet, 2171, 2500;
+ring of the sky, 2123, 30000;
+ruby necklace, 2133, 2000;
+scarab amulet, 2135, 200;
+scarab shield, 2540, 2000;
+silver brooch, 2134, 150;
+silver dagger, 2402, 500;
+steel boots, 2645, 30000;
+tempest shield, 2542, 35000;
+voodoo doll, 2322, 400;
+war axe, 2454, 12000;
+war horn, 2079, 8000;
+magic plate armor, 2472, 90000;
+dragonbone staff, 8599, 3000;
+dragon slayer, 8602, 15000;
+noble axe, 8621, 10000;
+spiked squelcher, 8601, 5000;
+mercenary sword, 8603, 12000;
+vile axe, 8600, 30000;
+skull helmet, 8604, 40000;
+chaos mace, 8619, 9000;
+dreaded cleaver, 8616, 10000;
+assassin dagger, 8610, 20000;
+abyss hammer, 8614, 20000;
+ruthless axe, 8606, 45000;
+amber staff, 8618, 8000;
+spirit cloak, 8622, 2000;
+relic sword, 8608, 25000;
+skullcracker armor, 8624, 18000;
+divine plate, 8623, 55000;
+nightmare blade, 8615, 35000;
+demonrage sword, 8607, 36000;
+norse shield, 8673, 1500;
+crystal sword, 8688, 600;
+sapphire hammer, 8687, 7000;
+lunar staff, 8683, 5000;
+wyvern fang, 8681, 1500;
+mammoth whopper, 8713, 300;
+furry club, 8685, 1000;
+diamond sceptre, 8714, 3000;
+light shovel, 8675, 300;
+pirate boots, 8702, 3000;
+fur boots, 8690, 2000;
+ragnir helmet, 8692, 400;
+krimhorn helmet, 8691, 200;
+brutetamer's staff, 8679, 1500;
+mammoth fur cape, 8693, 6000;
+mammoth fur shorts, 8694, 850;
+bonebreaker, 8684, 10000;
+berserker, 8680, 40000;
+jade hammer, 8682, 25000;
+hibiscus dress, 8697, 2500;
+focus cape, 8695, 5000;
+batwing hat, 8701, 8000;
+tortoise shield, 8678, 150;
+paladin armor, 8698, 15000;
+elvish bow, 5751, 2000;
+dragon lord trophy, 8609, 10000;
+orcish maul, 5420, 6000;
+headchopper, 5416, 6000;
+blacksteel sword, 5421, 6000;
+cranial basher, 5422, 30000;
+mystic blade, 5417, 30000;
+blessed sceptre, 5423, 40000;
+royal axe, 5424, 40000;
+the justice seeker, 5419, 40000;
+belted cape, 8696, 500"/>
+
+</parameters>
+</npc>

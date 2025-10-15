@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Frost Dragon Hatchling" nameDescription="a frost dragon hatchling" race="undead" experience="745" speed="172">
+	<health now="800" max="800"/>
+	<look type="390" corpse="5904"/>
+	<targetchange interval="4000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="80"/>
+		<flag canwalkonenergy="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="70" attack="40"/>
+		<attack name="ice" interval="2000" chance="12" length="8" spread="3" min="-50" max="-160">
+			<attribute key="areaEffect" value="icearea"/>
+		</attack>
+		<attack name="ice" interval="2000" chance="15" range="7" min="-60" max="-120">
+			<attribute key="shootEffect" value="ice"/>
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="38">
+	</defenses>
+	<elements>
+		<element energyPercent="-5"/>
+	</elements>
+	<immunities>
+		<immunity fire="1"/>
+		<immunity lifedrain="1"/>
+		<immunity ice="1"/>
+		<immunity earth="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Rooawwrr"/>
+		<voice sentence="Fchu?"/>
+	</voices>
+	<loot>
+		<item name="gold coin" countmax="55" chance="86750"/>
+		<item name="dragon ham" chance="79600"/>
+		<item id="8699" chance="400"/> <!-- Spellbook of Enlightenment -->
+		<!-- <item id="2688" chance="10000" countmax="3"/> 3 10% Candy Canes - EVENTO NATAL- -->
+	</loot>
+</monster>

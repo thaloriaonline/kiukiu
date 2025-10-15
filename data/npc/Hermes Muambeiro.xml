@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Hermes Muambeiro" script="hermesmuambeiro.lua" walkinterval="3000" speed="120" walkradius="3" floorchange="0">
+	<health max="100" now="100"/>
+	<look type="160" head="38" body="120" legs="132" feet="114" addons="0" mount="0"/>
+	<parameters>
+		<!--MESSAGES-->
+		<parameter key="message_greet" value="Greetings, |PLAYERNAME|."/>
+		<parameter key="message_farewell" value="Good bye, |PLAYERNAME|."/>
+		<parameter key="message_onbuy" value="Here you are."/>
+		<parameter key="message_sell" value="Do you want to sell |ITEMCOUNT| |ITEMNAME| for |TOTALCOST| gold coins?"/>
+		<parameter key="message_onsell" value="Here you are, |TOTALCOST| gold."/>
+		<parameter key="message_sold" value="Sold |ITEMCOUNT|x |ITEMNAME| for |TOTALCOST| gold."/>
+		<parameter key="message_missingmoney" value="You don't have enough money."/>
+		<parameter key="message_needmoney" value="You don't have enough money."/>
+		<parameter key="message_missingitem" value="You don't have so many."/>
+		<parameter key="message_needitem" value="You do not have this object."/>
+		<parameter key="message_needspace" value="You do not have enough capacity."/>
+		<parameter key="message_idletimeout" value="Good bye."/>
+		<parameter key="message_decline" value="Then not."/>
+		<parameter key="message_alreadyfocused" value="|PLAYERNAME|, I am already talking to you."/>
+		<parameter key="message_walkaway_male" value="Good bye."/>
+		<parameter key="message_walkaway_female" value="Good bye."/>
+		<!--KEYWORDS-->
+		<parameter key="module_keywords" value="1"/>
+		<!--SHOP-->
+		<parameter key="module_shop" value="1"/>
+		<parameter key="shop_sellable" value="dragon lord trophy,8609,5000;elvish bow,5751,1000;spellbook of mind control,8700,6500;spellbook of enlightenment,8699,2000;angelic axe,8686,2500;glorious axe,8689,1500;norse shield,8673,750;crystal sword,8688,300;sapphire hammer,8687,3500;lunar staff,8683,2500;wyvern fang,8681,750;mammoth whopper,8713,150;furry club,8685,500;diamond sceptre,8714,1500;light shovel,8675,150;pirate boots,8702,1500;fur boots,8690,1000;ragnir helmet,8692,200;krimhorn helmet,8691,100;brutetamers staff,8679,750;mammoth fur cape,8693,3000;mammoth fur shorts,8694,425;bonebreaker,8684,5000;berserker,8680,20000;jade hammer,8682,12500;hibiscus dress,8697,1250;focus cape,8695,2500;batwing hat,8701,4000;tortoise shield,8678,75;paladin armor,8698,7500;divine plate,8623,27500;nightmare blade,8615,17500;demonrage sword,8607,18000;amber staff,8618,4000;spirit cloak,8622,6000;relic sword,8608,12500;skullcracker armor,8624,9000;assassin dagger,8610,10000;abyss hammer,8614,10000;ruthless axe,8606,22500;mercenary sword,8603,600;vile axe,8600,15000;skull helmet,8604,20000;chaos mace,8619,4500;dragonbone staff,8599,1500;dragon slayer,8602,7500;noble axe,8621,5000;spiked squelcher,8601,2500;dreaded cleaver,8616,7500;onyx flail,8617,11000;titan axe,8613,2000;haunted blade,8611,4000;butchers axe,8612,9000;shadow sceptre,8620,5000;scimitar,2419,75;giant sword,2393,8500;serpent sword,2409,450;poison dagger,2411,25;knight axe,2430,1000;dragon hammer,2434,1000;skull staff,2436,3000;dark armor,2489,200;knight armor,2476,2500;dark helmet,2490,125;warrior helmet,2475,2500;strange helmet,2479,250;mystic turban,2663,75;knight legs,2477,2500;tower shield,2528,4000;black shield,2529,400;ancient shield,2532,450;vampire shield,2534,7500;might ring,2164,125;energy ring,2167,50;life ring,2168,25;time ring,2169,50;dwarven ring,2213,50;ring of healing,2214,50;strange talisman,2161,15;silver amulet,2170,25;protection amulet,2200,50;dragon necklace,2201,50;ankh,2193,50;mysterious fetish,2194,25;dragon lance,2414,4500;fire axe,2432,4000;fire sword,2392,2000;war hammer,2391,600;spike sword,2383,500;ice rapier,2396,500;broadsword,2413,250;obsidian lance,2425,250;crown armor,2487,6000;blue robe,2656,5000;noble armor,2486,450;royal helmet,2498,15000;crusader helmet,2497,3000;crown helmet,2491,1250;crown legs,2488,6000;boots of haste,2195,15000;phoenix shield,2539,8000;crown shield,2519,4000;dragon shield,2516,2000;guardian shield,2515,1000;bonelord shield,2518,600;sword ring,2207,50;club ring,2209,50;axe ring,2208,50;power ring,2166,50;stealth ring,2165,100;stone skin amulet,2197,250;elven amulet,2198,50;bronze amulet,2172,25;garlic necklace,2199,25;magic light wand,2162,18;orb,2176,375;mind stone,2178,50;life crystal,2177,25;ancient amulet,2142,100;beastslayer axe,3962,750;bone shield,2541,40;bonelord helmet,3972,3750;castle shield,2535,2500;crocodile boots,3982,500;crystal mace,2445,6000;crystal necklace,2125,200;crystal ring,2124,125;daramian mace,2439,55;daramian waraxe,2440,500;dark shield,2521,200;demon shield,2520,15000;demonbone amulet,2136,16000;devil helmet,2462,500;djinn blade,2451,7500;doll,2110,100;dragon scale mail,2492,20000;dwarven armor,2503,15000;emerald bangle,2127,400;epee,2438,4000;gold ring,2179,4000;golden armor,2466,10000;golden legs,2470,15000;guardian halberd,2427,5500;hammer of wrath,2444,15000;heavy mace,2452,25000;heavy machete,2442,45;leopard armor,3968,500;mastermind shield,2514,25000;medusa shield,2536,4500;naginata,2426,1000;patched boots,2641,1000;pharaoh sword,2446,11500;platinum amulet,2171,1250;ring of the sky,2123,15000;ruby necklace,2133,1000;scarab amulet,2135,100;scarab shield,2540,1000;silver brooch,2134,75;silver dagger,2402,250;steel boots,2645,15000;tempest shield,2542,17500;voodoo doll,2322,200;war axe,2454,6000;war horn,2079,4000"/>
+	</parameters>
+</npc>

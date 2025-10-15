@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<globalevents>
+	<!-- Server Events -->
+	<globalevent name="init" type="startup" event="script" value="init.lua"/>
+	<globalevent name="globalsave" type="globalsave" event="script" value="init.lua"/>
+	<globalevent name="record" type="record" event="script" value="record.lua"/>
+	<globalevent name="GlobalSave" time="22:00" event="script" value="GlobalSave.lua"/>
+	<!-- <globalevent name="shop" interval="30000" script="shop.lua"/> -->
+	<!-- <globalevent name="Mensagem" interval="3600000" script="msg.lua"/> -->
+	<!-- <globalevent name="Save" interval="3600000" script="save.lua"/> -->
+	<!-- <globalevent name="MonsterBoost_startup" type="startup" script="monster_boost.lua"/> -->
+	<!-- <globalevent name="MonsterBoost_think" interval="3000" script="monster_boost.lua"/> -->
+	<!-- <globalevent name="MonsterBoost_time" time="00:01" script="monster_boost.lua"/> -->
+	<!-- <globalevent name="rashid" type="startup" event="script" value="rashid.lua"/> -->
+	<globalevent name="automaticraid" interval="15000" event="script" value="automaticraid.lua"/>
+	<globalevent name="raids" interval="10800000" script="invasion.lua"/>
+	<!-- <globalevent name="LastMan" interval="30000" event="script" value="Lastman.lua"/> -->
+	<!-- <globalevent name="arena" interval="35000" event="script" value="arena.lua"/> -->
+	<globalevent name="oblivionstorage" type="startup" event="script" value="oblivionstorage.lua"/>
+	<globalevent name="msg_trainer" interval="4000" script="msg_trainer.lua"/>
+	<globalevent name="msg_casino" interval="4000" script="msg_casino.lua"/>
+	<globalevent name="bossHub" interval="4000" script="bossHub.lua"/>
+	<globalevent name="boss_msg" interval="4000" script="boss_msg.lua"/>
+	<globalevent name="anvilChecker" interval="3000" event="script" value="checkanvil.lua"/>
+	
+</globalevents>

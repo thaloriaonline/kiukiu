@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monster name="Fire Guard" nameDescription="a fire guard" race="fire" experience="0" speed="0">
+	<health now="4000" max="4000"/>
+	<look type="657" corpse="0"/>
+	<targetchange interval="2000" chance="15"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-100"/>
+		<attack name="firefield" interval="2000" chance="10" range="7" target="0" radius="3">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="firefield" interval="2000" chance="10" target="1" range="7" radius="3">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="16" length="8" spread="3" min="-200" max="-300">
+      <attribute key="areaEffect" value="firearea"/>
+    </attack>
+		<attack name="fire" interval="2000" chance="35" radius="3" target="0" min="-150" max="-250">
+			<attribute key="areaEffect" value="explosion"/>
+		</attack>
+	 <attack name="fire" interval="2000" chance="70" range="7" radius="2" target="1" min="-90" max="-200">
+      <attribute key="shootEffect" value="fire"/>
+      <attribute key="areaEffect" value="firearea"/>
+    </attack>
+	</attacks>
+	<defenses armor="30" defense="30"/>
+	<elements>
+		<element icePercent="-15"/>
+		<element physicalPercent="20"/>
+		<element energyPercent="30"/>
+	</elements>
+	<immunities>
+		<immunity fire="1"/>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="6">
+		<summon name="Fire Elemental Guard" interval="2000" chance="12" max="6"/>
+	</summons>
+</monster>

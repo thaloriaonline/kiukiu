@@ -1,0 +1,68 @@
+2025-02-13 15:02:52 -  [Thread debugging using libthread_db enabled]
+2025-02-13 15:02:52 -  Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+2025-02-13 15:02:52 -  [New Thread 0x7ffff4795700 (LWP 3596)]
+2025-02-13 15:02:52 -  > WARNING: The Tibao has been executed as super user! It is recommended to run as a normal user.
+2025-02-13 15:02:52 -  Continue? (y/N)
+2025-02-13 15:02:52 -  The Tibao Version: (3.0.X.Y - 3) - Codename: (Tibao)
+2025-02-13 15:02:52 -  Compiled with GNU C++ version 9.4.0 for arch 64 Bits at Dec 12 2024 01:39:40
+2025-02-13 15:02:52 -  
+2025-02-13 15:02:52 -  A server developed by: ZSGROUP.
+2025-02-13 15:02:52 -  Visit for updates, support, and resources: https://tibia.online
+2025-02-13 15:02:52 -  
+2025-02-13 15:02:52 -  >> Loading config (config.lua)
+2025-02-13 15:02:52 -  >> Opening logs
+2025-02-13 15:02:52 -  >> Loading Password encryption:
+2025-02-13 15:02:52 -  >>> Using (SHA1) encryption ... (done).
+2025-02-13 15:02:52 -  >> Loading RSA key
+2025-02-13 15:02:52 -  >> Loading RSA key
+2025-02-13 15:02:52 -  >> Starting SQL connection
+2025-02-13 15:02:52 -  >> Running Database Manager
+2025-02-13 15:02:52 -  > WARNING: You cannot change the encryption to SHA1, change it back in config.lua.
+2025-02-13 15:02:53 -  > Optimizing table: player_storage... [success]
+2025-02-13 15:02:53 -  > Optimizing table: player_items... [success]
+2025-02-13 15:02:53 -  > Optimizing table: transactions... [success]
+2025-02-13 15:02:53 -  > Optimizing table: player_depotitems... [success]
+2025-02-13 15:02:53 -  > Optimizing table: tile_store... [success]
+2025-02-13 15:02:53 -  >> Checking for duplicated items
+2025-02-13 15:02:55 -  >> There wasn't duplicated items in the server.
+2025-02-13 15:02:55 -  >> Loading groups
+2025-02-13 15:02:55 -  >> Loading items (OTB)
+2025-02-13 15:02:55 -  >> Loading items (XML)
+2025-02-13 15:02:55 -  >> Loading outfits
+2025-02-13 15:02:55 -  >> Loading raids
+2025-02-13 15:02:55 -  >> Loading vocations
+2025-02-13 15:02:55 -  >> Loading chat channels
+2025-02-13 15:02:55 -  >> Loading experience stages
+2025-02-13 15:02:55 -  >> Loading mods:
+2025-02-13 15:02:56 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-13 15:02:56 -  >>> Loading task.xml ... (done).
+2025-02-13 15:02:56 -  >>> Loading mod_cast.xml ... (done).
+2025-02-13 15:02:56 -  >>> (0) mods were disabled.
+2025-02-13 15:02:56 -  >> Loading script systems:
+2025-02-13 15:02:56 -  >>> Loading weapons... (done).
+2025-02-13 15:02:56 -  >>> Preparing weapons... (done).
+2025-02-13 15:02:56 -  >>> Loading spells... (done).
+2025-02-13 15:03:10 -  >>> Loading actions... (done).
+2025-02-13 15:03:11 -  >>> Loading talkactions... (done).
+2025-02-13 15:03:14 -  >>> Loading movements... (done).
+2025-02-13 15:03:14 -  >>> Loading creaturescripts... (done).
+2025-02-13 15:03:14 -  >>> Loading globalscripts... (done).
+2025-02-13 15:03:14 -  >> Loading monsters
+2025-02-13 15:03:15 -  >> Loading npcs
+2025-02-13 15:03:15 -  >> Loading map and spawns:
+2025-02-13 15:03:18 -  >>> Map size: 35000x35000.
+2025-02-13 15:03:38 -  >>> Map descriptions: - "Saved with Remere's Map Editor 3.2" - ""
+2025-02-13 15:03:38 -  >>> Loading time: 23.78 seconds.
+2025-02-13 15:03:39 -  >>> Parsing time: 0.871 seconds.
+2025-02-13 15:03:40 -  >>> Synchronization time: 0.4 seconds.
+2025-02-13 15:03:40 -  >>> Unserialization time: 0.063 seconds.
+2025-02-13 15:03:40 -  >> Checking world type: Open PvP
+2025-02-13 15:03:40 -  >> Starting to dominate the world... done.
+2025-02-13 15:03:40 -  >> Initializing game state and binding services:
+2025-02-13 15:03:40 -  [New Thread 0x7ffff3f80700 (LWP 3598)]
+2025-02-13 15:03:40 -  >> Global IP address(es): 192.168.1.87
+2025-02-13 15:03:40 -  >>> Local IP address(es): 127.0.1.1	
+2025-02-13 15:03:40 -  > Bound ports: 7171	7172	
+2025-02-13 15:03:40 -  >> Everything smells good, server is starting up...
+2025-02-13 15:03:41 -  >> Thaloria server Online!
+2025-02-13 15:03:41 -  

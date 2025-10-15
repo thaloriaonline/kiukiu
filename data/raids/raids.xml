@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<raids>
+	<!-- Ab'dendriel -->
+	<raid name="badgerab" file="scripts/ab/badgerab.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="bearwaspab" file="scripts/ab/bearwasp.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="wolfab" file="scripts/ab/wolfab.xml" interval2="2000" margin="60" enabled="no"/>
+	
+	<!-- Ankrahmun -->
+	<raid name="nomadAnkrahmun" file="scripts/ankrahmun/nomadAnkrahmun.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="scarabAnkrahmun" file="scripts/ankrahmun/scarabAnkrahmun.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="undeadAnkrahmun" file="scripts/ankrahmun/undeadAnkrahmun.xml" interval2="2000" margin="60" enabled="no"/>
+	
+	<!-- Carlin -->
+	<raid name="orcCarlin" file="scripts/carlin/orcCarlin.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="amazonCarlin" file="scripts/carlin/amazonCarlin.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="trollCarlin" file="scripts/carlin/trollCarlin.xml" interval2="2000" margin="60" enabled="no"/>
+	
+	<!-- Darashia -->
+	<raid name="undeadDarashia" file="scripts/darashia/undeadDarashia.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="minotaurDarashia" file="scripts/darashia/minotaurDarashia.xml" interval2="2000" margin="60" enabled="no"/>	
+	
+	<!-- Rookgaard -->
+	<raid name="rats" file="scripts/rookgaard/rats.xml" interval2="2000" margin="60" enabled="no"/>
+	
+	<!-- Thais -->
+	<raid name="orcfarolThais" file="scripts/thais/orcfarolThais.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="waspThais" file="scripts/thais/waspThais.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="orcThais" file="scripts/thais/orcThais.xml" interval2="2000" margin="60" enabled="no"/>
+	
+	<!-- Venore -->
+	<raid name="elfVenore" file="scripts/venore/elfVenore.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="oldOrc" file="scripts/venore/oldOrc.xml" interval2="2000" margin="60" enabled="no"/>	
+	
+	<!-- Bosses Raid -->
+	<raid name="thehornedfox" file="scripts/bosses/thehornedfox.xml" interval2="2000" margin="60" enabled="no"/>	
+	<raid name="Demodras" file="scripts/bosses/Demodras.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="theoldwidow" file="scripts/bosses/theoldwidow.xml" interval2="2000" margin="60" enabled="no"/>	
+	
+	<!-- Rookgaard MANUAL INVASION-->
+	<raid name="rook" file="scripts/rookgaard/rook.xml" interval2="2000" margin="60" enabled="no"/>
+	
+	<!-- Bosses Raid MANUAL INVASION-->
+	<raid name="orshabaal" file="scripts/bosses/orshabaal.xml" interval2="2000" margin="60" enabled="no"/>
+	<raid name="ferumbras" file="scripts/bosses/ferumbras.xml" interval2="2000" margin="60" enabled="no"/>
+	
+	<!-- World Boss INVASION-->
+	<raid name="oblivion" file="scripts/bosses/oblivion.xml" interval2="2000" margin="60" enabled="no"/>
+
+</raids>

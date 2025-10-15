@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dark Santa Elf" nameDescription="a dark santa elf" race="blood" experience="0" speed="220" manacost="0">
+  <health now="350" max="350"/>
+  <look type="216" head="0" body="0" legs="0" feet="0" corpse="0"/>
+  <targetchange interval="2000" chance="0"/>
+  <strategy attack="50" defense="0"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="1"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="0"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="40" attack="30"/>
+    <attack name="physical" interval="2000" chance="9" range="7" min="-25" max="-45">
+      <attribute key="shootEffect" value="throwingknife"/>
+    </attack>
+  </attacks>
+  <defenses armor="10" defense="15"/>
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="1"/>
+    <immunity fire="1"/>
+    <immunity poison="1"/>
+    <immunity lifedrain="1"/>
+    <immunity paralyze="1"/>
+    <immunity outfit="0"/>
+    <immunity drunk="0"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="2000" chance="35">
+    <voice sentence="Save Santa Claus!!!"/>
+    <voice sentence="Protect Santa Claus!!!"/>
+  </voices>
+</monster>

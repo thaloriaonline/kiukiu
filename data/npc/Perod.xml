@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Perod" script="Perod.lua" walkinterval="3500"  floorchange="0">
+	<health now="100" max="100"/>
+	<look type="128" head="39" body="125" legs="29" feet="114" addons="0"/>
+<parameters>
+        <parameter key="message_greet" value="Greetings, dear |PLAYERNAME|. What do you need?"/>
+<parameter key="message_placedinqueue" value="Please wait a moment, |PLAYERNAME|. I am already talking to someone."/>
+<parameter key="message_walkaway" value="Good bye."/>
+<parameter key="message_farewell" value="Good bye."/>
+<parameter key="message_idletimeout" value="Good bye."/>
+
+<parameter key="message_decline" value="Hmm, but next time."/>
+<parameter key="message_needmoremoney" value="Come back when you have enough money."/>
+</parameters>
+</npc>
+

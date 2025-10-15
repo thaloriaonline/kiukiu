@@ -1,0 +1,15 @@
+<raid>
+  <announce delay="1000" type="Event" message="A tremor is felt coming from the center of the earth. Something terrible is approaching!" />
+  <!-- <announce delay="300000" type="Event" message="Something is coming from the depths, and it will appear in Greenshore, north of Thais!" /> -->
+  <!-- <announce delay="600000" type="Event" message="A colossal power is about to emerge in Greenshore, prepare yourselves for battle!" /> -->
+  <!-- <announce delay="905000" type="Event" message="A demon named Oblivion has emerged in Greenshore, it is colossal!!!" /> -->  
+  <announce delay="30000" type="Event" message="Something is coming from the depths, and it will appear in Greenshore, north of Thais!" />
+  <announce delay="60000" type="Event" message="A colossal power is about to emerge in Greenshore, prepare yourselves for battle!" />
+  <announce delay="95000" type="Event" message="A demon named Oblivion has emerged in Greenshore, it is colossal!!!" />
+  
+  <!--Area Spawns-->
+  <areaspawn delay="90000" fromx="32291" fromy="32095" fromz="7" tox="32299" toy="32100" toz="7">
+    <monster name="Oblivion" amount="1" />
+  </areaspawn>
+</raid>
+

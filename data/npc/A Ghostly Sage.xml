@@ -1,0 +1,4 @@
+<npc name="A Ghostly Sage" script="A Ghostly Sage.lua" floorchange="0" walkinterval="0"  speed="0">
+	<health now="100" max="100"/>
+	<look type="130" head="9" body="85" legs="9" feet="85"/>
+</npc>

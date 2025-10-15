@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<creaturescripts>
+    <event type="think" name="magicConverter" interval="2000" script="magicConverter.lua"/>
+    <event type="login" name="StorageBonus" script="storage_bonus.lua"/>
+    <event type="think" name="StorageBonusThink" script="storage_bonus_think.lua"/>
+    <event type="kill" name="dropRare" script="rare_drop.lua"/>
+
+    <event type="textedit" name="AutoLooting" event="script" value="autolooting.lua"/>
+    <event type="kill" name="AutoLootingKill" event="script" value="autolootingkill.lua"/>
+    <!-- Player Login -->
+    <event type="login" name="PlayerLogin" event="script" value="login.lua"/>
+    <event type="login" name="PlayerItems" event="script" value="items.lua"/>
+    <event type="login" name="PlayerOut" event="script" value="fimout.lua"/>
+    <event type="login" name="tiraoutfit" event="script" value="tiraoutfit.lua"/>
+    <event type="moveitem" name="MoveItem" event="script" value="houseprotect.lua"/>
+    <!-- <event type="login" name="PlayerLight" event="script" value="light.lua"/> -->
+    <event type="login" name="SkillStagesLogin" event="script" value="skillstageslogin.lua"/>
+    <event type="attack" name="PVPCreature" script="pvp.lua"/>
+    <!-- <event type="login" name="MonsterBoost_login" script="monster_boost.lua"/> -->
+    <!-- <event type="kill" name="MonsterBoost_kill" script="monster_boost.lua"/> -->
+    <event type="extendedopcode" name="ExtendedOpcode" event="script" value="extendedopcode.lua" />
+    <!-- TASK LUCAS -->
+    <!-- <event type="kill" name="TaskSystem" event="script" value="task.lua"/>  -->
+    
+    <event type="kill" name="ArenaKill" event="script" value="arenakill.lua"/>
+
+    <event type="login" name="YalaharWaves_login" script="yalahar_waves.lua"/>
+    <event type="death" name="YalaharWaves_death" script="yalahar_waves.lua"/>
+    <event type="death" name="BossAnniDeathh" script="boss_annihi.lua"/>
+    <event type="death" name="BossAnniDeath" script="boss_carlin.lua"/>
+    <event type="death" name="BossRookDeath" script="boss_rook.lua"/>
+    <event type="death" name="BossDVDeath" script="boss_dv.lua"/>
+    <event type="death" name="BossSKDeath" script="boss_sk.lua"/>
+    <event type="death" name="BossOCDeath" script="boss_oc.lua"/>
+	<event type="death" name="BossFinalDeath" script="boss_final.lua"/>
+    <event type="death" name="BossPADeath" script="boss_pa.lua"/>
+    <event type="death" name="azraktp" script="azraktp.lua"/>
+    <event type="death" name="BossAnniDeathu" script="boss_port.lua"/>
+    <event type="death" name="BossAnniDeathd" script="boss_darknoel.lua"/>
+    <!-- <event type="login" name="Antimc" script="antimc.lua"/> -->
+    
+    <event type="death" name="pa_1" script="boss_PA_1.lua"/>
+    <event type="death" name="pa_2" script="boss_PA_2.lua"/>
+    <event type="death" name="pa_3" script="boss_PA_3.lua"/>
+    <event type="death" name="pa_4" script="boss_PA_4.lua"/>
+    <event type="death" name="pa_5" script="boss_PA_5.lua"/>
+    
+    <!-- <event type="login" name="ExpVip" script="ExpVip.lua"/> -->
+    <event type="login" name="ExpGuild" script="ExpGuild.lua"/>
+    <event type="preparedeath" name="GuildOnDeath" script="GuildOnDeath.lua"/>
+    <event type="death" name="amuletvip" script="amuletvip.lua"/>
+    
+    <!-- Server Events -->
+    <event type="channeljoin" name="GuildEvents" event="script" value="guild.lua"/>
+    <event type="mailreceive" name="Mail" event="script" value="mail.lua"/>
+    <event type="reportbug" name="ReportBug" script="reportbug.lua"/>
+    <event type="advance" name="AdvanceSave" event="script" value="advancesave.lua"/>
+    <event type="advance" name="SkillStagesAdvance" event="script" value="skillstagesadvance.lua"/>    
+    <event type="think" name="Idle" event="script" value="idle.lua"/>
+    <event type="think" name="SkullCheck" event="script" value="skullcheck.lua"/>
+    <!-- <event type="login" name="FimVip" event="script" value="fimprem.lua"/> -->
+    <event type="login" name="FimHouse" event="script" value="fim-house.lua"/>
+    <event type="login" name="Outfit" event="script" value="roupa.lua"/>
+  
+    <!-- SAVE DO WILL -->
+    <!-- <event type="login" name="playersaveON" script="player_save.lua"/>  -->
+    <event type="login" name="caston" script="caston.lua"/>
+  
+    <!-- Boss Oblivion -->  
+    <event type="combat" name="atkoblivion" script="atkoblivion.lua"/>
+    <event type="death" name="oblivionreward" script="oblivionreward.lua"/>
+  
+    <!-- Evento Drop Candy Canes -->
+    <!-- <event type="kill" name="dropevent" script="dropevent.lua"/> -->
+    <!-- <event type="kill" name="dropVorga" script="dropVorga.lua"/> -->
+    <!-- <event type="kill" name="dropAzrak" script="dropAzrak.lua"/> -->
+	
+	<event type="death" name="DungeonWaterDeath" script="dungeon_water.lua"/>
+	<event type="death" name="DungeonAirDeath" script="dungeon_air.lua"/>
+	<event type="death" name="DungeonEarthDeath" script="dungeon_earth.lua"/>
+	<event type="death" name="DungeonFireDeath" script="dungeon_fire.lua"/>
+	
+	<event type="think" name="OutfitBonusThink" script="outfit_bonus_think.lua" interval="5000"/>
+	<event type="login" name="OutfitBonusLogin" script="outfit_bonus_login.lua"/>
+</creaturescripts>

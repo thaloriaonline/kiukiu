@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Melch" script="melch.lua" walkinterval="3500"  floorchange="0">
+<health now="100" max="100"/>
+<look type="9" head="0" body="0" legs="0" feet="0" addons="0"/>
+<parameters>
+		<parameter key="message_greet" value="Hello, |PLAYERNAME|, what do you need? I Sell the {Boss Key} so you can access Devil Vorgas Lair. I also Buy his reward items. Speak {Offer} if you want to know more!!!" />
+		<parameter key="message_walkaway" value="May God show you the path, |PLAYERNAME|." />
+		<parameter key="message_farewell" value="Good Bye, |PLAYERNAME|."/>
+		
+		<parameter key="module_keywords" value="1" />
+        <parameter key="keywords" value="job;offer;" />
+		
+        <parameter key="keyword_reply1" value="I Sell the {Boss Key} so you can access Devil Vorgas Lair. I also Buy his reward items. Speak {Offer} if you want to know more!!!" />
+        <parameter key="keyword_reply2" value="I Sell the {Boss Key}, and Buy {Vorgas Robe}, {Vorgas Leather Armor}, {Vorgas Plate}, {Vorgas Shield}, {Vorgas Spellbook}." />
+
+		
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="boss key,8520,50000;" />
+		<parameter key="shop_sellable" value="vorgas robe,8130,75000;vorgas leather armor,5783,75000;vorgas plate,5779,75000;vorgas shield,8115,75000;vorgas spellbook,5805,75000;" />
+	</parameters>
+</npc>

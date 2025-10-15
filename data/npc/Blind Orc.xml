@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<npc name="Blind Orc" script="Blind Orc.lua" floorchange="0" walkinterval="3500">
+  <health now="150" max="150"/>
+  <look type="5" head="0" body="0" legs="0" feet="0"/>
+
+ <!-- <interaction range="1" idletimeout="30">
+
+	<interact topic="1" keywords="mok"> YES
+		<response param="lowmoney" text="Maruk nixda!"/>
+		<response text="Maruk rambo zambo!">
+			<action name="buy" value="|PRICE|"/>
+		</response>
+	</interact>
+	
+	<interact topic="1" keywords="burp">	 NO
+		<response text="Buta maruk klamuk!"/>
+	</interact>
+
+	<interact topic="1" keywords="|*|">	
+		<response text="Buta maruk klamuk!"/>
+	</interact>
+
+	</interaction>-->	
+  
+</npc>

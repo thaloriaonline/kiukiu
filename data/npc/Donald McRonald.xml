@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Task Manager" script="task.lua" walkinterval="0" floorchange="0">
+<health now="100" max="100"/>
+<look type="128" head="41" body="94" legs="79" feet="76" addons="0"/>
+<parameters>
+<parameter key="message_greet" value="Hello |PLAYERNAME|. Do you want to do a {task}? {status}? {leave}? {advance} to a higher level? You can also {reward} to claim your awards and {skill bonus}." />
+<parameter key="module_shop" value="1"/>
+<parameter key="shop_buyable" value="" />
+<parameter key="shop_sellable" value="dragon lord trophy,8609,10000;" />
+</parameters>
+</npc>

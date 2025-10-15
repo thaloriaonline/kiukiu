@@ -1,0 +1,31 @@
+# Arquivos compilados
+*.o
+*.so
+*.a
+*.exe
+*.dll
+theotxserver
+theforgottenserver
+
+# Arquivos de compilação
+config.log
+config.status
+Makefile
+autom4te.cache/
+.deps/
+.libs/
+
+# Arquivos do Windows
+Thumbs.db
+desktop.ini
+
+# Arquivos de backup
+*~
+*.bak
+*.swp
+
+# ❌ NÃO ENVIAR mapa e pasta Trinkiui
+Trinkiui/
+*.otbm
+*.otbm.bak
+data/world/

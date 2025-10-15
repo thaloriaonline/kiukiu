@@ -1,0 +1,70 @@
+2025-02-15 22:34:18 -  [Thread debugging using libthread_db enabled]
+2025-02-15 22:34:18 -  Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+2025-02-15 22:34:19 -  [New Thread 0x7ffff4795700 (LWP 19674)]
+2025-02-15 22:34:19 -  > WARNING: The Thaloria has been executed as super user! It is recommended to run as a normal user.
+2025-02-15 22:34:19 -  Continue? (y/N)
+2025-02-15 22:34:19 -  The Thaloria Version: (3.0.X.Y - 3) - Codename: (Thaloria)
+2025-02-15 22:34:19 -  Compiled with GNU C++ version 11.4.0 for arch 64 Bits at Feb 15 2025 20:31:41
+2025-02-15 22:34:19 -  
+2025-02-15 22:34:19 -  A server developed by: DWTEAM.
+2025-02-15 22:34:19 -  Visit for updates, support, and resources: https://tibia.online
+2025-02-15 22:34:19 -  
+2025-02-15 22:34:19 -  >> Loading config (config.lua)
+2025-02-15 22:34:19 -  >> Opening logs
+2025-02-15 22:34:19 -  >> Loading Password encryption:
+2025-02-15 22:34:19 -  >>> Using (SHA1) encryption ... (done).
+2025-02-15 22:34:19 -  >> Loading RSA key
+2025-02-15 22:34:19 -  >> Loading RSA key
+2025-02-15 22:34:19 -  >> Starting SQL connection
+2025-02-15 22:34:19 -  >> Running Database Manager
+2025-02-15 22:34:19 -  > WARNING: You cannot change the encryption to SHA1, change it back in config.lua.
+2025-02-15 22:34:19 -  > Optimizing table: player_storage... [success]
+2025-02-15 22:34:19 -  > Optimizing table: player_items... [success]
+2025-02-15 22:34:19 -  > Optimizing table: transactions... [success]
+2025-02-15 22:34:19 -  > Optimizing table: player_depotitems... [success]
+2025-02-15 22:34:19 -  > Optimizing table: tile_store... [success]
+2025-02-15 22:34:19 -  >> Checking for duplicated items
+2025-02-15 22:34:21 -  >> There wasn't duplicated items in the server.
+2025-02-15 22:34:21 -  >> Loading groups
+2025-02-15 22:34:21 -  >> Loading items (OTB)
+2025-02-15 22:34:21 -  >> Loading items (XML)
+2025-02-15 22:34:22 -  >> Loading outfits
+2025-02-15 22:34:22 -  >> Loading raids
+2025-02-15 22:34:22 -  >> Loading vocations
+2025-02-15 22:34:22 -  >> Loading chat channels
+2025-02-15 22:34:22 -  >> Loading experience stages
+2025-02-15 22:34:22 -  >> Loading mods:
+2025-02-15 22:34:22 -  >>> Loading exp_scrolls.xml ... (done).
+2025-02-15 22:34:22 -  >>> Loading task.xml ... (done).
+2025-02-15 22:34:22 -  >>> Loading mod_cast.xml ... (done).
+2025-02-15 22:34:22 -  >>> (0) mods were disabled.
+2025-02-15 22:34:22 -  >> Loading script systems:
+2025-02-15 22:34:22 -  >>> Loading weapons... (done).
+2025-02-15 22:34:22 -  >>> Preparing weapons... (done).
+2025-02-15 22:34:23 -  >>> Loading spells... (done).
+2025-02-15 22:34:37 -  >>> Loading actions... (done).
+2025-02-15 22:34:37 -  >>> Loading talkactions... (done).
+2025-02-15 22:34:40 -  >>> Loading movements... (done).
+2025-02-15 22:34:41 -  >>> Loading creaturescripts... (done).
+2025-02-15 22:34:41 -  >>> Loading globalscripts... [Error - GlobalEvent::configureEvent] No interval for globalevent with name posicao_boss
+2025-02-15 22:34:41 -  [Warning - BaseEvents::loadFromXml] Cannot configure an event
+2025-02-15 22:34:41 -  (done).
+2025-02-15 22:34:41 -  >> Loading monsters
+2025-02-15 22:34:41 -  >> Loading npcs
+2025-02-15 22:34:41 -  >> Loading map and spawns:
+2025-02-15 22:34:44 -  >>> Map size: 35000x35000.
+2025-02-15 22:35:01 -  >>> Map descriptions: - "Saved with Remere's Map Editor 3.2" - ""
+2025-02-15 22:35:01 -  >>> Loading time: 20.016 seconds.
+2025-02-15 22:35:02 -  >>> Parsing time: 0.858 seconds.
+2025-02-15 22:35:03 -  >>> Synchronization time: 0.477 seconds.
+2025-02-15 22:35:03 -  >>> Unserialization time: 0.064 seconds.
+2025-02-15 22:35:03 -  >> Checking world type: Open PvP
+2025-02-15 22:35:03 -  >> Starting to dominate the world... done.
+2025-02-15 22:35:03 -  >> Initializing game state and binding services:
+2025-02-15 22:35:03 -  [New Thread 0x7ffff3f80700 (LWP 19676)]
+2025-02-15 22:35:03 -  >> Global IP address(es): 192.168.1.87
+2025-02-15 22:35:03 -  >>> Local IP address(es): 127.0.1.1	
+2025-02-15 22:35:03 -  > Bound ports: 7171	7172	
+2025-02-15 22:35:03 -  >> Everything smells good, server is starting up...
+2025-02-15 22:35:04 -  >> Thaloria server Online!
+2025-02-15 22:35:04 -  

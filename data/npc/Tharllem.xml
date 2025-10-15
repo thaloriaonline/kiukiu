@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Tharllem" script="Tharlem.lua" walkinterval="3500" >
+	<health now="100" max="100" />
+	 <look type="132" head="59" body="123" legs="155" feet="116" addons="3"/>
+	<parameters>
+		<parameter key="message_greet" value="Hello there, how are you? Would you like to buy a drink? I can also exchange the items from the roulette for Casino Tickets, just tell me the name of the item. Or if you'd like to trade 5 Casino Tickets for 1 Casino Coin, just say {Change}." />
+		
+		<parameter key="module_shop" value="1"/>
+        <parameter key="shop_buyable" value="casino,8537,200000;rum,2013,30,27;wine,2013,25,15;lemonade,2013,10,5;beer,2013,10,3;brown mushroom,2789,10;bread,2689,4;cheese,2696,6;ham,2671,6;meat,2666,3;" />
+	</parameters>
+</npc>

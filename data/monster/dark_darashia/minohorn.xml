@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="minohorn" nameDescription="a minohorn" race="blood" experience="400" speed="250" manacost="0">
+  <health now="750" max="750"/>
+  <look type="470" head="0" body="0" legs="0" feet="0" corpse="8420"/>
+  <targetchange interval="2000" chance="2"/>
+  <strategy attack="70" defense="10"/>
+  <flags>
+    <flag summonable="0"/>
+    <flag attackable="1"/>
+    <flag hostile="1"/>
+    <flag illusionable="0"/>
+    <flag convinceable="0"/>
+    <flag pushable="0"/>
+    <flag canpushitems="1"/>
+    <flag canpushcreatures="1"/>
+    <flag targetdistance="1"/>
+    <flag runonhealth="0"/>
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="65" attack="65"/>
+  </attacks>
+  <defenses armor="28" defense="50"/>
+  <immunities>
+    <immunity physical="0"/>
+    <immunity energy="0"/>
+    <immunity fire="0"/>
+    <immunity poison="0"/>
+    <immunity lifedrain="0"/>
+    <immunity paralyze="0"/>
+    <immunity outfit="0"/>
+    <immunity drunk="1"/>
+    <immunity invisible="1"/>
+  </immunities>
+  <voices interval="5000" chance="10">
+    <voice sentence="Kirll Karrrl!"/>
+    <voice sentence="Kaplar!"/>
+  </voices>
+	<loot>
+    <item id="1987" chance="100000"> -- bag
+        <inside>
+            <item id="2387" chance="850" /> -- double axe :: Def 12 :: Atk 35
+            <item id="2381" chance="1300" /> -- halberd
+			<item id="2515" chance="550" /> -- Guardian Shield
+        </inside>
+    </item>
+	<item id="8635" countmax="4" chance="1000" /> -- Soul Orb
+    <item id="2463" chance="1750" /> -- Plate Armor :: Arm 6
+    <item id="2465" chance="2800" /> -- brass armor :: Arm 8
+    <item id="2529" chance="1850" /> -- black shield :: Def 23
+	<item id="2671" countmax="3" chance="8500" /> -- ham
+	<item id="2148" countmax="55" chance="62625" /> -- gold coin
+	<item id="2148" countmax="75" chance="62625" /> -- gold coin
+</loot>
+</monster>

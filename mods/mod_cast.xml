@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mod name="Mod Cast" version="1.0" author="Martyx" contact="martyx@otland.net" enabled="yes">
+    <talkaction words="/live" event="script"><![CDATA[
+        function onSay(cid, words, param, channelId)
+            if (getPlayerAccess(cid) >= 3) then
+                local command, playerName = string.match(param, "(%a+) (.+)")
+                if (command == "on" and playerName) then
+                    local targetPlayer = getPlayerByName(playerName)
+                    if (targetPlayer) then
+                        local data = getPlayerSpectators(targetPlayer)
+                        data.broadcast = true
+                        doPlayerSetSpectators(targetPlayer, data)
+                        doPlayerSendTextMessage(cid, MESSAGE_STATUS_CONSOLE_BLUE, "You have opened the live stream for " .. playerName .. ".")
+                    else
+                        doPlayerSendTextMessage(cid, MESSAGE_STATUS_CONSOLE_BLUE, "Player not found.")
+                    end
+                elseif (command == "off" and playerName) then
+                    local targetPlayer = getPlayerByName(playerName)
+                    if (targetPlayer) then
+                        local data = getPlayerSpectators(targetPlayer)
+                        data.mutes = {}
+                        data.broadcast = false
+                        doPlayerSetSpectators(targetPlayer, data)
+                        doPlayerSendTextMessage(cid, MESSAGE_STATUS_CONSOLE_BLUE, "You have closed the live stream for " .. playerName .. ".")
+                    else
+                        doPlayerSendTextMessage(cid, MESSAGE_STATUS_CONSOLE_BLUE, "Player not found.")
+                    end
+                else
+                    doShowTextDialog(cid, 1950, "Available commands:\n\n/live on [player] - Open the live stream for the specified player\n/live off [player] - Close the live stream for the specified player")
+                end
+            else
+                doPlayerSendTextMessage(cid, MESSAGE_STATUS_CONSOLE_BLUE, "Only the game master can control the live stream.")
+            end
+            return true
+        end
+    ]]></talkaction>
+</mod>
