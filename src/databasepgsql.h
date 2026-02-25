@@ -72,6 +72,9 @@ class PgSQLResult : public _DBResult
 
 		PGresult* m_handle;
 		int32_t m_rows, m_cursor;
+
+		// buffer to hold unescaped blob data returned by getDataStream()
+		std::string m_streamBuffer;
 };
 #endif
 #endif 

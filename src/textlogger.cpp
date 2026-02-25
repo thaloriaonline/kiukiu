@@ -135,7 +135,7 @@ int32_t GUILogger::overflow(int32_t c)
 		SendMessage(GUI::getInstance()->m_logWindow, EM_LINESCROLL, 0, ++GUI::getInstance()->m_lineCount);
 
 		char buffer[85];
-		sprintf(buffer, "logs/server/%s.log", formatDateEx().c_str());
+		snprintf(buffer, sizeof(buffer), "logs/server/%s.log", formatDateEx().c_str());
 		if(FILE* file = fopen(buffer, "a"))
 		{
 			fprintf(file, "[%s] %s\n", formatDate().c_str(), m_cache.c_str());

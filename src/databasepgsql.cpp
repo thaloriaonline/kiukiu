@@ -166,13 +166,19 @@ uint64_t DatabasePgSQL::getLastInsertId()
 const char* PgSQLResult::getDataStream(const std::string& s, uint64_t& size)
 {
 	std::string buf = PQgetvalue(m_handle, m_cursor, PQfnumber(m_handle, s.c_str()));
-	uint8_t* temp = PQunescapeBytea( (const uint8_t*)buf.c_str(), (size_t*)&size);
+	uint8_t* temp = PQunescapeBytea((const uint8_t*)buf.c_str(), (size_t*)&size);
 
-	char* value = new char[buf.size()];
-	strcpy(value, (char*)temp);
+	// store unescaped binary data into an internal buffer to ensure pointer
+	// remains valid while the result exists (avoids allocating memory caller must free)
+	m_streamBuffer.clear();
+	if(size > 0 && temp) {
+		m_streamBuffer.assign(reinterpret_cast<char*>(temp), (size_t)size);
+	} else
+		m_streamBuffer.clear();
 
 	PQfreemem(temp);
-	return value;
+	m_streamBuffer.push_back('\0');
+	return m_streamBuffer.c_str();
 }
 
 void PgSQLResult::free()

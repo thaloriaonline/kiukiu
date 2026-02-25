@@ -545,7 +545,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 		if(player->getLevel() < channel->getLevel())
 		{
 			char buffer[100];
-			sprintf(buffer, "You may not speak into this channel as long as you are on level %d.", channel->getLevel());
+			snprintf(buffer, sizeof(buffer), "You may not speak into this channel as long as you are on level %d.", channel->getLevel());
 			player->sendCancel(buffer);
 			return true;
 		}
@@ -618,10 +618,10 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 					{
 						if(!paramPlayer->isGuildInvited(player->getGuildId()))
 						{
-							sprintf(buffer, "%s has invited you to join the guild, %s. You may join this guild by writing: !joinguild %s", player->getName().c_str(), player->getGuildName().c_str(), player->getGuildName().c_str());
+							snprintf(buffer, sizeof(buffer), "%s has invited you to join the guild, %s. You may join this guild by writing: !joinguild %s", player->getName().c_str(), player->getGuildName().c_str(), player->getGuildName().c_str());
 							paramPlayer->sendTextMessage(MSG_EVENT_GUILD, buffer);
 
-							sprintf(buffer, "%s has invited %s to the guild.", player->getName().c_str(), paramPlayer->getName().c_str());
+							snprintf(buffer, sizeof(buffer), "%s has invited %s to the guild.", player->getName().c_str(), paramPlayer->getName().c_str());
 							channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 							paramPlayer->invitationsList.push_back(player->getGuildId());
 						}
@@ -642,7 +642,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 							if(IOGuild::getInstance()->guildExists(player->getGuildId()))
 							{
 								IOGuild::getInstance()->invitePlayer(player->getGuildId(), guid);
-								sprintf(buffer, "%s has invited %s to the guild.", player->getName().c_str(), param.c_str());
+								snprintf(buffer, sizeof(buffer), "%s has invited %s to the guild.", player->getName().c_str(), param.c_str());
 								channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 							}
 							else
@@ -669,7 +669,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 		{
 			if(!player->hasEnemy())
 			{
-				sprintf(buffer, "%s has left the guild.", player->getName().c_str());
+				snprintf(buffer, sizeof(buffer), "%s has left the guild.", player->getName().c_str());
 				channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 				player->leaveGuild();
 			}
@@ -696,10 +696,10 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 						InvitationsList::iterator it = std::find(paramPlayer->invitationsList.begin(), paramPlayer->invitationsList.end(), player->getGuildId());
 						if(it != paramPlayer->invitationsList.end())
 						{
-							sprintf(buffer, "%s has revoked your invite to %s guild.", player->getName().c_str(), (player->getSex(false) ? "his" : "her"));
+							snprintf(buffer, sizeof(buffer), "%s has revoked your invite to %s guild.", player->getName().c_str(), (player->getSex(false) ? "his" : "her"));
 							paramPlayer->sendTextMessage(MSG_EVENT_GUILD, buffer);
 
-							sprintf(buffer, "%s has revoked the guildinvite of %s.", player->getName().c_str(), paramPlayer->getName().c_str());
+							snprintf(buffer, sizeof(buffer), "%s has revoked the guildinvite of %s.", player->getName().c_str(), paramPlayer->getName().c_str());
 							channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 
 							paramPlayer->invitationsList.erase(it);
@@ -719,7 +719,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 					{
 						if(IOGuild::getInstance()->guildExists(player->getGuildId()))
 						{
-							sprintf(buffer, "%s has revoked the guildinvite of %s.", player->getName().c_str(), param.c_str());
+							snprintf(buffer, sizeof(buffer), "%s has revoked the guildinvite of %s.", player->getName().c_str(), param.c_str());
 							channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 							IOGuild::getInstance()->revokeInvite(player->getGuildId(), guid);
 						}
@@ -778,7 +778,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 									if(paramPlayer->isPremium())
 									{
 										paramPlayer->setGuildLevel(GUILDLEVEL_VICE);
-										sprintf(buffer, "%s has promoted %s to %s.", player->getName().c_str(), paramPlayer->getName().c_str(), paramPlayer->getRankName().c_str());
+										snprintf(buffer, sizeof(buffer), "%s has promoted %s to %s.", player->getName().c_str(), paramPlayer->getName().c_str(), paramPlayer->getRankName().c_str());
 										channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 									}
 									else
@@ -792,7 +792,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 								if(paramPlayer->getGuildLevel() == GUILDLEVEL_VICE)
 								{
 									paramPlayer->setGuildLevel(GUILDLEVEL_MEMBER);
-									sprintf(buffer, "%s has demoted %s to %s.", player->getName().c_str(), paramPlayer->getName().c_str(), paramPlayer->getRankName().c_str());
+									snprintf(buffer, sizeof(buffer), "%s has demoted %s to %s.", player->getName().c_str(), paramPlayer->getName().c_str(), paramPlayer->getRankName().c_str());
 									channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 								}
 								else
@@ -809,12 +809,12 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 										player->setGuildLevel(GUILDLEVEL_VICE);
 
 										IOGuild::getInstance()->updateOwnerId(paramPlayer->getGuildId(), paramPlayer->getGUID());
-										sprintf(buffer, "%s has passed the guild leadership to %s.", player->getName().c_str(), paramPlayer->getName().c_str());
+										snprintf(buffer, sizeof(buffer), "%s has passed the guild leadership to %s.", player->getName().c_str(), paramPlayer->getName().c_str());
 										channel->talk("", MSG_GAMEMASTER_CHANNEL, buffer);
 									}
 									else
 									{
-										sprintf(buffer, "The new guild leader has to be at least Level %d.", levelToFormGuild);
+										snprintf(buffer, sizeof(buffer), "The new guild leader has to be at least Level %d.", levelToFormGuild);
 										player->sendCancel(buffer);
 									}
 								}
@@ -827,7 +827,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 								{
 									if(!player->hasEnemy())
 									{
-										sprintf(buffer, "%s has been kicked from the guild by %s.", paramPlayer->getName().c_str(), player->getName().c_str());
+										snprintf(buffer, sizeof(buffer), "%s has been kicked from the guild by %s.", paramPlayer->getName().c_str(), player->getName().c_str());
 										channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 										paramPlayer->leaveGuild();
 									}
@@ -862,7 +862,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 								if(IOLoginData::getInstance()->isPremium(guid))
 								{
 									IOGuild::getInstance()->setGuildLevel(guid, GUILDLEVEL_VICE);
-									sprintf(buffer, "%s has promoted %s to %s.", player->getName().c_str(), param.c_str(), IOGuild::getInstance()->getRank(guid).c_str());
+									snprintf(buffer, sizeof(buffer), "%s has promoted %s to %s.", player->getName().c_str(), param.c_str(), IOGuild::getInstance()->getRank(guid).c_str());
 									channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 								}
 								else
@@ -876,7 +876,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 							if(IOGuild::getInstance()->getGuildLevel(guid) == GUILDLEVEL_VICE)
 							{
 								IOGuild::getInstance()->setGuildLevel(guid, GUILDLEVEL_MEMBER);
-								sprintf(buffer, "%s has demoted %s to %s.", player->getName().c_str(), param.c_str(), IOGuild::getInstance()->getRank(guid).c_str());
+								snprintf(buffer, sizeof(buffer), "%s has demoted %s to %s.", player->getName().c_str(), param.c_str(), IOGuild::getInstance()->getRank(guid).c_str());
 								channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 							}
 							else
@@ -892,12 +892,12 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 									IOGuild::getInstance()->setGuildLevel(guid, GUILDLEVEL_LEADER);
 									player->setGuildLevel(GUILDLEVEL_VICE);
 
-									sprintf(buffer, "%s has passed the guild leadership to %s.", player->getName().c_str(), param.c_str());
+									snprintf(buffer, sizeof(buffer), "%s has passed the guild leadership to %s.", player->getName().c_str(), param.c_str());
 									channel->talk("", MSG_GAMEMASTER_CHANNEL, buffer);
 								}
 								else
 								{
-									sprintf(buffer, "The new guild leader has to be at least Level %d.", levelToFormGuild);
+									snprintf(buffer, sizeof(buffer), "The new guild leader has to be at least Level %d.", levelToFormGuild);
 									player->sendCancel(buffer);
 								}
 							}
@@ -906,7 +906,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 						}
 						else
 						{
-							sprintf(buffer, "%s has been kicked from the guild by %s.", param.c_str(), player->getName().c_str());
+							snprintf(buffer, sizeof(buffer), "%s has been kicked from the guild by %s.", param.c_str(), player->getName().c_str());
 							channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 							IOLoginData::getInstance()->resetGuildInformation(guid);
 						}
@@ -949,9 +949,9 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 										{
 											paramPlayer->setGuildNick(param2);
 											if(player != paramPlayer)
-												sprintf(buffer, "%s has set the guildnick of %s to \"%s\".", player->getName().c_str(), paramPlayer->getName().c_str(), param2.c_str());
+												snprintf(buffer, sizeof(buffer), "%s has set the guildnick of %s to \"%s\".", player->getName().c_str(), paramPlayer->getName().c_str(), param2.c_str());
 											else
-												sprintf(buffer, "%s has set %s guildnick to \"%s\".", player->getName().c_str(), (player->getSex(false) ? "his" : "her"), param2.c_str());
+												snprintf(buffer, sizeof(buffer), "%s has set %s guildnick to \"%s\".", player->getName().c_str(), (player->getSex(false) ? "his" : "her"), param2.c_str());
 
 											channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 										}
@@ -995,7 +995,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 										if(IOGuild::getInstance()->getGuildLevel(guid) < player->getGuildLevel())
 										{
 											IOGuild::getInstance()->setGuildNick(guid, param2);
-											sprintf(buffer, "%s has set the guildnick of %s to \"%s\".", player->getName().c_str(), param1.c_str(), param2.c_str());
+											snprintf(buffer, sizeof(buffer), "%s has set the guildnick of %s to \"%s\".", player->getName().c_str(), param1.c_str(), param2.c_str());
 											channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 										}
 										else
@@ -1047,7 +1047,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 								if(!IOGuild::getInstance()->getRankIdByName(player->getGuildId(), param2))
 								{
 									IOGuild::getInstance()->changeRank(player->getGuildId(), param1, param2);
-									sprintf(buffer, "%s has renamed the guildrank: \"%s\", to: \"%s\".", player->getName().c_str(), param1.c_str(), param2.c_str());
+									snprintf(buffer, sizeof(buffer), "%s has renamed the guildrank: \"%s\", to: \"%s\".", player->getName().c_str(), param1.c_str(), param2.c_str());
 									channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 								}
 								else
@@ -1084,7 +1084,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 					if(param.length() < 225)
 					{
 						IOGuild::getInstance()->setMotd(player->getGuildId(), param);
-						sprintf(buffer, "%s has set the Message of the Day to: %s", player->getName().c_str(), param.c_str());
+						snprintf(buffer, sizeof(buffer), "%s has set the Message of the Day to: %s", player->getName().c_str(), param.c_str());
 						channel->talk("", MSG_GAMEMASTER_CHANNEL, buffer);
 					}
 					else
@@ -1104,7 +1104,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 		if(player->getGuildLevel() == GUILDLEVEL_LEADER)
 		{
 			IOGuild::getInstance()->setMotd(player->getGuildId(), "");
-			sprintf(buffer, "%s has cleaned the Message of the Day.", player->getName().c_str());
+			snprintf(buffer, sizeof(buffer), "%s has cleaned the Message of the Day.", player->getName().c_str());
 			channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 		}
 		else
@@ -1112,7 +1112,7 @@ bool Chat::talk(Player* player, MessageClasses type, const std::string& text, ui
 	}
 	else if(text.substr(1, 8) == "commands")
 	{
-		sprintf(buffer, "Guild commands with parameters: disband, invite[name], leave, kick[name], revoke[name], demote[name], promote[name], passleadership[name], nick[name, nick], setrankname[oldName, newName], setmotd[text] and cleanmotd.");
+		snprintf(buffer, sizeof(buffer), "Guild commands with parameters: disband, invite[name], leave, kick[name], revoke[name], demote[name], promote[name], passleadership[name], nick[name, nick], setrankname[oldName, newName], setmotd[text] and cleanmotd.");
 		channel->talk("", MSG_CHANNEL_HIGHLIGHT, buffer);
 	}
 	else

@@ -271,7 +271,8 @@ void Monster::onCreatureFound(Creature* creature, bool pushFront /*= false*/)
 {
 	if(isFriend(creature))
 	{
-		assert(creature != this);
+		if(creature == this)
+			return;
 		if(std::find(friendList.begin(), friendList.end(), creature) == friendList.end())
 		{
 			creature->addRef();
@@ -281,7 +282,8 @@ void Monster::onCreatureFound(Creature* creature, bool pushFront /*= false*/)
 
 	if(isOpponent(creature))
 	{
-		assert(creature != this);
+		if(creature == this)
+			return;
 		if(std::find(targetList.begin(), targetList.end(), creature) == targetList.end())
 		{
 			creature->addRef();
@@ -947,7 +949,8 @@ void Monster::pushItems(Tile* tile)
 	Item* item = NULL;
 	for(int32_t i = downItemsSize - 1; i >= 0; --i)
 	{
-		assert(i >= 0 && i < downItemsSize);
+		if(i < 0 || i >= downItemsSize)
+			continue;
 		if((item = items->at(i)) && item->hasProperty(MOVABLE) &&
 			(item->hasProperty(BLOCKPATH) || item->hasProperty(BLOCKSOLID)))
 		{
@@ -1083,7 +1086,10 @@ bool Monster::getDanceStep(const Position& creaturePos, Direction& dir,
 {
 	bool canDoAttackNow = canUseAttack(creaturePos, attackedCreature);
 
-	assert(attackedCreature != NULL);
+	if(!attackedCreature) {
+		// attackedCreature may be null in some edge cases; bail out safely
+		return false;
+	}
 	const Position& centerPos = attackedCreature->getPosition();
 	uint32_t centerToDist = std::max(std::abs(creaturePos.x - centerPos.x), std::abs(creaturePos.y - centerPos.y));
 	uint32_t tmpDist;

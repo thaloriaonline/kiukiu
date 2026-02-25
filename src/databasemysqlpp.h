@@ -76,6 +76,9 @@ class MySQLppResult : public _DBResult
 		DATABASE_VIRTUAL ~MySQLppResult();
 
 		sql::ResultSet* m_result;
+
+		// buffer to hold blob data returned by getDataStream()
+		std::string m_streamBuffer;
 };
 #endif
 #endif

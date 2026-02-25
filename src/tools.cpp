@@ -686,7 +686,7 @@ std::string formatDateEx(time_t _time/* = 0*/, std::string format/* = "%d %b %Y,
 	if(tms)
 		strftime(buffer, 25, format.c_str(), tms);
 	else
-		sprintf(buffer, "UNIX Time: %d", (int32_t)_time);
+		snprintf(buffer, sizeof(buffer), "UNIX Time: %d", (int32_t)_time);
 
 	return buffer;
 }
@@ -731,7 +731,7 @@ std::string formatTime(time_t _time/* = 0*/, bool ms/* = false*/)
 std::string convertIPAddress(uint32_t ip)
 {
 	char buffer[17];
-	sprintf(buffer, "%d.%d.%d.%d", ip & 0xFF, (ip >> 8) & 0xFF, (ip >> 16) & 0xFF, (ip >> 24));
+	snprintf(buffer, sizeof(buffer), "%d.%d.%d.%d", ip & 0xFF, (ip >> 8) & 0xFF, (ip >> 16) & 0xFF, (ip >> 24));
 	return buffer;
 }
 

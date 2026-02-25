@@ -32,23 +32,29 @@ extern ConfigManager g_config;
 DatabaseMySQL::DatabaseMySQL() :
 	m_handle(new MYSQL), m_attempts(0), m_timeoutTask(0)
 {
-	assert(connect(false));
-	int32_t timeout = g_config.getNumber(ConfigManager::SQL_KEEPALIVE) * 1000;
-	if(timeout)
-		m_timeoutTask = Scheduler::getInstance().addEvent(createSchedulerTask(timeout,
-			boost::bind(&DatabaseMySQL::keepAlive, this)));
+	if(!connect(false)) {
+		std::clog << std::endl << "WARNING: Could not connect to MySQL during initialization." << std::endl;
+	} else {
+		int32_t timeout = g_config.getNumber(ConfigManager::SQL_KEEPALIVE) * 1000;
+		if(timeout)
+			m_timeoutTask = Scheduler::getInstance().addEvent(createSchedulerTask(timeout,
+				boost::bind(&DatabaseMySQL::keepAlive, this)));
 
-	if(asLowerCaseString(g_config.getString(ConfigManager::HOUSE_STORAGE)) == "relational")
-		return;
+		if(asLowerCaseString(g_config.getString(ConfigManager::HOUSE_STORAGE)) == "relational")
+			return;
 
-	//we cannot lock mutex here :)
-	DBResult* result = storeQuery("SHOW variables LIKE 'max_allowed_packet';");
-	assert(result);
-	if(result->getDataLong("Value") < 16776192)
-		std::clog << std::endl << "> WARNING: max_allowed_packet might be set too low for binary map storage." << std::endl
-			<< "Use the following query to raise max_allow_packet: SET GLOBAL max_allowed_packet = 16776192;" << std::endl;
+		//we cannot lock mutex here :)
+		DBResult* result = storeQuery("SHOW variables LIKE 'max_allowed_packet';");
+		if(result) {
+			if(result->getDataLong("Value") < 16776192)
+				std::clog << std::endl << "> WARNING: max_allowed_packet might be set too low for binary map storage." << std::endl
+					<< "Use the following query to raise max_allow_packet: SET GLOBAL max_allowed_packet = 16776192;" << std::endl;
 
-	result->free();
+			result->free();
+		} else {
+			std::clog << std::endl << "> WARNING: Failed to query max_allowed_packet from MySQL." << std::endl;
+		}
+	}
 }
 
 DatabaseMySQL::~DatabaseMySQL()

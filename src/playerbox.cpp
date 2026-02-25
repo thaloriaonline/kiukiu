@@ -67,7 +67,7 @@ void PlayerBox::updatePlayersOnline()
 	int32_t playersOnline = SendMessage(list, CB_GETCOUNT, 0, 0);
 	char playersOnlineBuffer[50];
 
-	sprintf(playersOnlineBuffer, "%d player%s online", playersOnline, (playersOnline != 1 ? "s" : ""));
+	snprintf(playersOnlineBuffer, sizeof(playersOnlineBuffer), "%d player%s online", playersOnline, (playersOnline != 1 ? "s" : ""));
 	SendMessage(online, WM_SETTEXT, 0, (LPARAM)playersOnlineBuffer);
 }
 
@@ -94,7 +94,7 @@ LRESULT CALLBACK PlayerBox::WndProc(HWND hWnd, UINT message, WPARAM wParam, LPAR
 		{
 			int32_t playersOnline = g_game.getPlayersOnline();
 			char playersOnlineBuffer[50];
-			sprintf(playersOnlineBuffer, "%d player%s online", playersOnline, (playersOnline != 1 ? "s" : ""));
+			snprintf(playersOnlineBuffer, sizeof(playersOnlineBuffer), "%d player%s online", playersOnline, (playersOnline != 1 ? "s" : ""));
 			m_instance = GetModuleHandle(NULL);
 
 			// ban = CreateWindowEx(0, "button", "Ban permamently", WS_VISIBLE | WS_CHILD | WS_TABSTOP, 5, 35, 115, 25, hWnd, NULL, m_instance, NULL);
@@ -122,7 +122,7 @@ LRESULT CALLBACK PlayerBox::WndProc(HWND hWnd, UINT message, WPARAM wParam, LPAR
 					if(Player* player = g_game.getPlayerByName(name))
 					{
 						char buffer[150];
-						sprintf(buffer, "Are you sure you want to %s %s?", ((HWND)lParam == kick ? "kick" : "ban permamently"), player->getName().c_str());
+						snprintf(buffer, sizeof(buffer), "Are you sure you want to %s %s?", ((HWND)lParam == kick ? "kick" : "ban permamently"), player->getName().c_str());
 						if(MessageBox(hWnd, buffer, "Player management", MB_YESNO) == IDYES)
 						{
 							if((HWND)lParam == ban)

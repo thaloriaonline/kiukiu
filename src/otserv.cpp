@@ -1019,7 +1019,8 @@ LRESULT CALLBACK WindowProcedure(HWND hwnd, UINT message, WPARAM wParam, LPARAM 
 			NID.uCallbackMessage = WM_USER + 1;
 			NID.uFlags = NIF_TIP | NIF_ICON | NIF_MESSAGE;
 
-			strcpy(NID.szTip, SOFTWARE_NAME);
+			strncpy(NID.szTip, SOFTWARE_NAME, sizeof(NID.szTip) - 1);
+			NID.szTip[sizeof(NID.szTip) - 1] = '\0';
 			Shell_NotifyIcon(NIM_ADD, &NID);
 
 			boost::thread(boost::bind(&serverMain, (void*)hwnd));
@@ -1252,7 +1253,7 @@ LRESULT CALLBACK WindowProcedure(HWND hwnd, UINT message, WPARAM wParam, LPARAM 
 						g_game.cleanMapEx(count);
 
 						char buffer[100];
-						sprintf(buffer, "Map has been cleaned, collected %u items.", count);
+						snprintf(buffer, sizeof(buffer), "Map has been cleaned, collected %u items.", count);
 						MessageBox(NULL, buffer, "Map clean", MB_OK);
 					}
 

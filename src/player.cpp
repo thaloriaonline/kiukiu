@@ -1979,7 +1979,7 @@ void Player::removeMessageBuffer()
 		addCondition(condition);
 
 	char buffer[50];
-	sprintf(buffer, "You are muted for %d seconds.", muteTime);
+	snprintf(buffer, sizeof(buffer), "You are muted for %d seconds.", muteTime);
 	sendTextMessage(MSG_STATUS_SMALL, buffer);
 }
 
@@ -2003,9 +2003,9 @@ void Player::drainMana(Creature* attacker, CombatType_t combatType, int32_t dama
 	Creature::drainMana(attacker, combatType, damage);
 	char buffer[150];
 	if(attacker)
-		sprintf(buffer, "You lose %d mana blocking an attack by %s.", damage, attacker->getNameDescription().c_str());
+		snprintf(buffer, sizeof(buffer), "You lose %d mana blocking an attack by %s.", damage, attacker->getNameDescription().c_str());
 	else
-		sprintf(buffer, "You lose %d mana.", damage);
+		snprintf(buffer, sizeof(buffer), "You lose %d mana.", damage);
 
 	sendStats();
 	sendTextMessage(MSG_EVENT_DEFAULT, buffer);
@@ -3567,8 +3567,11 @@ void Player::postAddNotification(Creature*, Thing* thing, const Cylinder* oldPar
 	{
 		if(const Item* item = (oldParent ? oldParent->getItem() : NULL))
 		{
-			assert(item->getContainer() != NULL);
-			requireListUpdate = item->getContainer()->getHoldingPlayer() != this;
+			const Container* container = item->getContainer();
+			if(!container)
+				requireListUpdate = true;
+			else
+				requireListUpdate = container->getHoldingPlayer() != this;
 		}
 		else
 			requireListUpdate = oldParent != this;
@@ -3612,8 +3615,11 @@ void Player::postRemoveNotification(Creature*, Thing* thing, const Cylinder* new
 	{
 		if(const Item* item = (newParent ? newParent->getItem() : NULL))
 		{
-			assert(item->getContainer() != NULL);
-			requireListUpdate = item->getContainer()->getHoldingPlayer() == this;
+			const Container* container = item->getContainer();
+			if(!container)
+				requireListUpdate = true;
+			else
+				requireListUpdate = container->getHoldingPlayer() == this;
 		}
 		else
 			requireListUpdate = newParent == this;
@@ -4582,7 +4588,7 @@ bool Player::addUnjustifiedKill(const Player* attacked, bool countNow)
 	if(countNow)
 	{
 		char buffer[90];
-		sprintf(buffer, "Warning! The murder of %s was not justified.", attacked->getName().c_str());
+		snprintf(buffer, sizeof(buffer), "Warning! The murder of %s was not justified.", attacked->getName().c_str());
 		sendTextMessage(MSG_STATUS_WARNING, buffer);
 	}
 
@@ -5163,7 +5169,7 @@ void Player::manageAccount(const std::string &text)
 				if(g_config.getBool(ConfigManager::GENERATE_ACCOUNT_NUMBER))
 				{
 					do
-						sprintf(managerChar, "%d%d%d%d%d%d%d", random_range(2, 9), random_range(2, 9), random_range(2, 9), random_range(2, 9), random_range(2, 9), random_range(2, 9), random_range(2, 9));
+						snprintf(managerChar, sizeof(managerChar), "%d%d%d%d%d%d%d", random_range(2, 9), random_range(2, 9), random_range(2, 9), random_range(2, 9), random_range(2, 9), random_range(2, 9), random_range(2, 9));
 					while(IOLoginData::getInstance()->accountNameExists(managerChar));
 
 					uint32_t id = (uint32_t)IOLoginData::getInstance()->createAccount(managerChar, managerString);
@@ -5209,7 +5215,7 @@ void Player::manageAccount(const std::string &text)
 					msg << "Your account id cannot be same as password, please choose another one.";
 				else
 				{
-					sprintf(managerChar, "%s", tmp.c_str());
+					snprintf(managerChar, sizeof(managerChar), "%s", tmp.c_str());
 					msg << managerChar << ", is it? yes or no?";
 					talkState[4] = false;
 					talkState[5] = true;
@@ -5275,7 +5281,7 @@ void Player::manageAccount(const std::string &text)
 				managerString2 = text;
 				if(IOLoginData::getInstance()->validRecoveryKey(managerNumber, managerString2) && managerString2 != "0")
 				{
-					sprintf(managerChar, "%s%d", g_config.getString(ConfigManager::SERVER_NAME).c_str(), random_range(100, 999));
+					snprintf(managerChar, sizeof(managerChar), "%s%d", g_config.getString(ConfigManager::SERVER_NAME).c_str(), random_range(100, 999));
 					IOLoginData::getInstance()->setPassword(managerNumber, managerChar);
 					msg << "Correct! Your new password is '" << managerChar << "'.";
 				}

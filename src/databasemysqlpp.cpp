@@ -31,8 +31,10 @@ DatabaseMySQLpp::DatabaseMySQLpp() :
 	m_connection(NULL)
 {
 	m_driver = sql::mysql::get_mysql_driver_instance();
-	assert(m_driver);
-	m_driver->threadInit();
+	if(m_driver)
+		m_driver->threadInit();
+	else
+		std::clog << "[Warning] MySQL++ driver instance is NULL." << std::endl;
 
 	connect(false);
 	if(asLowerCaseString(g_config.getString(ConfigManager::HOUSE_STORAGE)) == "relational")
@@ -40,13 +42,15 @@ DatabaseMySQLpp::DatabaseMySQLpp() :
 
 	//we cannot lock mutex here :)
 	DBResult* result = storeQuery("SHOW variables LIKE 'max_allowed_packet';");
-	assert(result);
+	if(result) {
+		if(result->getDataLong("Value") < 16776192)
+			std::clog << std::endl << "> WARNING: max_allowed_packet might be set too low for binary map storage." << std::endl
+				<< "Use the following query to raise max_allow_packet: SET GLOBAL max_allowed_packet = 16776192;" << std::endl;
 
-	if(result->getDataLong("Value") < 16776192)
-		std::clog << std::endl << "> WARNING: max_allowed_packet might be set too low for binary map storage." << std::endl
-			<< "Use the following query to raise max_allow_packet: SET GLOBAL max_allowed_packet = 16776192;" << std::endl;
-
-	result->free();
+		result->free();
+	} else {
+		std::clog << std::endl << "> WARNING: Failed to query max_allowed_packet from MySQL++." << std::endl;
+	}
 }
 
 DatabaseMySQLpp::~DatabaseMySQLpp()
@@ -140,7 +144,7 @@ bool DatabaseMySQLpp::query(std::string query)
 		std::clog << "[Exception - DatabaseMySQLpp::query] " << e.what() << std::endl;
 	}
 
-	return result;
+	return false;
 }
 
 DBResult* DatabaseMySQLpp::storeQuery(std::string query)
@@ -221,14 +225,21 @@ const char* MySQLppResult::getDataStream(const std::string& s, uint64_t& size)
 		return "";
 	}
 
-	std::istream* result = m_result->getBlob(s);
-	std::string tmp;
-	for(char c = result->get(); c != EOF; c = result->get())
-		tmp += c;
+	std::istream* blobStream = m_result->getBlob(s);
+	if(!blobStream) {
+		size = 0;
+		return "";
+	}
 
-	delete result;
+	std::string tmp;
+	for(int c = blobStream->get(); c != EOF; c = blobStream->get())
+		tmp.push_back(static_cast<char>(c));
+
+	delete blobStream;
 	size = tmp.size();
-	return tmp.c_str();
+	m_streamBuffer = std::move(tmp);
+	m_streamBuffer.push_back('\0');
+	return m_streamBuffer.c_str();
 }
 
 void MySQLppResult::free()

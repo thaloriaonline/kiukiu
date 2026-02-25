@@ -155,10 +155,10 @@ void House::updateDoorDescription(std::string _name/* = ""*/, Door* door/* = NUL
 	if(owner)
 	{
 		IOLoginData::getInstance()->getNameByGuid(owner, _name);
-		sprintf(houseDescription, "It belongs to house '%s'. %s owns this house.", name.c_str(), _name.c_str());
+		snprintf(houseDescription, sizeof(houseDescription), "It belongs to house '%s'. %s owns this house.", name.c_str(), _name.c_str());
 	}
 	else
-		sprintf(houseDescription, "It belongs to house '%s'. Nobody owns this house. It costs %d house coins.", name.c_str(), price);
+		snprintf(houseDescription, sizeof(houseDescription), "It belongs to house '%s'. Nobody owns this house. It costs %d house coins.", name.c_str(), price);
 
 	if(!door)
 	{
@@ -423,7 +423,7 @@ TransferItem* TransferItem::createTransferItem(House* house)
 	transferItem->setID(ITEM_HOUSE_TRANSFER);
 
 	char buffer[150];
-	sprintf(buffer, "It is a %s transfer document for '%s'.", house->isGuild() ? "guild hall" : "house", house->getName().c_str());
+	snprintf(buffer, sizeof(buffer), "It is a %s transfer document for '%s'.", house->isGuild() ? "guild hall" : "house", house->getName().c_str());
 	transferItem->setSpecialDescription(buffer);
 
 	transferItem->setSubType(1);

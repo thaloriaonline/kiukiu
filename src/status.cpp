@@ -120,11 +120,11 @@ std::string Status::getStatusString(bool sendPlayers) const
 	xmlSetProp(root, (const xmlChar*)"version", (const xmlChar*)"1.0");
 
 	xmlNodePtr p = xmlNewNode(NULL,(const xmlChar*)"serverinfo");
-	sprintf(buffer, "%u", (uint32_t)getUptime());
+	snprintf(buffer, sizeof(buffer), "%u", (uint32_t)getUptime());
 	xmlSetProp(p, (const xmlChar*)"uptime", (const xmlChar*)buffer);
 	xmlSetProp(p, (const xmlChar*)"ip", (const xmlChar*)g_config.getString(ConfigManager::IP).c_str());
 	xmlSetProp(p, (const xmlChar*)"servername", (const xmlChar*)g_config.getString(ConfigManager::SERVER_NAME).c_str());
-	sprintf(buffer, "%d", (int32_t)g_config.getNumber(ConfigManager::LOGIN_PORT));
+	snprintf(buffer, sizeof(buffer), "%d", (int32_t)g_config.getNumber(ConfigManager::LOGIN_PORT));
 	xmlSetProp(p, (const xmlChar*)"port", (const xmlChar*)buffer);
 	xmlSetProp(p, (const xmlChar*)"location", (const xmlChar*)g_config.getString(ConfigManager::LOCATION).c_str());
 	xmlSetProp(p, (const xmlChar*)"url", (const xmlChar*)g_config.getString(ConfigManager::URL).c_str());
@@ -139,27 +139,27 @@ std::string Status::getStatusString(bool sendPlayers) const
 	xmlAddChild(root, p);
 
 	p = xmlNewNode(NULL,(const xmlChar*)"players");
-	sprintf(buffer, "%d", g_game.getPlayersWithMcLimit());
+	snprintf(buffer, sizeof(buffer), "%d", g_game.getPlayersWithMcLimit());
 	xmlSetProp(p, (const xmlChar*)"online", (const xmlChar*)buffer);
 
-	sprintf(buffer, "%d", (int32_t)g_config.getNumber(ConfigManager::MAX_PLAYERS));
+	snprintf(buffer, sizeof(buffer), "%d", (int32_t)g_config.getNumber(ConfigManager::MAX_PLAYERS));
 	xmlSetProp(p, (const xmlChar*)"max", (const xmlChar*)buffer);
 
-	sprintf(buffer, "%d", g_game.getPlayersRecord());
+	snprintf(buffer, sizeof(buffer), "%d", g_game.getPlayersRecord());
 	xmlSetProp(p, (const xmlChar*)"peak", (const xmlChar*)buffer);
 
-	sprintf(buffer, "%d", g_game.getUniquePlayersOnline());
+	snprintf(buffer, sizeof(buffer), "%d", g_game.getUniquePlayersOnline());
 	xmlSetProp(p, (const xmlChar*)"unique", (const xmlChar*)buffer);
 
 	xmlAddChild(root, p);
 
 	p = xmlNewNode(NULL,(const xmlChar*)"monsters");
-	sprintf(buffer, "%d", g_game.getMonstersOnline());
+	snprintf(buffer, sizeof(buffer), "%d", g_game.getMonstersOnline());
 	xmlSetProp(p, (const xmlChar*)"total", (const xmlChar*)buffer);
 	xmlAddChild(root, p);
 
 	p = xmlNewNode(NULL,(const xmlChar*)"npcs");
-	sprintf(buffer, "%d", g_game.getNpcsOnline());
+	snprintf(buffer, sizeof(buffer), "%d", g_game.getNpcsOnline());
 	xmlSetProp(p, (const xmlChar*)"total", (const xmlChar*)buffer);
 	xmlAddChild(root, p);
 
@@ -169,9 +169,9 @@ std::string Status::getStatusString(bool sendPlayers) const
 
 	uint32_t mapWidth, mapHeight;
 	g_game.getMapDimensions(mapWidth, mapHeight);
-	sprintf(buffer, "%u", mapWidth);
+	snprintf(buffer, sizeof(buffer), "%u", mapWidth);
 	xmlSetProp(p, (const xmlChar*)"width", (const xmlChar*)buffer);
-	sprintf(buffer, "%u", mapHeight);
+	snprintf(buffer, sizeof(buffer), "%u", mapHeight);
 
 	xmlSetProp(p, (const xmlChar*)"height", (const xmlChar*)buffer);
 	xmlAddChild(root, p);
@@ -200,7 +200,7 @@ void Status::getInfo(uint32_t requestedInfo, OutputMessage_ptr output, NetworkMe
 		output->putString(g_config.getString(ConfigManager::IP).c_str());
 
 		char buffer[10];
-		sprintf(buffer, "%d", (int32_t)g_config.getNumber(ConfigManager::LOGIN_PORT));
+		snprintf(buffer, sizeof(buffer), "%d", (int32_t)g_config.getNumber(ConfigManager::LOGIN_PORT));
 		output->putString(buffer);
 	}
 

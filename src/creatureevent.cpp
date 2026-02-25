@@ -528,7 +528,7 @@ uint32_t CreatureEvent::executePlayer(Player* player)
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -582,7 +582,7 @@ uint32_t CreatureEvent::executeLogout(Player* player, bool forceLogout)
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -641,7 +641,7 @@ uint32_t CreatureEvent::executeChannel(Player* player, uint16_t channelId, Users
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -708,7 +708,7 @@ uint32_t CreatureEvent::executeAdvance(Player* player, skills_t skill, uint32_t 
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -768,8 +768,8 @@ uint32_t CreatureEvent::executeMail(Player* player, Player* target, Item* item, 
 		else
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
-			char desc[30];
-			sprintf(desc, "%s", player->getName().c_str());
+			char desc[35];
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -829,7 +829,7 @@ uint32_t CreatureEvent::executeTradeRequest(Player* player, Player* target, Item
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -887,7 +887,7 @@ uint32_t CreatureEvent::executeTradeAccept(Player* player, Player* target, Item*
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -946,8 +946,8 @@ uint32_t CreatureEvent::executeLook(Player* player, Thing* thing, const Position
 		else
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
-			char desc[30];
-			sprintf(desc, "%s", player->getName().c_str());
+			char desc[35];
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1004,7 +1004,7 @@ uint32_t CreatureEvent::executeSpawn(Monster* monster)
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", monster->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", monster->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1059,7 +1059,7 @@ uint32_t CreatureEvent::executeDirection(Creature* creature, Direction old, Dire
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[30];
-			sprintf(desc, "%s", creature->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", creature->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1117,7 +1117,7 @@ uint32_t CreatureEvent::executeOutfit(Creature* creature, const Outfit_t& old, c
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[30];
-			sprintf(desc, "%s", creature->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", creature->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1173,8 +1173,8 @@ uint32_t CreatureEvent::executeThink(Creature* creature, uint32_t interval)
 		else
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
-			char desc[35];
-			sprintf(desc, "%s", creature->getName().c_str());
+			char desc[30];
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1233,8 +1233,8 @@ uint32_t CreatureEvent::executeStatsChange(Creature* creature, Creature* attacke
 		else
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
-			char desc[35];
-			sprintf(desc, "%s", creature->getName().c_str());
+			char desc[30];
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1556,8 +1556,8 @@ uint32_t CreatureEvent::executeDeath(Creature* creature, Item* corpse, DeathList
 		else
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
-			char desc[35];
-			sprintf(desc, "%s", creature->getName().c_str());
+			char desc[30];
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1636,7 +1636,7 @@ uint32_t CreatureEvent::executePrepareDeath(Creature* creature, DeathList deathL
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", creature->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", creature->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1706,7 +1706,7 @@ uint32_t CreatureEvent::executeTextEdit(Player* player, Item* item, const std::s
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1764,7 +1764,7 @@ uint32_t CreatureEvent::executeHouseEdit(Player* player, uint32_t houseId, uint3
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1822,7 +1822,7 @@ uint32_t CreatureEvent::executeReportBug(Player* player, const std::string& comm
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1885,7 +1885,7 @@ uint32_t CreatureEvent::executeReportViolation(Player* player, ReportType_t type
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -1951,7 +1951,7 @@ uint32_t CreatureEvent::executeChannelRequest(Player* player, const std::string&
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -2187,7 +2187,7 @@ uint32_t CreatureEvent::executeExtendedOpcode(Creature* creature, uint8_t opcode
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", creature->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", creature->getName().c_str());
 			env->setEvent(desc);
 			#endif
 
@@ -2761,7 +2761,7 @@ uint32_t CreatureEvent::executeMoveItem(Creature* actor, Item* item, const Posit
 		{
 			#ifdef __DEBUG_LUASCRIPTS__
 			char desc[35];
-			sprintf(desc, "%s", player->getName().c_str());
+			snprintf(desc, sizeof(desc), "%s", player->getName().c_str());
 			env->setEventDesc(desc);
 			#endif
 

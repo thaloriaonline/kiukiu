@@ -207,12 +207,17 @@ void OutputMessagePool::configureOutputMessage(OutputMessage_ptr msg, Protocol* 
 		msg->setState(OutputMessage::STATE_ALLOCATED_NO_AUTOSEND);
 
 	Connection_ptr connection = protocol->getConnection();
-	assert(connection);
 
 	msg->setProtocol(protocol);
 	protocol->addRef();
-	msg->setConnection(connection);
-	connection->addRef();
+
+	if(connection) {
+		msg->setConnection(connection);
+		connection->addRef();
+	} else {
+		std::clog << "[Warning - OutputMessagePool::configureOutputMessage] NULL connection." << std::endl;
+		// keep msg->getConnection() empty; send() checks for connection before using it
+	}
 
 	msg->setFrame(m_frameTime);
 }

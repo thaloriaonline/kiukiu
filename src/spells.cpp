@@ -441,7 +441,7 @@ bool CombatSpell::executeCastSpell(Creature* creature, const LuaVariant& var)
 		{
 #ifdef __DEBUG_LUASCRIPTS__
 			char desc[60];
-			sprintf(desc, "onCastSpell - %s", creature->getName().c_str());
+			snprintf(desc, sizeof(desc), "onCastSpell - %s", creature->getName().c_str());
 			env->setEvent(desc);
 #endif
 
@@ -1382,7 +1382,7 @@ bool InstantSpell::executeCastSpell(Creature* creature, const LuaVariant& var)
 		{
 #ifdef __DEBUG_LUASCRIPTS__
 			char desc[60];
-			sprintf(desc, "onCastSpell - %s", creature->getName().c_str());
+			snprintf(desc, sizeof(desc), "onCastSpell - %s", creature->getName().c_str());
 			env->setEvent(desc);
 #endif
 
@@ -2064,7 +2064,7 @@ bool RuneSpell::executeCastSpell(Creature* creature, const LuaVariant& var)
 		{
 #ifdef __DEBUG_LUASCRIPTS__
 			char desc[60];
-			sprintf(desc, "onCastSpell - %s", creature->getName().c_str());
+			snprintf(desc, sizeof(desc), "onCastSpell - %s", creature->getName().c_str());
 			env->setEvent(desc);
 #endif
 
